@@ -77,7 +77,7 @@ One definition per term, and one term per concept. The name in bold is the one t
 | **Annotator** (also called: Labeler) | A person who labels examples or grades outputs by hand. | [03.03](03-evaluation/03-llm-as-a-judge-and-rubrics.md) |
 | **Anomaly detection** | Flagging behavior that differs from the normal pattern. | [04.05](04-safety-and-security/05-runtime-monitoring-and-detection.md) |
 | **Anomaly detection (data)** | Learned checks that flag values unusual for the data's distribution. | [08.06](08-quality-assurance/06-data-quality.md) |
-| **Anonymization** | Removing identifying information or sensitive attributes from stored data, which is hard because models can infer what is missing. Only in the proposal above; the course mentions anonymized logs in 08/09, step 3 of "How it works", without defining the term. | [08.09](08-quality-assurance/09-testing-and-experimenting-in-production.md) |
+| **Anonymization** | Removing identifying details from data before it is stored, which is tricky because models infer the missing data well. | [08.14](08-quality-assurance/14-security-privacy-transparency-and-accountability.md) |
 | **Anti-classification** | A fairness criterion requiring that protected attributes never change the output. | [08.13](08-quality-assurance/13-explainability-fairness-and-safety.md) |
 | **Antipattern** | A common practice that looks helpful and causes harm. | [07.08](07-ml-in-production/08-automating-the-pipeline.md) |
 | **AnyRes** | Splitting a high-resolution image into encoder-sized tiles and concatenating their tokens. | [10.12](10-llm-internals/12-alignment-and-multimodality.md) |
@@ -178,7 +178,7 @@ One definition per term, and one term per concept. The name in bold is the one t
 | **Canary release** | A release that first shows a new model to a small share of traffic and rolls it back if quality drops. | [07.08](07-ml-in-production/08-automating-the-pipeline.md) |
 | **Canary test** | Inserting random strings a known number of times into training data and measuring their exposure after training. | [04.07](04-safety-and-security/07-trustworthiness-beyond-injection.md) |
 | **Capability evaluation** | Measuring what a system can do, including the things you do not want it to do. | [03.06](03-evaluation/06-evaluating-capabilities-and-risks.md) |
-| **Capability negotiation** | The exchange at connection time in which a client and a server state which protocol features they support. | [05.06](05-frameworks-and-multi-agent/06-agent-infrastructure-sandboxes-browser-use-and-protocols.md) |
+| **Capability negotiation** | The step in which a client and a server of the Model Context Protocol learn each other's protocol version and capabilities, exchanged in an initialize request in the 2025 revisions and, since the revision of July 2026, carried in every request, with a server/discover call to learn what a server supports. | [05.06](05-frameworks-and-multi-agent/06-agent-infrastructure-sandboxes-browser-use-and-protocols.md) |
 | **Capability tier** | A statement of what an agent may touch at a given level, with the evaluation that admits a model to it. | [03.06](03-evaluation/06-evaluating-capabilities-and-risks.md) |
 | **Capacity planning** | Estimating the load, the cost per unit and the needed resources before building. | [07.09](07-ml-in-production/09-scaling-the-system.md) |
 | **Capture the flag (CTF)** | A security contest with small problems to solve, used as benchmarks for agents. | [04.08](04-safety-and-security/08-ai-for-cyber-defense-and-vulnerability-detection.md) |
@@ -296,8 +296,7 @@ One definition per term, and one term per concept. The name in bold is the one t
 | **Data locality** | Keeping data close to the machines that read it. | [02.04](02-building-agents/04-memory-and-knowledge-for-agents.md) |
 | **Data mix** | The shares of different kinds of text, such as code, books, science or languages, in training data. | [01.02](01-foundations/02-how-large-language-models-are-trained.md) |
 | **Data parallelism** | Replicating the model on every GPU and giving each a different slice of the batch. | [10.06](10-llm-internals/06-parallelism.md) |
-| **data poisoning** | An attack on the training data, in pre-training or fine-tuning, that makes the model learn a backdoor | [04.07](04-safety-and-security/07-trustworthiness-beyond-injection.md) |
-| **Data provenance** | Tracking the origin of a value and who modified it, which builds trust in data and helps debugging. | [08.12](08-quality-assurance/12-responsible-engineering-versioning-and-reproducibility.md) |
+| **Data poisoning** (also called: Poisoning attack) | An attack that manipulates the training data, in pre-training or fine-tuning, to degrade the model or make it learn a back door. | [04.07](04-safety-and-security/07-trustworthiness-beyond-injection.md) |
 | **Data quality** | Fitness of data for use by the model and the operators. | [08.06](08-quality-assurance/06-data-quality.md) |
 | **Data synthesis** | Having models or people generate training data, such as agentic tasks with their graders. | [02.08](02-building-agents/08-training-models-for-agentic-tasks.md) |
 | **Data warehouse** | Curated data in a fixed shape, organized for analysis. | [07.09](07-ml-in-production/09-scaling-the-system.md) |
@@ -503,7 +502,7 @@ One definition per term, and one term per concept. The name in bold is the one t
 | **Fully connected layer** | A layer in which every output has its own weight for every input; also a linear layer. | [09.02](09-efficient-deep-learning/02-neural-network-basics-for-efficiency.md) |
 | **Fully sharded data parallel (FSDP)** | ZeRO stage 3: parameters are gathered before each layer runs and freed afterwards. | [10.06](10-llm-internals/06-parallelism.md) |
 | **Function calling** | Passing tool contracts to the model and receiving a tool call in return. | [02.02](02-building-agents/02-tool-design-and-function-calling.md) |
-| **Fusion** | Doing several operations in one kernel so intermediate results never reach main memory. | [10.05](10-llm-internals/05-gpus-tpus-and-kernels.md) |
+| **Fusion** (also called: Kernel fusion) | Doing several operations in one kernel so the intermediate results never reach main memory. | [10.05](10-llm-internals/05-gpus-tpus-and-kernels.md) |
 | **Fuzzer** | A program that feeds a target many generated or mutated inputs and waits for a crash. | [04.08](04-safety-and-security/08-ai-for-cyber-defense-and-vulnerability-detection.md) |
 | **Fuzzing** | Feeding a program many generated inputs and waiting for a crash. | [04.06](04-safety-and-security/06-red-teaming-and-safety-evaluation.md) |
 
@@ -539,7 +538,7 @@ One definition per term, and one term per concept. The name in bold is the one t
 | **Graceful degradation** | Reducing a system's function, after a failure, to keep operating safely. | [07.04](07-ml-in-production/04-planning-for-mistakes.md) |
 | **Grader** | Code, or a judge, that turns one response into a score and a list of violations. | [03.02](03-evaluation/02-a-minimal-eval-harness.md) |
 | **Gradient clipping** | A cap on a gradient's size, one of the four parts of deep gradient compression. | [09.15](09-efficient-deep-learning/15-distributed-training.md) |
-| **Gradient pruning** | Removing most of the entries of a gradient before it is shared; it also stops deep leakage, because too little is left to match. | [09.09](09-efficient-deep-learning/09-llm-post-training-and-on-device-training.md) |
+| **Gradient pruning** | Removing most of the entries of a gradient before it is shared; it also stops deep leakage, because too little is left to match. | [09.15](09-efficient-deep-learning/15-distributed-training.md) |
 | **Gradient quantization** | Keeping every gradient entry but in fewer bits. | [09.15](09-efficient-deep-learning/15-distributed-training.md) |
 | **Gradient** (also called: Gradients) | The direction that raises the loss fastest; training steps the parameters the opposite way. | [01.01](01-foundations/01-machine-learning-in-a-nutshell.md) |
 | **Gradient accumulation** | Adding up gradients over several small batches before updating the parameters. | [10.02](10-llm-internals/02-resource-accounting-flops-memory-and-arithmetic-intensity.md) |
@@ -570,7 +569,7 @@ One definition per term, and one term per concept. The name in bold is the one t
 |---|---|---|
 | **Hadamard gate** | A single-qubit gate with no classical counterpart that turns the 0 state into an equal superposition of 0 and 1. | [09.16](09-efficient-deep-learning/16-quantum-machine-learning.md) |
 | **Hallucinated reference** | A citation to a paper that does not exist. | [06.03](06-frontier-applications/03-agents-for-scientific-discovery.md) |
-| **Hallucination** | A false statement produced by a model, with no attacker involved. | [04.01](04-safety-and-security/01-threat-modeling-llm-applications-and-agents.md) |
+| **Hallucination** | A false statement produced by a model, with no attacker involved. | [07.04](07-ml-in-production/04-planning-for-mistakes.md) |
 | **Halo** | The border of pixels around a patch that neighboring patches must both read, causing repeated work. | [09.07](09-efficient-deep-learning/07-tinyml-microcontrollers-and-tinyengine.md) |
 | **Hammer** | A tool that calls external automated theorem provers from inside an interactive proof assistant; Sledgehammer and LeanHammer are examples. | [06.04](06-frontier-applications/04-agents-for-formal-mathematics.md) |
 | **Handoff** | A run-time pattern in which one active agent at a time passes the task, with context, to another. | [05.05](05-frameworks-and-multi-agent/05-multi-agent-systems-ii-the-llm-era.md) |
@@ -677,7 +676,6 @@ One definition per term, and one term per concept. The name in bold is the one t
 |---|---|---|
 | **K-means quantization** | Storing a small table of representative values and an index per weight. | [09.04](09-efficient-deep-learning/04-quantization.md) |
 | **Kernel** | In a convolution, the small weight table that slides over the input. On a GPU, a kernel is instead a small program; see GPU kernel. | [09.02](09-efficient-deep-learning/02-neural-network-basics-for-efficiency.md) |
-| **Kernel fusion** | Writing a whole operation, such as attention, as one kernel instead of several, to save the cost of kernel launches. | [09.08](09-efficient-deep-learning/08-efficient-llm-inference-and-deployment.md) |
 | **Kill switch** | A flag that turns a model's action off while the rest of the system keeps running. | [07.10](07-ml-in-production/10-planning-for-operations.md) |
 | **KL divergence** | A measure of how one probability distribution differs from another, zero when they are identical. | [09.06](09-efficient-deep-learning/06-knowledge-distillation.md) |
 | **KL penalty** | A training term that keeps a policy close to a reference model. | [10.11](10-llm-internals/11-post-training-sft-rlhf-and-rlvr.md) |
@@ -972,7 +970,6 @@ One definition per term, and one term per concept. The name in bold is the one t
 | **Point cloud** | A set of 3D points measured by a sensor such as LiDAR, mostly empty space. | [09.03](09-efficient-deep-learning/03-pruning-and-sparsity.md) |
 | **Point-voxel CNN** (also called: PVCNN) | A network whose block combines a voxel branch and a point branch. | [09.13](09-efficient-deep-learning/13-gans-video-and-point-clouds.md) |
 | **Pointwise judging** | Scoring one output at a time. | [03.03](03-evaluation/03-llm-as-a-judge-and-rubrics.md) |
-| **Poisoning attack** | Manipulation of training data to degrade a model or plant a back door. | [08.14](08-quality-assurance/14-security-privacy-transparency-and-accountability.md) |
 | **Policy** | The model being trained with reinforcement learning, viewed as the rule that chooses actions. | [10.11](10-llm-internals/11-post-training-sft-rlhf-and-rlvr.md) |
 | **Policy enforcement** | Checking every action an agent proposes against a written policy before the action runs. | [04.04](04-safety-and-security/04-defenses-guardrails-detection-and-secure-design.md) |
 | **Policy gate** | Code that routes every tool call through a policy check with a default of deny. | [04.04](04-safety-and-security/04-defenses-guardrails-detection-and-secure-design.md) |
@@ -1014,7 +1011,7 @@ One definition per term, and one term per concept. The name in bold is the one t
 | **Progent** | Dawn Song's group's programmable privilege control for agents, with human-written baseline policies and task-specific contextual policies enforced on each action. | [04.04](04-safety-and-security/04-defenses-guardrails-detection-and-secure-design.md) |
 | **Program retry** | An automatic repeat of a failed call after a transient error. | [02.02](02-building-agents/02-tool-design-and-function-calling.md) |
 | **Progressive distillation** | Training a student to replace two neighbouring teacher steps with one, halving the step count each round | [09.14](09-efficient-deep-learning/14-efficient-diffusion-models.md) |
-| **Project GR00T** | NVIDIA's effort, announced in March 2024, to build a generalist model as the brain of humanoid robots. | [06.02](06-frontier-applications/02-embodied-agents-and-robotics.md) |
+| **Project GR00T** | GR00T, short for Generalist Robot 00 Technology: a generalist model meant to give robotics one model for many tasks, as general language models did for language processing, from which specialists can be derived. | [06.02](06-frontier-applications/02-embodied-agents-and-robotics.md) |
 | **Projection** | A weight matrix that turns each token into its query, key or value, or that produces a block's output. | [09.15](09-efficient-deep-learning/15-distributed-training.md) |
 | **Projector** | The small layer that maps a vision encoder's output into the language model's embedding space. | [10.12](10-llm-internals/12-alignment-and-multimodality.md) |
 | **Prompt** | The text sent to a model, which acts as the argument of a function. | [01.01](01-foundations/01-machine-learning-in-a-nutshell.md) |
@@ -1032,7 +1029,7 @@ One definition per term, and one term per concept. The name in bold is the one t
 | **Proof state** | At one step of a formal proof, the list of what is known and what remains to be shown. | [06.04](06-frontier-applications/04-agents-for-formal-mathematics.md) |
 | **Propagation** | The spread of injected or false content from one compromised agent to others. | [04.03](04-safety-and-security/03-agent-specific-attacks.md) |
 | **Protected attribute** | A feature that divides the demographic groups for which wrongful discrimination is a concern. | [08.13](08-quality-assurance/13-explainability-fairness-and-safety.md) |
-| **Provenance (lineage)** | The record of where a value came from and who modified it. | [08.12](08-quality-assurance/12-responsible-engineering-versioning-and-reproducibility.md) |
+| **Provenance** (also called: Data provenance) | The record of where a value came from and who modified it, which builds trust in the data and helps debugging. | [08.12](08-quality-assurance/12-responsible-engineering-versioning-and-reproducibility.md) |
 | **Prover model** | The model that proposes tactics for the current proof state. | [06.04](06-frontier-applications/04-agents-for-formal-mathematics.md) |
 | **Proxy** (also called: Proxy measure) | A measure that stands in for something that cannot be observed directly. | [07.03](07-ml-in-production/03-goals-and-requirements.md) |
 | **Prudent technical debt** | A shortcut chosen knowingly, recorded, and given a repayment plan. | [08.11](08-quality-assurance/11-teams-and-technical-debt.md) |
@@ -1228,7 +1225,7 @@ One definition per term, and one term per concept. The name in bold is the one t
 | **SigLIP** | A contrastive image-text model that scores each pair on its own instead of across the batch. | [10.12](10-llm-internals/12-alignment-and-multimodality.md) |
 | **sigmoid** | An activation function that stays between 0 and 1: easy to quantize, but its gradient vanishes at both ends | [09.02](09-efficient-deep-learning/02-neural-network-basics-for-efficiency.md) |
 | **Sign test** | A test that asks how often one model wins on the questions where two models disagree. | [01.07](01-foundations/07-why-llm-outputs-are-noisy.md) |
-| **Signal-to-noise ratio** (also called: Signal to noise) | A benchmark's real improvement signal divided by its noise, with the gain from doubling model size as the signal in Wang's lecture. | [01.07](01-foundations/07-why-llm-outputs-are-noisy.md) |
+| **Signal-to-noise ratio** (also called: Signal to noise) | A benchmark's real improvement signal divided by its noise, with the gain from doubling model size as the signal in Wang's lecture. | [03.05](03-evaluation/05-statistics-for-evals.md) |
 | **Signature (DSPy)** | A declaration of the input fields and the output field of one step. | [02.05](02-building-agents/05-compound-ai-systems-and-dspy.md) |
 | **Sim to real** | Moving a policy trained in simulation onto a physical robot. | [06.02](06-frontier-applications/02-embodied-agents-and-robotics.md) |
 | **SIMD** | Single instruction, multiple data: one instruction applied to several values at once. | [09.07](09-efficient-deep-learning/07-tinyml-microcontrollers-and-tinyengine.md) |
@@ -1328,7 +1325,7 @@ One definition per term, and one term per concept. The name in bold is the one t
 | **System of record** | The database that holds the real state of a business, such as whether an order was refunded. | [03.07](03-evaluation/07-evals-in-production.md) |
 | **System prompt** | A separate input field for instructions that apply to a whole conversation. | [01.04](01-foundations/04-using-llms-tokens-context-and-sampling.md) |
 | **System test** | A test that the whole product meets its requirements end to end, which verifies that the system was built right. | [08.08](08-quality-assurance/08-system-quality-end-to-end-tests-and-guardrails.md) |
-| **System-level measure** | An online measure of the success of the whole product, such as revenue or retention, which is easy to collect and slow to move. | [08.09](08-quality-assurance/09-testing-and-experimenting-in-production.md) |
+| **System-level measure** | An online measure of the success of the whole product, such as revenue or retention, which moves slowly. | [08.09](08-quality-assurance/09-testing-and-experimenting-in-production.md) |
 | **Systems thinking** | The discipline that studies how a system and its environment act on each other and how the parts of a system interact. | [07.01](07-ml-in-production/01-from-models-to-systems-and-products.md) |
 
 ## T
@@ -1348,7 +1345,7 @@ One definition per term, and one term per concept. The name in bold is the one t
 | **Teacher and student** (also called: Student, Teacher) | The large fixed model that provides targets, and the small model that learns from them. | [09.06](09-efficient-deep-learning/06-knowledge-distillation.md) |
 | **Technical debt** | The future cost of a shortcut taken today. | [08.11](08-quality-assurance/11-teams-and-technical-debt.md) |
 | **Telemetry** | The log lines, counts and measurements a system emits about itself. | [07.10](07-ml-in-production/10-planning-for-operations.md) |
-| **Teleoperation** | Controlling a robot by hand, for example through a headset, a camera or a joystick, often to record demonstrations. | [06.02](06-frontier-applications/02-embodied-agents-and-robotics.md) |
+| **Teleoperation** | A person steering a robot by hand or by remote control to record demonstrations, from which a policy is trained or many more demonstrations are generated. | [06.02](06-frontier-applications/02-embodied-agents-and-robotics.md) |
 | **Temperature** | A sampling parameter that rescales token probabilities: lower values make output more predictable, higher values more varied. | [01.04](01-foundations/04-using-llms-tokens-context-and-sampling.md) |
 | **Temporal modeling** | Reasoning about how the frames of a video follow one another. | [09.13](09-efficient-deep-learning/13-gans-video-and-point-clouds.md) |
 | **Temporal Shift Module** | Moving part of a video network's channels between frames to add temporal modeling with no multiplies. | [09.13](09-efficient-deep-learning/13-gans-video-and-point-clouds.md) |
@@ -1385,7 +1382,7 @@ One definition per term, and one term per concept. The name in bold is the one t
 | **Tool (MCP primitive)** | A function that a server exposes and a model may call. | [05.06](05-frameworks-and-multi-agent/06-agent-infrastructure-sandboxes-browser-use-and-protocols.md) |
 | **Tool call** | The model's structured request to run one tool with given arguments. | [02.01](02-building-agents/01-the-anatomy-of-an-agent.md) |
 | **Tool contract** | The name, description and argument schema that the model sees for one tool. | [02.02](02-building-agents/02-tool-design-and-function-calling.md) |
-| **Tool generalization** | Using tools the model has never seen by following their descriptions. | [02.08](02-building-agents/08-training-models-for-agentic-tasks.md) |
+| **Tool generalization** | Using tools the model has never seen, such as the tools and APIs that users attach themselves. | [02.08](02-building-agents/08-training-models-for-agentic-tasks.md) |
 | **Tool poisoning** | Hiding an instruction in a tool's description, which the model reads when it decides which tool to call. | [04.03](04-safety-and-security/03-agent-specific-attacks.md) |
 | **Top-1 accuracy** | The share of images whose highest-scoring class is the right one. | [09.12](09-efficient-deep-learning/12-vision-transformers.md) |
 | **Top-down assessment** | An estimate of how far generative AI automates work that asks a model to guess, for each task of each job in O*NET, how much AI will automate it: wide coverage, but a blurry picture. | [05.07](05-frameworks-and-multi-agent/07-agents-in-the-enterprise.md) |
