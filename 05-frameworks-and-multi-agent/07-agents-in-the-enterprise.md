@@ -1,6 +1,6 @@
 # 07. Agents in the Enterprise
 
-**Level:** Practitioner · **Reading time:** 16 min · **Exercise:** 60 min
+**Level:** Practitioner · **Reading time:** 19 min · **Exercise:** 60 min
 **Prerequisites:** [LlamaIndex: Building a Knowledge Assistant](03-llamaindex-knowledge-assistants.md) (retrieval over private documents), [Tool Design and Function Calling](../02-building-agents/02-tool-design-and-function-calling.md)
 
 > **In one sentence:** After this chapter you can take an agent from a notebook to a company workflow, with a source on every claim, a human approval point, and the evaluation and model-cost decisions that a company needs.
@@ -82,7 +82,7 @@ He reports six trends ([16:00](https://www.youtube.com/watch?v=Sy1psHS3w3I&t=960
 2. **Model trends.** He expected one model per domain and was partly wrong: the next base model soon beats it. Models went from dense (every parameter runs on each call) to sparse (only a small part runs), which lowers latency and cost, and single-modality models are merging ([20:00](https://www.youtube.com/watch?v=Sy1psHS3w3I&t=1200), [22:00](https://www.youtube.com/watch?v=Sy1psHS3w3I&t=1320)).
 3. **The platform, not the model.** New models appear every few weeks, and a production application must return results almost always ([24:00](https://www.youtube.com/watch?v=Sy1psHS3w3I&t=1440), [26:00](https://www.youtube.com/watch?v=Sy1psHS3w3I&t=1560)).
 4. **API cost is approaching zero.** Running a paid small model cost his teams less than running an open-source model themselves ([26:00](https://www.youtube.com/watch?v=Sy1psHS3w3I&t=1560)).
-5. **Search.** A model is trained in the past, hallucinates several percent of the time and cannot name its source. Search can cite ([28:00](https://www.youtube.com/watch?v=Sy1psHS3w3I&t=1680)).
+5. **Search.** A model is trained in the past, hallucinates several percent of the time and cannot cite a source. Search can cite ([28:00](https://www.youtube.com/watch?v=Sy1psHS3w3I&t=1680)).
 6. **Assistants for employees' productivity.** He names Glean and ChatGPT Enterprise ([30:00](https://www.youtube.com/watch?v=Sy1psHS3w3I&t=1800)).
 
 **Why grounding is needed.** His remedies: put the right context in the prompt, from private documents or web search, and check the citations afterwards; train more factual models, which costs some reasoning ability; show the user where each result comes from ([48:00](https://www.youtube.com/watch?v=Sy1psHS3w3I&t=2880), [50:00](https://www.youtube.com/watch?v=Sy1psHS3w3I&t=3000)).
@@ -91,13 +91,32 @@ He also tells a story from his PhD. Training on about 50 patients took 42 second
 
 ### Chapados: what deployment looks like
 
-He frames the question by people, not by models: who the users are, what role they have, what work they do, and in which context the agent should help ([0:00](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=0)). ServiceNow, he says, has 25,000 employees and sells a platform for enterprise workflows in IT, human resources and customer support. He groups trustworthiness, governance, safety and security with deployment: all are needed for an agent to succeed in practice.
+He frames the question by people, not by models: who the users are, what role they have, what work they do, and in which context the agent should help ([0:00](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=0)). ServiceNow, he says, has 25,000 employees and sells a platform for enterprise workflows in areas such as IT, human resources and customer support. He groups trustworthiness, governance, safety and security with deployment: all are needed for an agent to succeed in practice.
 
-His lecture adds three points.
+His lecture adds four points.
 
 - **Two kinds of agents.** An API-calling agent uses tools with a formal specification. A web agent points and clicks as a person does ([8:00](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=480)).
 - **The long tail.** Big, predictable workflows were automated long ago, with scripting or robotic process automation. The opportunity for agents is tasks that never occur twice in the same way: tiny one by one, huge in aggregate ([12:00](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=720), [14:00](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=840)).
+- **An agent that asks.** In his demo, he asks a web agent how to get from Nvidia's headquarters to GTC, the GPU Technology Conference that Nvidia runs. The agent reaches Google Maps, which has no entry for the event, and asks him for more instructions. Told that he means the GTC conference, it plans again, locates the venue and enters it ([15:00](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=900), [16:00](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=960)). He hopes for agents that may put questions to a person, and that plan and replan on their own.
 - **The case study.** An agent that helps users fill in complex forms, built on a 405-billion-parameter Llama model, recorded its tapes. From them the team fine-tuned an 8-billion-parameter model. The large agents cost about 30,000 to 40,000 dollars per million conversation turns; the small one matched their score at more than 300 times cheaper ([28:00](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=1680), [30:00](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=1800)).
+
+### Chapados: how to estimate the impact on knowledge work
+
+Knowledge work spans thousands of tasks. To estimate what agents will do to them, he turns to two sources ([64:00](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=3840)).
+
+- **O*NET.** A free database of the US Bureau of Labor Statistics that lists every occupation with its tasks and skills. One way to start: ask how far an agent could automate each task of a job description.
+- **Adoption curves.** A McKinsey report projects the adoption of generative AI, of which agents are a subset, across OECD countries, in an expected and a worst-case curve. Technology is only one factor that gates adoption; the slides add integration speed, how fast it spreads, technology cost against labor, and supply constraints such as GPUs.
+
+Two assessments check each other ([66:00](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=3960)). A **top-down assessment** asks a model (GPT-4 on his slide) to guess how much of each task in each job generative AI will automate: wide coverage, but blurry. A **bottom-up assessment** takes the rate at which agents complete the tasks of a benchmark like WorkArena, his stand-in for knowledge work, and maps it back to O*NET: detailed, but with spotty coverage. Neither is perfect; together they triangulate how fast job descriptions will change and help companies plan reskilling.
+
+### Chapados: centaur and cyborg
+
+Next to the level of automation (step 2) sits a second design question: how is the work divided between a person and the AI? A study by Harvard Business School with the consulting firm BCG, a few months old at the time, found two main patterns in the way people worked jointly with generative AI ([68:00](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=4080)).
+
+- **Centaur.** The person plans the task at a high level and hands large chunks of it to the AI.
+- **Cyborg.** Person and AI work through a task together at a fine grain. On his slide the person asks the AI to gather information, analyze data or refine what the person wrote.
+
+Which of the two suits a given person and task is still open research, he says: it may depend on personality, and certainly on the kind of work.
 
 ## Pitfalls
 
@@ -162,6 +181,11 @@ Stretch goal: run 20 past cases through a draft-only agent and measure how often
    B. Approves the plan, and approves again before an agent changes the user's access
    C. Writes the plan and assigns each sub-task by hand
    D. Checks every sub-task before the next one starts
+7. To estimate what agents will do to knowledge work, Chapados pairs a top-down with a bottom-up assessment. Why both?
+   A. The top-down one is fast to run, and the bottom-up one is cheap
+   B. One covers many tasks but is blurry; the other is detailed but incomplete
+   C. Only together can they fill the O*NET database
+   D. They measure the same rate on two different models
 
 <details><summary>Show answers</summary>
 
@@ -171,13 +195,14 @@ Stretch goal: run 20 past cases through a draft-only agent and measure how often
 4. B. The database state is checked, so other valid paths also pass.
 5. B. In the ServiceNow form-filling case study the slides call the student 330 times cheaper.
 6. B. An orchestrator shows her the plan, and the agent that would change the access asks again. The agents do everything else.
+7. B. The top-down guess covers every task but is blurry; the bottom-up rate is detailed but covers few tasks. Together they triangulate how fast job descriptions will change.
 
 </details>
 
 ## Sources
 
 - **Lecture:** Burak Gokturk, "Enterprise trends for generative AI, and key components of building successful agents/applications", UC Berkeley LLM Agents MOOC (Fall 2024): [video](https://www.youtube.com/watch?v=Sy1psHS3w3I) · [guide](../lectures/f24-04-enterprise-trends-for-generative-ai-and-key.md), used at [feedback-loop anecdote](https://www.youtube.com/watch?v=Sy1psHS3w3I&t=120), [search is fundamental](https://www.youtube.com/watch?v=Sy1psHS3w3I&t=720), [trends](https://www.youtube.com/watch?v=Sy1psHS3w3I&t=960), [success factors and grounding](https://www.youtube.com/watch?v=Sy1psHS3w3I&t=1800), [adaptation ladder](https://www.youtube.com/watch?v=Sy1psHS3w3I&t=2280), [distillation](https://www.youtube.com/watch?v=Sy1psHS3w3I&t=2640), [grounding remedies](https://www.youtube.com/watch?v=Sy1psHS3w3I&t=2880), [prompt management and evaluation](https://www.youtube.com/watch?v=Sy1psHS3w3I&t=3480)
-- **Lecture:** Nicolas Chapados, "AI Agents for Enterprise Workflows", UC Berkeley LLM Agents MOOC (Fall 2024): [video](https://www.youtube.com/watch?v=-yf-e-9FvOc) · [guide](../lectures/f24-07-ai-agents-for-enterprise-workflows.md), used at [framing](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=0), [help-desk example](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=120), [agent types](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=480), [automation levels](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=720), [tapes](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=1200), [case study](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=1800), [end-state checks](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=2400), [two approvals](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=3601)
+- **Lecture:** Nicolas Chapados, "AI Agents for Enterprise Workflows", UC Berkeley LLM Agents MOOC (Fall 2024): [video](https://www.youtube.com/watch?v=-yf-e-9FvOc) · [guide](../lectures/f24-07-ai-agents-for-enterprise-workflows.md), used at [framing](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=0), [help-desk example](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=120), [agent types](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=480), [automation levels](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=720), [tapes](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=1200), [case study](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=1800), [end-state checks](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=2400), [two approvals](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=3601), [web agent that asks](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=960), [impact on knowledge work](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=3840), [two assessments](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=3960), [centaur and cyborg](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=4080)
 
 ## Next
 

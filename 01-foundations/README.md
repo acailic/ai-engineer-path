@@ -20,11 +20,11 @@ It is written for a software engineer who knows Python, Git and the terminal. Yo
 |---|---|---|---|---|
 | 01 | [Machine Learning in a Nutshell for Software Engineers](01-machine-learning-in-a-nutshell.md) | Foundation | 25 min | Why can't unit tests verify a learned model? |
 | 02 | [How Large Language Models Are Trained](02-how-large-language-models-are-trained.md) | Foundation | 30 min | What is a base model, and how was it built? |
-| 03 | [From Base Model to Assistant: Post-Training](03-from-base-model-to-assistant-post-training.md) | Practitioner | 30 min | What turns a text-continuer into an assistant that reasons? |
-| 04 | [Using LLMs: Tokens, Context and Sampling](04-using-llms-tokens-context-and-sampling.md) | Foundation | 25 min | What do the API settings do, and what does a call cost? |
-| 05 | [Prompting and In-Context Learning](05-prompting-and-in-context-learning.md) | Foundation | 25 min | Why do examples and reasoning steps change behavior? |
-| 06 | [Reasoning in LLMs: From Chain-of-Thought to Search](06-reasoning-in-llms-from-chain-of-thought-to-search.md) | Practitioner | 30 min | When do several samples or a search beat one answer? |
-| 07 | [Why LLM Outputs Are Noisy, and What To Do About It](07-why-llm-outputs-are-noisy.md) | Practitioner | 25 min | Is this score difference real? |
+| 03 | [From Base Model to Assistant: Post-Training](03-from-base-model-to-assistant-post-training.md) | Practitioner | 31 min | What turns a text-continuer into an assistant that reasons? |
+| 04 | [Using LLMs: Tokens, Context and Sampling](04-using-llms-tokens-context-and-sampling.md) | Foundation | 30 min | What do the API settings do, and what does a call cost? |
+| 05 | [Prompting and In-Context Learning](05-prompting-and-in-context-learning.md) | Foundation | 26 min | Why do examples and reasoning steps change behavior? |
+| 06 | [Reasoning in LLMs: From Chain-of-Thought to Search](06-reasoning-in-llms-from-chain-of-thought-to-search.md) | Practitioner | 32 min | When do several samples or a search beat one answer? |
+| 07 | [Why LLM Outputs Are Noisy, and What To Do About It](07-why-llm-outputs-are-noisy.md) | Practitioner | 28 min | Is this score difference real? |
 | 08 | [A Short History of LLM Agents](08-a-short-history-of-llm-agents.md) | Foundation | 20 min | What is an agent, and where did the idea come from? |
 
 **Levels.** *Foundation* chapters need no ML background. *Practitioner* chapters assume the Foundation chapters before them and help you at work.

@@ -10,11 +10,11 @@ Evaluation is treated here as a software engineering activity. A harness is test
 |---|---|---|---|---|
 | 01 | [Evaluation Is the Product](01-evaluation-is-the-product.md) | Practitioner | 20 min | Place any "does it work" question at one of four levels and run a development loop driven by evidence |
 | 02 | [A Minimal Evaluation Harness](02-a-minimal-eval-harness.md) | Practitioner | 25 min | Run a 170-line Python harness with no API key and read its report |
-| 03 | [LLM-as-a-Judge and Rubrics](03-llm-as-a-judge-and-rubrics.md) | Practitioner | 20 min | Write a rubric, turn it into a judge prompt, and calibrate the judge against human labels |
-| 04 | [Evaluating Agents: Trajectories and Environments](04-evaluating-agents-trajectories-and-environments.md) | Practitioner | 25 min | Grade an agent on its route and on the state it leaves behind, in a resettable fake environment |
+| 03 | [LLM-as-a-Judge and Rubrics](03-llm-as-a-judge-and-rubrics.md) | Practitioner | 22 min | Write a rubric, turn it into a judge prompt, and calibrate the judge against human labels |
+| 04 | [Evaluating Agents: Trajectories and Environments](04-evaluating-agents-trajectories-and-environments.md) | Practitioner | 31 min | Grade an agent on its route and on the state it leaves behind, in a resettable fake environment |
 | 05 | [Statistics for Evals: Error Bars and Significance](05-statistics-for-evals.md) | Practitioner | 25 min | Compute a standard error and a paired comparison, and recognize a difference that is not evidence |
 | 06 | [Evaluating Capabilities and Risks](06-evaluating-capabilities-and-risks.md) | Professional | 15 min | Explain a dangerous-capability evaluation and a responsible scaling policy, and write capability tiers |
-| 07 | [Evals in Production](07-evals-in-production.md) | Practitioner | 20 min | Trace every attempt, choose online metrics, gate changes, and feed failures back into the dataset |
+| 07 | [Evals in Production](07-evals-in-production.md) | Practitioner | 22 min | Trace every attempt, choose online metrics, gate changes, and feed failures back into the dataset |
 | 08 | [Case Study: Berkeley's Green Agent and White Agent Project](08-case-study-the-green-agent-and-white-agent-project.md) | Practitioner | 15 min | Describe a course project that asks students to build the evaluator first |
 
 ## How to read this part

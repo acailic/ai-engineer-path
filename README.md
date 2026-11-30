@@ -83,7 +83,7 @@ It does not mean training a frontier model. It does not replace experience with 
 
 One guide per lecture of the five video courses, in [`lectures/`](lectures/README.md). A guide maps a whole lecture, part by part, and names for each part the chapter section that teaches the same thing; where no chapter teaches it, the guide explains the part itself.
 
-**All 77 guides are written, one for each lecture of the five video courses (complete on 2026-11-27).** The table is regenerated from the files.
+**All 77 guides are written, one for each lecture of the five video courses (complete on 2026-11-30).** The table is regenerated from the files.
 
 | Course | Guides | Lectures |
 |---|---|---|
@@ -93,7 +93,7 @@ One guide per lecture of the five video courses, in [`lectures/`](lectures/READM
 | MIT 6.5940 TinyML and Efficient Deep Learning Computing (Fall 2024) | 23 | 23 |
 | Stanford CS336 Language Modeling from Scratch (Spring 2026) | 18 | 18 |
 
-In the guides: 1,207 parts of lectures, of which 55 (5%) are taught by no chapter and are explained only in the guide.
+In the guides: 1,207 parts of lectures, of which 52 (4%) are taught by no chapter and are explained only in the guide.
 
 What is checked: each guide passes an automatic check before it is published (the parts cover the lecture end to end, every part links to its moment in the video, every link to a chapter section resolves, no passage is copied from the lecture). What is not checked: no person has read a guide against its lecture. An AI reviewer read every guide a second time against the whole lecture on 2026-11-26 and corrected it. If a guide and the lecture disagree, the lecture wins.
 
@@ -105,25 +105,25 @@ What is checked: each guide passes an automatic check before it is published (th
 |---|---|---|---|
 | [Machine Learning in a Nutshell for Software Engineers](01-foundations/01-machine-learning-in-a-nutshell.md) | Foundation | 25 min | A model is fitted to data; quality is a statistic |
 | [How Large Language Models Are Trained](01-foundations/02-how-large-language-models-are-trained.md) | Foundation | 30 min | Next-token prediction, pre-training, the base model |
-| [From Base Model to Assistant: Post-Training](01-foundations/03-from-base-model-to-assistant-post-training.md) | Practitioner | 30 min | SFT, preference tuning, RLVR, open recipes |
-| [Using LLMs: Tokens, Context and Sampling](01-foundations/04-using-llms-tokens-context-and-sampling.md) | Foundation | 25 min | Tokens, the context window, temperature, cost and latency |
-| [Prompting and In-Context Learning](01-foundations/05-prompting-and-in-context-learning.md) | Foundation | 25 min | Instructions, examples, versioned and tested prompts |
-| [Reasoning in LLMs: From Chain-of-Thought to Search](01-foundations/06-reasoning-in-llms-from-chain-of-thought-to-search.md) | Practitioner | 30 min | Self-consistency, search, compute at inference time |
-| [Why LLM Outputs Are Noisy, and What To Do About It](01-foundations/07-why-llm-outputs-are-noisy.md) | Practitioner | 25 min | Sampling noise, semantic noise, error bars |
+| [From Base Model to Assistant: Post-Training](01-foundations/03-from-base-model-to-assistant-post-training.md) | Practitioner | 31 min | SFT, preference tuning, RLVR, open recipes |
+| [Using LLMs: Tokens, Context and Sampling](01-foundations/04-using-llms-tokens-context-and-sampling.md) | Foundation | 30 min | Tokens, the context window, temperature, cost and latency |
+| [Prompting and In-Context Learning](01-foundations/05-prompting-and-in-context-learning.md) | Foundation | 26 min | Instructions, examples, versioned and tested prompts |
+| [Reasoning in LLMs: From Chain-of-Thought to Search](01-foundations/06-reasoning-in-llms-from-chain-of-thought-to-search.md) | Practitioner | 32 min | Self-consistency, search, compute at inference time |
+| [Why LLM Outputs Are Noisy, and What To Do About It](01-foundations/07-why-llm-outputs-are-noisy.md) | Practitioner | 28 min | Sampling noise, semantic noise, error bars |
 | [A Short History of LLM Agents](01-foundations/08-a-short-history-of-llm-agents.md) | Foundation | 20 min | What an agent is; the workflow-to-agent spectrum |
 
 ### [Part 02 · Building agents](02-building-agents/README.md)
 
 | Chapter | Level | Read | What it covers |
 |---|---|---|---|
-| [The Anatomy of an Agent](02-building-agents/01-the-anatomy-of-an-agent.md) | Practitioner | 30 min | The five parts of an agent; a loop in plain Python |
+| [The Anatomy of an Agent](02-building-agents/01-the-anatomy-of-an-agent.md) | Practitioner | 35 min | The five parts of an agent; a loop in plain Python |
 | [Tool Design and Function Calling](02-building-agents/02-tool-design-and-function-calling.md) | Practitioner | 30 min | Contracts, descriptions, error messages, retries |
-| [Planning, Search and Decision-Making](02-building-agents/03-planning-search-and-decision-making.md) | Practitioner | 30 min | Six ways an agent chooses its next action |
-| [Memory and Knowledge for Agents](02-building-agents/04-memory-and-knowledge-for-agents.md) | Practitioner | 30 min | Compaction, long-term memory, retrieval |
-| [Compound AI Systems and DSPy](02-building-agents/05-compound-ai-systems-and-dspy.md) | Practitioner | 30 min | Pipelines of narrow model calls, and optimizing them |
+| [Planning, Search and Decision-Making](02-building-agents/03-planning-search-and-decision-making.md) | Practitioner | 37 min | Six ways an agent chooses its next action |
+| [Memory and Knowledge for Agents](02-building-agents/04-memory-and-knowledge-for-agents.md) | Practitioner | 33 min | Compaction, long-term memory, retrieval |
+| [Compound AI Systems and DSPy](02-building-agents/05-compound-ai-systems-and-dspy.md) | Practitioner | 36 min | Pipelines of narrow model calls, and optimizing them |
 | [How Agent System Designs Evolve](02-building-agents/06-how-agent-system-designs-evolve.md) | Practitioner | 15 min | A timeline from wrappers to context engineering |
-| [Coding Agents](02-building-agents/07-coding-agents.md) | Practitioner | 30 min | Sandboxes, action spaces, the agent-computer interface |
-| [Training Models for Agentic Tasks](02-building-agents/08-training-models-for-agentic-tasks.md) | Professional | 30 min | Trajectories, verifiers, reward hacking |
+| [Coding Agents](02-building-agents/07-coding-agents.md) | Practitioner | 34 min | Sandboxes, action spaces, the agent-computer interface |
+| [Training Models for Agentic Tasks](02-building-agents/08-training-models-for-agentic-tasks.md) | Professional | 33 min | Trajectories, verifiers, reward hacking |
 
 ### [Part 03 · Evaluation: knowing whether it works](03-evaluation/README.md)
 
@@ -131,47 +131,47 @@ What is checked: each guide passes an automatic check before it is published (th
 |---|---|---|---|
 | [Evaluation Is the Product](03-evaluation/01-evaluation-is-the-product.md) | Practitioner | 20 min | Four levels of evaluation; a loop driven by evidence |
 | [A Minimal Evaluation Harness](03-evaluation/02-a-minimal-eval-harness.md) | Practitioner | 25 min | A plain-Python harness: metrics, slices, a gate |
-| [LLM-as-a-Judge and Rubrics](03-evaluation/03-llm-as-a-judge-and-rubrics.md) | Practitioner | 20 min | Rubrics, judge biases, calibration against people |
-| [Evaluating Agents: Trajectories and Environments](03-evaluation/04-evaluating-agents-trajectories-and-environments.md) | Practitioner | 25 min | Outcomes, routes, resettable environments, user simulators |
+| [LLM-as-a-Judge and Rubrics](03-evaluation/03-llm-as-a-judge-and-rubrics.md) | Practitioner | 22 min | Rubrics, judge biases, calibration against people |
+| [Evaluating Agents: Trajectories and Environments](03-evaluation/04-evaluating-agents-trajectories-and-environments.md) | Practitioner | 31 min | Outcomes, routes, resettable environments, user simulators |
 | [Statistics for Evals: Error Bars and Significance](03-evaluation/05-statistics-for-evals.md) | Practitioner | 25 min | Standard errors, intervals, paired comparisons |
 | [Evaluating Capabilities and Risks](03-evaluation/06-evaluating-capabilities-and-risks.md) | Professional | 15 min | Dangerous-capability evaluations and capability tiers |
-| [Evals in Production](03-evaluation/07-evals-in-production.md) | Practitioner | 20 min | Traces, online metrics, gates, the data flywheel |
+| [Evals in Production](03-evaluation/07-evals-in-production.md) | Practitioner | 22 min | Traces, online metrics, gates, the data flywheel |
 | [Case Study: Berkeley's Green Agent and White Agent Project](03-evaluation/08-case-study-the-green-agent-and-white-agent-project.md) | Practitioner | 15 min | The course project that builds the evaluator first |
 
 ### [Part 04 · Safety and security](04-safety-and-security/README.md)
 
 | Chapter | Level | Read | What it covers |
 |---|---|---|---|
-| [Threat Modeling LLM Applications and Agents](04-safety-and-security/01-threat-modeling-llm-applications-and-agents.md) | Practitioner | 25 min | Assets, attackers, trust boundaries, security levels |
+| [Threat Modeling LLM Applications and Agents](04-safety-and-security/01-threat-modeling-llm-applications-and-agents.md) | Practitioner | 26 min | Assets, attackers, trust boundaries, security levels |
 | [Jailbreaks and Prompt Injection](04-safety-and-security/02-jailbreaks-and-prompt-injection.md) | Practitioner | 25 min | Why instructions and data share one channel |
-| [Agent-Specific Attacks](04-safety-and-security/03-agent-specific-attacks.md) | Practitioner | 25 min | Memory, retrieval, tool and environment poisoning |
+| [Agent-Specific Attacks](04-safety-and-security/03-agent-specific-attacks.md) | Practitioner | 27 min | Memory, retrieval, tool and environment poisoning |
 | [Defenses: Guardrails, Detection and Secure Design](04-safety-and-security/04-defenses-guardrails-detection-and-secure-design.md) | Practitioner | 30 min | Layers of defense, from filters to policy gates |
 | [Runtime Monitoring and Detection](04-safety-and-security/05-runtime-monitoring-and-detection.md) | Professional | 20 min | Where runtime protections sit, and what they cost |
 | [Red-Teaming and Safety Evaluation](04-safety-and-security/06-red-teaming-and-safety-evaluation.md) | Practitioner | 25 min | An attack suite, the attack success rate, a safety gate |
-| [Trustworthiness Beyond Injection](04-safety-and-security/07-trustworthiness-beyond-injection.md) | Practitioner | 25 min | Leaked data, stereotyping, unequal decisions, hidden limits |
-| [AI for Cyber Defense and Vulnerability Detection](04-safety-and-security/08-ai-for-cyber-defense-and-vulnerability-detection.md) | Practitioner | 25 min | Agents that find vulnerabilities with tools |
+| [Trustworthiness Beyond Injection](04-safety-and-security/07-trustworthiness-beyond-injection.md) | Practitioner | 26 min | Leaked data, stereotyping, unequal decisions, hidden limits |
+| [AI for Cyber Defense and Vulnerability Detection](04-safety-and-security/08-ai-for-cyber-defense-and-vulnerability-detection.md) | Practitioner | 34 min | Agents that find vulnerabilities with tools |
 | [Policy, Governance and Standards](04-safety-and-security/09-policy-governance-and-standards.md) | Professional | 20 min | Marginal risk, evidence gates, a dated map of standards |
 
 ### [Part 05 · Frameworks, infrastructure and multi-agent systems](05-frameworks-and-multi-agent/README.md)
 
 | Chapter | Level | Read | What it covers |
 |---|---|---|---|
-| [The Agent Framework Landscape](05-frameworks-and-multi-agent/01-the-agent-framework-landscape.md) | Practitioner | 12 min | Choosing a framework against a hand-written baseline |
+| [The Agent Framework Landscape](05-frameworks-and-multi-agent/01-the-agent-framework-landscape.md) | Practitioner | 18 min | Choosing a framework against a hand-written baseline |
 | [AutoGen: Conversation Programming](05-frameworks-and-multi-agent/02-autogen-conversation-programming.md) | Practitioner | 14 min | Agents as conversational peers; a tiny runtime |
 | [LlamaIndex: Building a Knowledge Assistant](05-frameworks-and-multi-agent/03-llamaindex-knowledge-assistants.md) | Practitioner | 13 min | Parsing, indexing and retrieval over private data |
-| [Multi-Agent Systems I: Games and Self-Play](05-frameworks-and-multi-agent/04-multi-agent-systems-i-games-and-self-play.md) | Practitioner | 13 min | What self-play teaches, and where language helps |
-| [Multi-Agent Systems II: The LLM Era](05-frameworks-and-multi-agent/05-multi-agent-systems-ii-the-llm-era.md) | Practitioner | 15 min | When run-time multi-agent designs pay off |
+| [Multi-Agent Systems I: Games and Self-Play](05-frameworks-and-multi-agent/04-multi-agent-systems-i-games-and-self-play.md) | Practitioner | 19 min | What self-play teaches, and where language helps |
+| [Multi-Agent Systems II: The LLM Era](05-frameworks-and-multi-agent/05-multi-agent-systems-ii-the-llm-era.md) | Practitioner | 20 min | When run-time multi-agent designs pay off |
 | [Agent Infrastructure: Sandboxes, Browser Use and Protocols](05-frameworks-and-multi-agent/06-agent-infrastructure-sandboxes-browser-use-and-protocols.md) | Practitioner | 16 min | Sandboxes, computer use, the Model Context Protocol |
-| [Agents in the Enterprise](05-frameworks-and-multi-agent/07-agents-in-the-enterprise.md) | Practitioner | 12 min | Grounding, levels of automation, a ladder of costs |
+| [Agents in the Enterprise](05-frameworks-and-multi-agent/07-agents-in-the-enterprise.md) | Practitioner | 19 min | Grounding, levels of automation, a ladder of costs |
 
 ### [Part 06 · Frontier applications](06-frontier-applications/README.md)
 
 | Chapter | Level | Read | What it covers |
 |---|---|---|---|
-| [Multimodal Agents: Web and Computer Use](06-frontier-applications/01-multimodal-agents-web-and-computer-use.md) | Practitioner | 10 min | Why agents that click through interfaces still fail |
-| [Embodied Agents and Robotics](06-frontier-applications/02-embodied-agents-and-robotics.md) | Practitioner | 10 min | Trial and error, rewards, simulated data |
-| [Agents for Scientific Discovery](06-frontier-applications/03-agents-for-scientific-discovery.md) | Practitioner | 10 min | Virtual Lab, Paper2Agent, levels of access |
-| [Agents for Formal Mathematics](06-frontier-applications/04-agents-for-formal-mathematics.md) | Professional | 12 min | Proof assistants as verifiers; AlphaProof |
+| [Multimodal Agents: Web and Computer Use](06-frontier-applications/01-multimodal-agents-web-and-computer-use.md) | Practitioner | 19 min | Why agents that click through interfaces still fail |
+| [Embodied Agents and Robotics](06-frontier-applications/02-embodied-agents-and-robotics.md) | Practitioner | 18 min | Trial and error, rewards, simulated data |
+| [Agents for Scientific Discovery](06-frontier-applications/03-agents-for-scientific-discovery.md) | Practitioner | 18 min | Virtual Lab, Paper2Agent, levels of access |
+| [Agents for Formal Mathematics](06-frontier-applications/04-agents-for-formal-mathematics.md) | Professional | 21 min | Proof assistants as verifiers; AlphaProof |
 | [What Frontier Domains Teach About Agents](06-frontier-applications/05-what-frontier-domains-teach-about-agents.md) | Practitioner | 10 min | Environments, verifiers, search, tools, evaluation |
 
 ### [Part 07 · ML in production: from idea to deployed system](07-ml-in-production/README.md)
@@ -198,29 +198,29 @@ What is checked: each guide passes an automatic check before it is published (th
 | [Slicing: Finding Where the Model Fails](08-quality-assurance/03-slicing.md) | Practitioner | 28 min | Quality per group, and a search for failing slices |
 | [Testing Without Oracles](08-quality-assurance/04-testing-without-oracles.md) | Practitioner | 26 min | Behavioral tests, invariants, differential testing |
 | [Testing Generative and LLM Components](08-quality-assurance/05-testing-generative-and-llm-components.md) | Practitioner | 30 min | Rubrics as a test suite; judges in CI |
-| [Data Quality](08-quality-assurance/06-data-quality.md) | Practitioner | 24 min | Fitness for use, linting, four kinds of drift |
-| [Pipeline Quality](08-quality-assurance/07-pipeline-quality.md) | Practitioner | 22 min | Making pipeline failures loud |
+| [Data Quality](08-quality-assurance/06-data-quality.md) | Practitioner | 30 min | Fitness for use, linting, four kinds of drift |
+| [Pipeline Quality](08-quality-assurance/07-pipeline-quality.md) | Practitioner | 28 min | Making pipeline failures loud |
 | [System Quality: End-to-End Tests and Guardrails](08-quality-assurance/08-system-quality-end-to-end-tests-and-guardrails.md) | Practitioner | 28 min | Testing composed systems; guardrails in plain code |
 | [Testing and Experimenting in Production](08-quality-assurance/09-testing-and-experimenting-in-production.md) | Practitioner | 28 min | Telemetry, shadow, canary and A/B releases, rollback |
-| [Process Models: Planning and Iteration](08-quality-assurance/10-process-models-planning-and-iteration.md) | Practitioner | 16 min | A model track and a system track, planned apart |
-| [Teams and Technical Debt](08-quality-assurance/11-teams-and-technical-debt.md) | Practitioner | 16 min | Ownership across a feature; a register of debt |
-| [Responsible Engineering, Versioning and Reproducibility](08-quality-assurance/12-responsible-engineering-versioning-and-reproducibility.md) | Practitioner | 18 min | Versioning code, prompts, data and models |
-| [Explainability, Fairness and Safety](08-quality-assurance/13-explainability-fairness-and-safety.md) | Practitioner | 20 min | Explanation tools, three fairness criteria, hazards |
+| [Process Models: Planning and Iteration](08-quality-assurance/10-process-models-planning-and-iteration.md) | Practitioner | 22 min | A model track and a system track, planned apart |
+| [Teams and Technical Debt](08-quality-assurance/11-teams-and-technical-debt.md) | Practitioner | 25 min | Ownership across a feature; a register of debt |
+| [Responsible Engineering, Versioning and Reproducibility](08-quality-assurance/12-responsible-engineering-versioning-and-reproducibility.md) | Practitioner | 26 min | Versioning code, prompts, data and models |
+| [Explainability, Fairness and Safety](08-quality-assurance/13-explainability-fairness-and-safety.md) | Practitioner | 26 min | Explanation tools, three fairness criteria, hazards |
 | [Security, Privacy, Transparency and Accountability](08-quality-assurance/14-security-privacy-transparency-and-accountability.md) | Practitioner | 19 min | Attacks on ML, privacy, the right to appeal |
 
 ### [Part 09 · Efficient deep learning and edge AI](09-efficient-deep-learning/README.md)
 
 | Chapter | Level | Read | What it covers |
 |---|---|---|---|
-| [Why Efficiency Matters](09-efficient-deep-learning/01-why-efficiency-matters.md) | Foundation | 10 min | Storage, memory, compute, energy; where to win |
-| [Neural Network Basics for Efficiency](09-efficient-deep-learning/02-neural-network-basics-for-efficiency.md) | Foundation | 18 min | Counting a layer's parameters, memory and operations |
-| [Pruning and Sparsity](09-efficient-deep-learning/03-pruning-and-sparsity.md) | Practitioner | 20 min | Removing weights so that the model really runs faster |
-| [Quantization](09-efficient-deep-learning/04-quantization.md) | Practitioner | 22 min | Fewer bits per number, with little loss of quality |
-| [Neural Architecture Search](09-efficient-deep-learning/05-neural-architecture-search.md) | Practitioner | 15 min | Search spaces, search strategies, hardware-aware search |
-| [Knowledge Distillation](09-efficient-deep-learning/06-knowledge-distillation.md) | Practitioner | 18 min | A small student learns from a large teacher |
+| [Why Efficiency Matters](09-efficient-deep-learning/01-why-efficiency-matters.md) | Foundation | 18 min | Storage, memory, compute, energy; where to win |
+| [Neural Network Basics for Efficiency](09-efficient-deep-learning/02-neural-network-basics-for-efficiency.md) | Foundation | 21 min | Counting a layer's parameters, memory and operations |
+| [Pruning and Sparsity](09-efficient-deep-learning/03-pruning-and-sparsity.md) | Practitioner | 22 min | Removing weights so that the model really runs faster |
+| [Quantization](09-efficient-deep-learning/04-quantization.md) | Practitioner | 26 min | Fewer bits per number, with little loss of quality |
+| [Neural Architecture Search](09-efficient-deep-learning/05-neural-architecture-search.md) | Practitioner | 17 min | Search spaces, search strategies, hardware-aware search |
+| [Knowledge Distillation](09-efficient-deep-learning/06-knowledge-distillation.md) | Practitioner | 23 min | A small student learns from a large teacher |
 | [TinyML: Microcontrollers and TinyEngine](09-efficient-deep-learning/07-tinyml-microcontrollers-and-tinyengine.md) | Practitioner | 19 min | Models that fit in kilobytes of memory |
-| [Efficient LLM Inference and Deployment](09-efficient-deep-learning/08-efficient-llm-inference-and-deployment.md) | Practitioner | 24 min | Weights, the KV cache, prefill, decode, batching |
-| [LLM Post-Training and On-Device Training](09-efficient-deep-learning/09-llm-post-training-and-on-device-training.md) | Practitioner | 15 min | Adapters, LoRA, the memory of a fine-tuning run |
+| [Efficient LLM Inference and Deployment](09-efficient-deep-learning/08-efficient-llm-inference-and-deployment.md) | Practitioner | 26 min | Weights, the KV cache, prefill, decode, batching |
+| [LLM Post-Training and On-Device Training](09-efficient-deep-learning/09-llm-post-training-and-on-device-training.md) | Practitioner | 16 min | Adapters, LoRA, the memory of a fine-tuning run |
 | [Efficient Vision, Generative Models and Distributed Training](09-efficient-deep-learning/10-efficient-vision-generative-models-and-distributed-training.md) | Practitioner | 12 min | A map of three areas: vision, generative models, training across machines |
 | [Vision Transformers](09-efficient-deep-learning/12-vision-transformers.md) | Practitioner | 21 min | Patches as tokens; window, linear and sparse attention |
 | [Efficient GANs, Video and Point-Cloud Models](09-efficient-deep-learning/13-gans-video-and-point-clouds.md) | Practitioner | 21 min | GAN compression, little data, video, point clouds |
@@ -233,18 +233,18 @@ What is checked: each guide passes an automatic check before it is published (th
 
 | Chapter | Level | Read | What it covers |
 |---|---|---|---|
-| [The Language Modeling Pipeline and Tokenization](10-llm-internals/01-the-language-modeling-pipeline-and-tokenization.md) | Practitioner | 16 min | From bytes to tokens; a BPE tokenizer from scratch |
+| [The Language Modeling Pipeline and Tokenization](10-llm-internals/01-the-language-modeling-pipeline-and-tokenization.md) | Practitioner | 21 min | From bytes to tokens; a BPE tokenizer from scratch |
 | [Resource Accounting: FLOPs, Memory and Arithmetic Intensity](10-llm-internals/02-resource-accounting-flops-memory-and-arithmetic-intensity.md) | Practitioner | 15 min | Pen-and-paper accounting for a training run |
-| [Transformer Architectures and Hyperparameters](10-llm-internals/03-transformer-architectures-and-hyperparameters.md) | Practitioner | 16 min | What modern Transformers agree on, and where they differ |
+| [Transformer Architectures and Hyperparameters](10-llm-internals/03-transformer-architectures-and-hyperparameters.md) | Practitioner | 21 min | What modern Transformers agree on, and where they differ |
 | [Attention Alternatives and Mixture of Experts](10-llm-internals/04-attention-alternatives-and-mixture-of-experts.md) | Professional | 15 min | Cheaper attention; more parameters without the compute |
-| [GPUs, TPUs and Kernels](10-llm-internals/05-gpus-tpus-and-kernels.md) | Professional | 16 min | How accelerators work; what makes training fast |
-| [Parallelism](10-llm-internals/06-parallelism.md) | Professional | 15 min | Training on many GPUs |
+| [GPUs, TPUs and Kernels](10-llm-internals/05-gpus-tpus-and-kernels.md) | Professional | 21 min | How accelerators work; what makes training fast |
+| [Parallelism](10-llm-internals/06-parallelism.md) | Professional | 21 min | Training on many GPUs |
 | [Scaling Laws](10-llm-internals/07-scaling-laws.md) | Professional | 16 min | Fitting and extrapolating the loss |
 | [Inference](10-llm-internals/08-inference.md) | Practitioner | 15 min | Why generation is limited by memory; the levers |
 | [Evaluating Language Models](10-llm-internals/09-evaluating-language-models.md) | Practitioner | 14 min | Perplexity, exams, judges, and validity |
-| [Training Data](10-llm-internals/10-training-data.md) | Practitioner | 16 min | Extraction, filtering, deduplication, mixtures |
+| [Training Data](10-llm-internals/10-training-data.md) | Practitioner | 18 min | Extraction, filtering, deduplication, mixtures |
 | [Post-Training: SFT, RLHF and RLVR](10-llm-internals/11-post-training-sft-rlhf-and-rlvr.md) | Professional | 17 min | What each stage adds; the failure modes |
-| [Alignment and Multimodality](10-llm-internals/12-alignment-and-multimodality.md) | Professional | 14 min | Alignment as the course defines it; images as tokens |
+| [Alignment and Multimodality](10-llm-internals/12-alignment-and-multimodality.md) | Professional | 19 min | Alignment as the course defines it; images as tokens |
 | [Building Your Own: A Roadmap Through the Assignments](10-llm-internals/13-building-your-own-a-roadmap-through-the-assignments.md) | Practitioner | 14 min | Five assignments, their order and their compute |
 
 ### [Part 11 · Professional practice: capstones and checklists](11-professional-practice/README.md)
@@ -281,7 +281,7 @@ The [lecture guides](lectures/README.md) were made the same way, from the same m
 
 The chapters were checked in two ways, described in [VERIFICATION.md](VERIFICATION.md) with the results per part.
 
-**Automated checks, run on 2026-11-25.** All 2,636 internal links resolved at that point; the count is 5,222 with the lecture guides, all resolving on 2026-11-27. All 119 arXiv citations (103 papers) were compared with the arXiv record; the check was repeated on 2026-11-27 with 120 citations (102 papers), and four older ones differ in form only, by a year or by the capitalization of a title. All 1,459 links to a moment in a lecture were checked against the transcript at that moment; on 2026-11-26 the label and the seconds of each of the 1,622 links in the chapters and guides were checked against each other. No chapter shares more than 23 words in a row with a source. The 66 standalone Python listings run (the five added with the new chapters of part 09 ran on 2026-11-27), and 16 tests pass.
+**Automated checks, run on 2026-11-25.** All 2,636 internal links resolved at that point; the count is 5,222 with the lecture guides, all resolving on 2026-11-30. All 119 arXiv citations (103 papers) were compared with the arXiv record; the check was repeated on 2026-11-27 with 120 citations (102 papers), and four older ones differ in form only, by a year or by the capitalization of a title. All 1,459 links to a moment in a lecture were checked against the transcript at that moment; on 2026-11-26 the label and the seconds of each of the 1,622 links in the chapters and guides were checked against each other. No chapter shares more than 23 words in a row with a source. The 66 standalone Python listings run (the five added with the new chapters of part 09 ran on 2026-11-27), and 16 tests pass.
 
 **The verification pass, 2026-11-24.** Every statement that a chapter attributes to a lecture or to the book was compared with the source at the cited place. About 1,500 statements were checked and more than 210 corrected. In 72 chapters, passages were deepened with the lecturers' own content.
 
@@ -289,7 +289,7 @@ The chapters were checked in two ways, described in [VERIFICATION.md](VERIFICATI
 
 **Lecture guides, 2026-11-25 and 2026-11-26.** All 77 lectures now have a guide: 1,207 parts. Before a guide is published, an automatic check confirms that its parts cover the lecture end to end without a gap or an overlap, that every part links to the second of the video that its heading names, that every link to a chapter section resolves, and that no run of eight or more words is copied from the lecture outside quotation marks.
 
-**Glossary, 2026-11-25.** Every row of the glossary was checked against the chapter it links to: 12 definitions corrected, 7 links moved to a better chapter, 13 duplicates merged, 16 rows removed and 24 added. The glossary has 1,393 terms.
+**Glossary, 2026-11-25.** Every row of the glossary was checked against the chapter it links to: 12 definitions corrected, 7 links moved to a better chapter, 13 duplicates merged, 16 rows removed and 24 added. The glossary has 1,401 terms.
 
 **Not verified:**
 
@@ -300,9 +300,9 @@ The chapters were checked in two ways, described in [VERIFICATION.md](VERIFICATI
 - YouTube links were not checked, and not every external link was reopened.
 - The transcripts are machine-made and can garble names. The lectures are the authority.
 - The lecture guides: they were read a second time only by AI, never by a person.
-- The chapters in parts 07 and 08 were checked statement by statement against the book *Machine Learning in Production*, and their coverage was reviewed from 2026-11-26. A word-overlap count had flagged 82 of its 399 sections as possibly reflected only in part; these sections were read against the chapters, in 10 groups. All ten groups are finished, and the sections a reader needs were added to the chapters; two short proposed texts for the chapters on models-to-systems and on goals did not fit under the 3,500-word limit and are not in the course. The review also found 35 sentences in 19 chapters that repeated the book's wording without quotation marks; all were rephrased, and the longest passage a chapter now shares with the book outside quotation marks is a paper title.
+- The chapters in parts 07 and 08 were checked statement by statement against the book *Machine Learning in Production*, and their coverage was reviewed from 2026-11-26. A word-overlap count had flagged 82 of its 399 sections as possibly reflected only in part; these sections were read against the chapters, in 10 groups. All ten groups are finished, and the sections a reader needs were added to the chapters. The last two texts had not fit under the 3,500-word limit; on 2026-11-30 their chapters were tightened and the missing statements followed: systems thinking and emergent behavior in the chapter on models-to-systems, and what makes requirements hard to gather in the chapter on goals. The review also found 35 sentences in 19 chapters that repeated the book's wording without quotation marks; all were rephrased, and the longest passage a chapter now shares with the book outside quotation marks is a paper title.
 - **The chapters enlarged from the lectures.** On 2026-11-26, 42 chapters in every part written from lectures received passages with the lecturers' own statements. Each passage was written by AI from the lecture text and then read a second time against the lecture by another AI, never by a person; that second reading corrected about one added statement in six. After that pass, 69 parts of lectures (of 1,207) were taught by no chapter.
-- **The five new chapters of part 09.** On 2026-11-27, chapters 09.12 to 09.16 were written by AI from the lectures of the MIT course, and the two chapters that had squeezed those lectures became an overview and a course summary. Each new chapter was read a second time against its lectures by another AI, never by a person; that second reading corrected 97 of the 1,022 statements it checked. The 55 parts of lectures (of 1,207) that no chapter teaches are explained only in the guides.
+- **The five new chapters of part 09.** On 2026-11-27, chapters 09.12 to 09.16 were written by AI from the lectures of the MIT course, and the two chapters that had squeezed those lectures became an overview and a course summary. Each new chapter was read a second time against its lectures by another AI, never by a person; that second reading corrected 97 of the 1,022 statements it checked. The 52 parts of lectures (of 1,207) that no chapter teaches are explained only in the guides.
 
 ## Status and gaps
 

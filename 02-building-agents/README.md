@@ -18,14 +18,14 @@ This part is for a software engineer who has finished [Part 01](../01-foundation
 
 | # | Chapter | Level | Reading | Exercise |
 |---|---|---|---|---|
-| 01 | [The Anatomy of an Agent](01-the-anatomy-of-an-agent.md) | Practitioner | 30 min | 60 min |
+| 01 | [The Anatomy of an Agent](01-the-anatomy-of-an-agent.md) | Practitioner | 35 min | 60 min |
 | 02 | [Tool Design and Function Calling](02-tool-design-and-function-calling.md) | Practitioner | 30 min | 60 min |
-| 03 | [Planning, Search and Decision-Making](03-planning-search-and-decision-making.md) | Practitioner | 30 min | 60 min |
-| 04 | [Memory and Knowledge for Agents](04-memory-and-knowledge-for-agents.md) | Practitioner | 30 min | 60 min |
-| 05 | [Compound AI Systems and DSPy](05-compound-ai-systems-and-dspy.md) | Practitioner | 30 min | 60 min |
+| 03 | [Planning, Search and Decision-Making](03-planning-search-and-decision-making.md) | Practitioner | 37 min | 60 min |
+| 04 | [Memory and Knowledge for Agents](04-memory-and-knowledge-for-agents.md) | Practitioner | 33 min | 60 min |
+| 05 | [Compound AI Systems and DSPy](05-compound-ai-systems-and-dspy.md) | Practitioner | 36 min | 60 min |
 | 06 | [How Agent System Designs Evolve](06-how-agent-system-designs-evolve.md) | Practitioner | 15 min | 30 min |
-| 07 | [Coding Agents](07-coding-agents.md) | Practitioner | 30 min | 90 min |
-| 08 | [Training Models for Agentic Tasks](08-training-models-for-agentic-tasks.md) | Professional | 30 min | 60 min |
+| 07 | [Coding Agents](07-coding-agents.md) | Practitioner | 34 min | 90 min |
+| 08 | [Training Models for Agentic Tasks](08-training-models-for-agentic-tasks.md) | Professional | 33 min | 60 min |
 
 ## How to read this part
 

@@ -13,13 +13,13 @@ In part 02 you built one agent by hand. This part answers what comes next:
 
 | # | Chapter | Reading | You learn to |
 |---|---|---|---|
-| 01 | [The Agent Framework Landscape](01-the-agent-framework-landscape.md) | 12 min | Say what a framework solves and costs, sort frameworks into five layers, and choose one against a measured baseline |
+| 01 | [The Agent Framework Landscape](01-the-agent-framework-landscape.md) | 18 min | Say what a framework solves and costs, sort frameworks into five layers, and choose one against a measured baseline |
 | 02 | [AutoGen: Conversation Programming](02-autogen-conversation-programming.md) | 14 min | Describe an agent system as a conversation between peers and build a small one in plain Python |
 | 03 | [LlamaIndex: Building a Knowledge Assistant](03-llamaindex-knowledge-assistants.md) | 13 min | Turn messy private documents into a retrieval pipeline, and add agent reasoning only where retrieval fails |
-| 04 | [Multi-Agent Systems I: Games and Self-Play](04-multi-agent-systems-i-games-and-self-play.md) | 13 min | Say when self-play finds an unbeatable strategy on its own and why cooperating with people needs human data |
-| 05 | [Multi-Agent Systems II: The LLM Era](05-multi-agent-systems-ii-the-llm-era.md) | 15 min | Decide, with a measured reason, whether a second LLM agent earns its cost |
+| 04 | [Multi-Agent Systems I: Games and Self-Play](04-multi-agent-systems-i-games-and-self-play.md) | 19 min | Say when self-play finds an unbeatable strategy on its own and why cooperating with people needs human data |
+| 05 | [Multi-Agent Systems II: The LLM Era](05-multi-agent-systems-ii-the-llm-era.md) | 20 min | Decide, with a measured reason, whether a second LLM agent earns its cost |
 | 06 | [Agent Infrastructure: Sandboxes, Browser Use and Protocols](06-agent-infrastructure-sandboxes-browser-use-and-protocols.md) | 16 min | Choose where an agent's actions run, decide between APIs and a browser, and read a tool protocol |
-| 07 | [Agents in the Enterprise](07-agents-in-the-enterprise.md) | 12 min | Take an agent from a notebook to a company workflow with sources, approvals and evaluation |
+| 07 | [Agents in the Enterprise](07-agents-in-the-enterprise.md) | 19 min | Take an agent from a notebook to a company workflow with sources, approvals and evaluation |
 
 ## How to read this part
 
@@ -67,7 +67,7 @@ Each guide maps one lecture from its first minute to its last and says where thi
 | Multi-Agent AI | Noam Brown (OpenAI) | 56:00 | 0 of 18 | [open guide](../lectures/f25-06-multi-agent-ai.md) |
 | Multi-Agent Systems in the Era of LLMs | Oriol Vinyals (Google DeepMind) | 1:00:00 | 0 of 16 | [open guide](../lectures/f25-10-multi-agent-systems-in-the-era-of-llms.md) |
 | Enterprise trends for generative AI, and key components of building successful agents/applications | Burak Gokturk (Google) | 1:04:00 | 2 of 17 | [open guide](../lectures/f24-04-enterprise-trends-for-generative-ai-and-key.md) |
-| AI Agents for Enterprise Workflows | Nicolas Chapados (ServiceNow) | 1:12:00 | 3 of 14 | [open guide](../lectures/f24-07-ai-agents-for-enterprise-workflows.md) |
+| AI Agents for Enterprise Workflows | Nicolas Chapados (ServiceNow) | 1:12:00 | 0 of 14 | [open guide](../lectures/f24-07-ai-agents-for-enterprise-workflows.md) |
 
 ## Where to go next
 

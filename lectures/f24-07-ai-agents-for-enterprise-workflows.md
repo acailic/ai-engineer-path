@@ -30,7 +30,7 @@ One access problem takes a human agent many manual steps, although a generative 
 ### [15:00–17:04](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=900) Web agent demonstration
 
 A short video shows a web agent asked for directions from a company's headquarters to a conference. It searches, reaches a maps service, and cannot find the event there. It then asks the person for more details, is told that the destination is the GTC conference, and plans again: it searches, finds the venue and enters it in the maps service. The lesson: an agent should be allowed to ask a person for clarification, and it should plan and replan on its own.
-**In this book:** nothing beyond this guide.
+**In this book:** [Agents in the Enterprise › What the practitioners say › Chapados: what deployment looks like](../05-frameworks-and-multi-agent/07-agents-in-the-enterprise.md#chapados-what-deployment-looks-like).
 
 ### [17:04–23:53](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=1024) TapeAgents: one log for building and optimizing
 
@@ -75,12 +75,12 @@ The lecture returns to the access problem from the start. Before the human agent
 ### [1:04:00–1:08:00](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=3840) Measuring the impact on knowledge work
 
 Knowledge work covers thousands of tasks. To estimate how far agents can automate them, the lecture turns to the O*NET database of the United States Bureau of Labor Statistics, which lists the tasks of every occupation, and to adoption curves published by McKinsey. Technology is only one gate on adoption. Two assessments triangulate: a top-down estimate that asks a model to rate each task, and a bottom-up rate measured on a benchmark such as WorkArena.
-**In this book:** nothing beyond this guide.
+**In this book:** [Agents in the Enterprise › What the practitioners say › Chapados: how to estimate the impact on knowledge work](../05-frameworks-and-multi-agent/07-agents-in-the-enterprise.md#chapados-how-to-estimate-the-impact-on-knowledge-work).
 
 ### [1:08:00–1:12:00](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=4080) Centaur and cyborg, then resources
 
 A study by Harvard Business School and the consulting firm BCG found two patterns in how people divide work with generative AI. In the centaur pattern the person plans the task and hands large chunks to the AI. In the cyborg pattern person and machine collaborate in a fine-grained way. Which pattern suits a person and a task is open research. The lecture ends with a timeline of agent frameworks and benchmarks and with the open-source repositories of all four tools.
-**In this book:** nothing beyond this guide.
+**In this book:** [Agents in the Enterprise › What the practitioners say › Chapados: centaur and cyborg](../05-frameworks-and-multi-agent/07-agents-in-the-enterprise.md#chapados-centaur-and-cyborg).
 
 ## What to take away
 

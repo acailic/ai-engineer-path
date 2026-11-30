@@ -9,19 +9,19 @@
 
 The triage model got better. Accuracy on the test set went from 88 to 94 percent. Three months later nothing else had moved. Customers waited as long as ever, and support leads still re-routed one ticket in five.
 
-The data scientist was doing her job. Nobody had written down what the feature was for. Each person held a different goal in their head:
+The data scientist was doing her job. Nobody had written down what the feature was for. Each person held a different goal:
 
 - The data scientist: higher accuracy.
 - The support lead: fewer re-routes.
 - The business: lower cost per resolved ticket, and no lost customers.
 
-This chapter fixes that. You write the goals down in layers, find where they pull apart, give each one a measure, and turn them into requirements.
+This chapter fixes that, layer by layer.
 
 ## The core idea
 
 ### Goals come in layers
 
-Kästner separates four layers (chapter 5). Here they are for the triage feature:
+Kästner separates four layers (chapter 5), shown here for the triage feature:
 
 | Layer | Whose goal | For the triage feature | A measure |
 |---|---|---|---|
@@ -30,23 +30,23 @@ Kästner separates four layers (chapter 5). Here they are for the triage feature
 | User | Each kind of user | Customer: a fast, correct answer. Agent: every ticket in my queue is mine to solve | Time to first correct answer. Re-route rate |
 | Model | The ML component | Predict the right category | Accuracy on an evaluation set |
 
-For a company, the organizational goal is almost always money, now or later. That goal is far away and hard to observe today. So teams watch **leading indicators**: easier-to-observe measures that they expect to move with future success. Kästner's example is the number of attorneys licensing the company's chatbot, and the ratio of new to canceled licenses. A **proxy** is any measure that stands in for something you cannot observe directly.
+For a company, the organizational goal is almost always money, now or later. That goal is far away and hard to observe today, so teams watch **leading indicators**: easier-to-observe measures expected to move with future success. Kästner's example: the number of attorneys licensing the company's chatbot, and the ratio of new to canceled licenses. A **proxy** is any measure that stands in for something you cannot observe directly.
 
 The layers are like an org chart: each exists to serve the level above. Unlike an org chart, they have no one with authority over every level, so the model layer can improve while the top layer gets worse.
 
 ### The layers pull apart
 
-Kästner's clearest example is a self-help legal chatbot from a real project (chapter 5). A company licenses it to attorneys as a marketing tool. The product goal is to look modern and to generate leads, not to give complete legal advice.
+Kästner's clearest example: a self-help legal chatbot from a real project (chapter 5). A company licenses it to attorneys as a marketing tool. The product goal is to look modern and generate leads, not to give complete legal advice.
 
 Now give the chatbot a better model. It answers more questions without an attorney. Clients are happier. Attorneys get fewer contracts, so the customer is less happy. A gain at the model layer is a loss at the user and product layers.
 
 His conclusion for that product: it is fine, even intended, for the chatbot to fail on hard questions and hand the client to an attorney. A good-enough model is good enough.
 
-Chapter 01 made the same point with Booking.com, where more accurate models did not raise sales. You find such conflicts only if you write every layer down and ask how each one relates to the others.
+Chapter 01 made the same point with Booking.com, where more accurate models did not raise sales. You find such conflicts only if you write every layer down and ask how the layers relate.
 
 ### Goals become requirements
 
-Goals are high-level requirements. Kästner suggests a chain for finding where ML helps: a goal needs **decisions**, decisions need answers to questions, and some answers can come from predictions. He uses two user-story forms, which you can fill in for the triage feature:
+Goals are high-level requirements. Kästner suggests a chain for finding where ML helps: a goal needs **decisions**, decisions need answers to questions, and some answers can come from predictions. He uses two user-story forms, here filled in for the triage feature:
 
 - "As [role], I need to make [decision] to achieve [goal]." As a support lead, I need to decide which team handles a ticket, to keep first-response time under one hour.
 - "As [role], I need to know [question] to make [decision]." As a support lead, I need to know which team can solve this ticket.
@@ -55,7 +55,7 @@ If no prediction would change a decision, the model has no job.
 
 ### Requirements live in two places: the world and the machine
 
-Kästner borrows a distinction called "the World and the Machine" (chapter 6). A goal is a statement about the real world: a state you want out there. The software, the *machine*, only touches that world through its inputs and outputs. So he splits statements three ways:
+Kästner borrows a distinction called "the World and the Machine" (chapter 6). A goal is a statement about the real world: a state you want out there. The software, the *machine*, touches that world only through its inputs and outputs, so he splits statements three ways:
 
 | Kind | About | Example for triage |
 |---|---|---|
@@ -63,11 +63,11 @@ Kästner borrows a distinction called "the World and the Machine" (chapter 6). A
 | **ASM**, an assumption | The link between them: how inputs and outputs correspond to things in the world | The ticket text reflects the customer's real problem. The category the model returns is a team that exists and takes the ticket |
 | **SPEC**, a specification | The software: what it must do | Given ticket text, return one category from the current list and a confidence, in under 200 ms |
 
-Kästner writes the link as a formula, ASM ∧ SPEC ⊨ REQ: together they must entail the requirement. The software can satisfy the requirement only while the assumptions hold. If the world breaks an assumption, no change to the code fixes the failure.
+Kästner writes the link as a formula, ASM ∧ SPEC ⊨ REQ: together they must entail the requirement. If the world breaks an assumption, no change to the code fixes the failure.
 
-He adds a fourth part, the **implementation** (IMPL): the code that is meant to match the specification. Things then go wrong in five places. The requirement itself is wrong. An assumption is incorrect, changing or missing. The specification is wrong. The parts contradict each other. The implementation differs from the specification. Engineers concentrate on the last one, he observes, because testing tools make it easy to find. In questions of safety, security, fairness and feedback loops, he finds faulty assumptions the more pressing problem.
+He adds a fourth part, the **implementation** (IMPL): the code meant to match the specification. Things then go wrong in five places. The requirement itself is wrong. An assumption is incorrect, changing or missing. The specification is wrong. The parts contradict each other. The implementation differs from the specification. Engineers concentrate on the last one, he observes, because testing tools make it easy to find. In questions of safety, security, fairness and feedback loops, he finds faulty assumptions the more pressing problem.
 
-Kästner's example is Lufthansa Flight 2904, which overran the runway at Warsaw in 1993. The requirement was never to engage the thrust reversers while the plane is in the air. The software cannot see whether a plane is in the air, so it relied on an assumption: the plane is on the ground if each landing gear carries at least 6.3 tons, or if the wheels turn faster than 72 knots. In rain and strong wind, water on the runway kept the wheels slow and the wind unloaded one gear, so neither condition held for several seconds after touchdown. The code did exactly what it was specified to do and blocked the reversers.
+Kästner's example: Lufthansa Flight 2904, which overran the runway at Warsaw in 1993. The requirement was never to engage the thrust reversers while the plane is in the air. The software cannot see that, so it relied on an assumption: the plane is on the ground if each landing gear carries at least 6.3 tons, or if the wheels turn faster than 72 knots. Rain on the runway kept the wheels slow and the wind unloaded one gear, so neither condition held for several seconds after touchdown. The code blocked the reversers, exactly as specified.
 
 **Figure 1.** How the four kinds of statement fit together.
 
@@ -105,7 +105,7 @@ Run this on one feature. It produces a one-page note.
 
 ### Three ingredients of a measure
 
-Kästner's test for a precise measure: imagine arguing in front of a judge that you met the goal, while an independent party recomputes the measure. To pass, each measure needs three ingredients.
+Kästner's test for a precise measure: imagine arguing before a judge that you met the goal, while an independent party recomputes the measure. To pass, each measure needs three ingredients.
 
 | Ingredient | Question it answers | Kästner's latency example |
 |---|---|---|
@@ -113,14 +113,12 @@ Kästner's test for a precise measure: imagine arguing in front of a judge that 
 | Data collection | Which data, gathered how? | Log the time of every request and every response on the server |
 | **Operationalization** | How do you compute the number from the data? | Keep the quickest 90 percent of requests from the previous 24 hours and report the largest latency among them |
 
-**Operationalization** is the rule that turns raw observations into a number.
-
 ### Is the measure any good?
 
 **Noise or bias?** For measurements, Kästner separates two properties that share names with classifier metrics but mean something else. The **accuracy of a measure** is how close its values lie, on average, to the true value. Its **precision** is how reliably it gives the same value when you repeat it.
 
 - Low precision is noise: visible, and it averages out over many observations.
-- Low accuracy is systematic. The measure is quietly wrong every time, so no statistic reveals it. Kästner's example is a revenue count that includes expired subscriptions.
+- Low accuracy is systematic. The measure is quietly wrong every time, so no statistic reveals it. Kästner's example: a revenue count that includes expired subscriptions.
 
 **Does it measure what you meant?** Kästner's minimum: plot the distribution of the values and inspect a sample by hand. For important measures he names three questions:
 
@@ -132,20 +130,23 @@ Kästner's test for a precise measure: imagine arguing in front of a judge that 
 
 ### Two traps
 
-- **The streetlight effect.** People measure what is easy to observe, the way a drunkard looks for his keys under the streetlight instead of where he dropped them. Kästner's example: counting chat messages as a proxy for client satisfaction, because the logs have them.
-- **Goodhart's law.** In management, this is the rule that once a measure is made a target, it stops being a good measure ([chapter 5](https://mlip-cmu.github.io/book/05-setting-and-measuring-goals.html)). Reward developers for fixing bugs and some will write bugs to fix. Kästner's advice is to set goals with measures but avoid them as incentives.
+- **The streetlight effect.** People measure what is easy to observe, like a drunkard looking for his keys under the streetlight instead of where he dropped them. Kästner's example: counting chat messages as a proxy for client satisfaction, because the logs have them.
+- **Goodhart's law.** In management, this is the rule that once a measure is made a target, it stops being a good measure ([chapter 5](https://mlip-cmu.github.io/book/05-setting-and-measuring-goals.html)). Reward developers for fixing bugs and some will write bugs to fix. Kästner's advice: use measures for goals, not for incentives.
 
 ### Bringing the stakeholders in
 
-Kästner defines a **stakeholder** as anyone with an interest in the system or affected by it, including people who never use it: regulators, responders, competitors. His advice for gathering requirements (chapter 6):
+Kästner defines a **stakeholder** as anyone with an interest in the system or affected by it, including people who never use it: regulators, responders, competitors.
 
-- Do not fill gaps with intuition, jump to technical solutions or drop messy special cases.
+Kästner lists what makes requirements hard to gather ([chapter 6](https://mlip-cmu.github.io/book/06-gathering-requirements.html)). Past the vague answers, customers tend to fixate on today's problem, not a good solution. It is easy to please the customer and miss everyone else: a design that suits the buyers can annoy emergency responders with its notifications, and concerns of minorities or regulators may never be raised. Three more concern engineers. They fill vague statements with intuition instead of asking experts or studying users. They tend to jump to technical solutions: what the technology can show, not what responders need. They like tidy solutions, so a messy case such as Parkinson's tremors that disturb the watch's readings can be dropped as awkward.
+
+His advice for gathering requirements (chapter 6):
+
 - Interview stakeholders about the problems they have, not only the solution they imagine. Users often change their mind once they see mistakes: people who wanted the fall-detecting watch to call for help automatically reversed that after it mistook a hand gesture for a fall.
 - Show, do not only ask. Interviews work better with pictures, storyboards or prototypes. In a **wizard-of-oz experiment** a person does the model's job behind the scenes, so users can try the product before the ML problem is solved.
 - Ask about trade-offs directly. Is a more accurate answer worth a longer wait or a higher price?
 - Negotiate conflicts by choosing one option, a compromise or a setting. His example: call for help after 30 seconds unless the wearer presses "I'm fine".
 - Write the result as "shall" statements, including assumptions and the responsibilities of things that are not software.
-- Expect requirements to change as prototypes appear. That is a reason to keep the note short, not a reason to skip it.
+- Expect requirements to change as prototypes appear. That is a reason to keep the note short, not to skip it.
 
 ## Worked example
 
@@ -182,33 +183,33 @@ def first_time_right_rate(log, window=timedelta(days=7)):
 print(f"{first_time_right_rate(ROUTING_LOG):.0%}")   # 2 of 3 tickets: 67%
 ```
 
-Run `python measure.py`. It prints `67%`: three tickets were routed automatically and one of them was re-routed within a week.
+Run `python measure.py`. It prints `67%`: three tickets were routed automatically and one was re-routed within a week.
 
 What to observe:
 
 - **All three ingredients are visible.** The measure is the share in the docstring. Data collection is `ROUTING_LOG`. The operationalization is the function.
 - **The definition hides three choices.** The window is seven days. Only automatically routed tickets count. A human re-route is the only accepted signal of a wrong route. Each is a decision someone can dispute, so write them next to the measure.
-- **It is a proxy.** An agent who answers an off-topic ticket without re-routing it is invisible to this measure. Pair it with time to first correct answer.
+- **It is a proxy.** An agent answering an off-topic ticket without re-routing it is invisible to this measure. Pair it with time to first correct answer.
 - **Do not make it a target.** Score agents on this number and re-routes will stop, whether or not the tickets were routed well.
 
 ### What changes for LLM and agent systems
 
 The layers stay the same. What changes is the bottom layer and the nature of the measures.
 
-The model goal is no longer plain accuracy. It is a score on an evaluation set that you wrote: labeled examples with expected outputs. Helpfulness ratings from users are proxies with known bias, since happy users rate less often than angry ones. Treat evaluation as the product's test suite: [Evaluation Is the Product](../03-evaluation/01-evaluation-is-the-product.md).
+The model goal is no longer plain accuracy but a score on an evaluation set that you wrote: labeled examples with expected outputs. Helpfulness ratings from users are proxies with known bias, since happy users rate less often than angry ones. Treat evaluation as the product's test suite: [Evaluation Is the Product](../03-evaluation/01-evaluation-is-the-product.md).
 
 The same input can produce different outputs on two runs, so a measure from one run is noisy. Run each evaluation several times and report a range, not a number.
 
 Two quality requirements move to the front. Cost per request, in tokens, is now a first-class number in the spec. So is resistance to hostile input: "a ticket containing instructions does not change the system's behavior" is a quality requirement you can test, as in [Threat Modeling LLM Applications and Agents](../04-safety-and-security/01-threat-modeling-llm-applications-and-agents.md).
 
-For an agent, write one goal layer per step and one for the whole task. The measure that matters is end-to-end task success. A high score on each step can still add up to a failed task. The ASM row grows too: an agent assumes that its tools work, that the pages it reads are honest and that its credentials are scoped. Part 02 covers the structure: [The Anatomy of an Agent](../02-building-agents/01-the-anatomy-of-an-agent.md).
+For an agent, write one goal layer per step and one for the whole task. The measure that matters is end-to-end task success. A high score on each step can still add up to a failed task. The ASM row grows too: an agent assumes its tools work, the pages it reads are honest and its credentials are scoped. Part 02 covers the structure: [The Anatomy of an Agent](../02-building-agents/01-the-anatomy-of-an-agent.md).
 
 ## What the practitioners say
 
 - **Goals are statements of intent that many actors must deliver** (chapter 5). They give the rationale for requirements and design, and they say how to measure success.
 - **Everything is measurable, at a price.** Kästner follows Douglas Hubbard's definition of measurement as "a quantitatively expressed reduction of uncertainty based on one or more observations". If you care about a property, you can detect it; if you can detect it, you can rank better against worse. Better measurements cost more, so spend according to the value of the decision.
-- **Prefer standard measures** when they exist, and state them with their conditions. For complex qualities, he recommends the **Goal-Question-Metric** approach: name the goal, list the questions that tell you whether you reached it, then pick one measure per question. It keeps you from measuring only what is convenient.
-- **Requirements engineering has a poor reputation** (chapter 6): developers see it as tedious and bureaucratic. Kästner argues that it is not all-or-nothing. Even a light analysis early surfaces insights that improve the product.
+- **Prefer standard measures** when they exist, and state them with their conditions. For complex qualities, he recommends the **Goal-Question-Metric** approach: name the goal, list the questions that tell you whether you reached it, then pick one measure per question.
+- **Requirements engineering has a poor reputation** (chapter 6): developers see it as tedious and bureaucratic. Kästner argues it is not all-or-nothing. Even a light analysis early surfaces insights that improve the product.
 - **Many safety, fairness and security problems are requirements problems.** They are difficult to fix later.
 
 ## Pitfalls
@@ -265,11 +266,11 @@ Include:
 <details><summary>Show answers</summary>
 
 1. Organizational, product, user and model.
-2. C. The model layer improved. The question is whether the routing logic, the review queue or the interface turns that into a different outcome.
-3. Inaccuracy. Repeatability shows high precision. The error is systematic, so averaging and other statistics never expose it. You find it by inspecting samples or comparing with the true value.
+2. C. The model layer improved. The question is whether the routing logic, review queue or interface turns that into a different outcome.
+3. Inaccuracy. Repeatability shows high precision. The error is systematic, so no statistic exposes it. You find it by inspecting samples or comparing with the true value.
 4. Example. REQ: a user loses no important message to the spam folder. ASM: senders of important mail do not write like spammers, and users report misfiles. SPEC: if the spam score is above 0.9, move the message to the spam folder.
 5. B. The count is convenient and says nothing about whether clients were helped. A is Goodhart's law. C and D are ordinary limits of a measure.
-6. A behavioral requirement says what the software does. A quality requirement says how well. Each quality requirement contains a value, and the conditions under which it is measured.
+6. A behavioral requirement says what the software does. A quality requirement says how well. Each contains a value and the conditions under which it is measured.
 
 </details>
 

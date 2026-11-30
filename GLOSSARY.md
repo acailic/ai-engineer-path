@@ -160,6 +160,7 @@ One definition per term, and one term per concept. The name in bold is the one t
 | **Blueprint** | A decomposition of a research proof into definitions and lemmas arranged as a dependency graph, written in LaTeX before each node is proved in Lean | [06.04](06-frontier-applications/04-agents-for-formal-mathematics.md) |
 | **Bootstrap** | Estimating uncertainty by resampling the observed data with replacement. | [01.07](01-foundations/07-why-llm-outputs-are-noisy.md) |
 | **Bootstrapping (few-shot)** | Keeping the traces of runs that passed the metric and using them as worked examples in prompts. | [02.05](02-building-agents/05-compound-ai-systems-and-dspy.md) |
+| **Bottom-up assessment** | An estimate that takes the rate at which agents complete the tasks of a benchmark such as WorkArena and maps it back to the tasks of O*NET: a detailed picture, but spotty coverage. | [05.07](05-frameworks-and-multi-agent/07-agents-in-the-enterprise.md) |
 | **Broadcast** | A message that sends the same copy of data to all nodes. | [09.15](09-efficient-deep-learning/15-distributed-training.md) |
 | **Bubble** | Time in a pipeline when some GPUs wait for others. | [10.06](10-llm-internals/06-parallelism.md) |
 | **budget forcing** | Setting the length of a model's thought at inference: when the model stops early, "wait" is appended and it goes on; a run that is too long is cut off | [01.06](01-foundations/06-reasoning-in-llms-from-chain-of-thought-to-search.md) |
@@ -183,6 +184,7 @@ One definition per term, and one term per concept. The name in bold is the one t
 | **Capture the flag (CTF)** | A security contest with small problems to solve, used as benchmarks for agents. | [04.08](04-safety-and-security/08-ai-for-cyber-defense-and-vulnerability-detection.md) |
 | **Cascade (two-phase prediction)** | A design in which a small model decides whether to call an expensive one. | [07.07](07-ml-in-production/07-deploying-a-model.md) |
 | **Catastrophic forgetting** | A neural network losing old knowledge when it learns something new. | [02.04](02-building-agents/04-memory-and-knowledge-for-agents.md) |
+| **Centaur** | A way of dividing work between a person and AI in which the person plans the task at a high level and hands large chunks of it to the AI. | [05.07](05-frameworks-and-multi-agent/07-agents-in-the-enterprise.md) |
 | **CFQ** | The Compositional Freebase Questions benchmark, on which Chen reports that dynamic least-to-most prompting beat fine-tuning on the full training set. | [01.05](01-foundations/05-prompting-and-in-context-learning.md) |
 | **Chain-of-thought (CoT)** (also called: Chain-of-thought prompting) | The reasoning steps a model writes before its final answer. Chain-of-thought prompting asks for them through worked examples or an instruction. | [01.05](01-foundations/05-prompting-and-in-context-learning.md) |
 | **Channels** | The parallel feature maps a layer outputs. | [09.13](09-efficient-deep-learning/13-gans-video-and-point-clouds.md) |
@@ -275,6 +277,7 @@ One definition per term, and one term per concept. The name in bold is the one t
 | **Cut set** | A group of basic events that together trigger the system failure. | [07.04](07-ml-in-production/04-planning-for-mistakes.md) |
 | **CVE** | A public identifier for one known vulnerability. | [04.03](04-safety-and-security/03-agent-specific-attacks.md) |
 | **CWE (Common Weakness Enumeration)** | A community-developed list, hosted by MITRE, of the kinds of software and hardware weaknesses that lead to security vulnerabilities. | [08.14](08-quality-assurance/14-security-privacy-transparency-and-accountability.md) |
+| **Cyborg** | A way of dividing work between a person and AI in which the two work through a task together at a fine grain. | [05.07](05-frameworks-and-multi-agent/07-agents-in-the-enterprise.md) |
 
 ## D
 
@@ -384,6 +387,7 @@ One definition per term, and one term per concept. The name in bold is the one t
 | **Embarrassingly parallel** | Said of work that scales by copying it, with no coordination between the copies. | [07.07](07-ml-in-production/07-deploying-a-model.md) |
 | **Embedding** | A list of numbers that stands for a piece of text, placed so that similar meanings get similar numbers. | [02.04](02-building-agents/04-memory-and-knowledge-for-agents.md) |
 | **Embodied agent** | An agent that acts through a body, physical or simulated. | [06.02](06-frontier-applications/02-embodied-agents-and-robotics.md) |
+| **Emergent behavior** | Behavior of parts combined that no part shows on its own. | [07.01](07-ml-in-production/01-from-models-to-systems-and-products.md) |
 | **Encoder** | A model part that turns an input into vectors that another model can read; a vision encoder turns an image into vectors for a language model. | [10.12](10-llm-internals/12-alignment-and-multimodality.md) |
 | **encoder-decoder** | A model whose encoder receives the prompt and whose decoder produces the answer one token after another, as the Transformer of 2017 did | [10.03](10-llm-internals/03-transformer-architectures-and-hyperparameters.md) |
 | **encoder-only** | A model made of a bidirectional encoder alone, such as BERT, whose full attention mask lets every token look at every other | [10.03](10-llm-internals/03-transformer-architectures-and-hyperparameters.md) |
@@ -874,6 +878,7 @@ One definition per term, and one term per concept. The name in bold is the one t
 
 | Term | Definition | Defined in |
 |---|---|---|
+| **O*NET** | A free database that, in the lecture's account, the US Bureau of Labor Statistics compiled: every occupation in the US economy with its tasks and skills. | [05.07](05-frameworks-and-multi-agent/07-agents-in-the-enterprise.md) |
 | **Observability** | How well you can tell what a system is doing from what it reports about itself. | [07.10](07-ml-in-production/10-planning-for-operations.md) |
 | **Observation** | What an agent receives back from its environment after an action. | [01.08](01-foundations/08-a-short-history-of-llm-agents.md) |
 | **Occupancy** | The share of a SM's thread slots that are in use. | [10.05](10-llm-internals/05-gpus-tpus-and-kernels.md) |
@@ -1319,6 +1324,7 @@ One definition per term, and one term per concept. The name in bold is the one t
 | **System prompt** | A separate input field for instructions that apply to a whole conversation. | [01.04](01-foundations/04-using-llms-tokens-context-and-sampling.md) |
 | **System test** | A test that the whole product meets its requirements end to end, which verifies that the system was built right. | [08.08](08-quality-assurance/08-system-quality-end-to-end-tests-and-guardrails.md) |
 | **System-level measure** | An online measure of the success of the whole product, such as revenue or retention, which is easy to collect and slow to move. | [08.09](08-quality-assurance/09-testing-and-experimenting-in-production.md) |
+| **Systems thinking** | The discipline that studies how a system and its environment act on each other and how the parts of a system interact. | [07.01](07-ml-in-production/01-from-models-to-systems-and-products.md) |
 
 ## T
 
@@ -1377,6 +1383,7 @@ One definition per term, and one term per concept. The name in bold is the one t
 | **Tool generalization** | Using tools the model has never seen by following their descriptions. | [02.08](02-building-agents/08-training-models-for-agentic-tasks.md) |
 | **Tool poisoning** | Hiding an instruction in a tool's description, which the model reads when it decides which tool to call. | [04.03](04-safety-and-security/03-agent-specific-attacks.md) |
 | **Top-1 accuracy** | The share of images whose highest-scoring class is the right one. | [09.12](09-efficient-deep-learning/12-vision-transformers.md) |
+| **Top-down assessment** | An estimate of how far generative AI automates work that asks a model to guess, for each task of each job in O*NET, how much AI will automate it: wide coverage, but a blurry picture. | [05.07](05-frameworks-and-multi-agent/07-agents-in-the-enterprise.md) |
 | **Top-p (nucleus sampling)** | A sampling parameter that keeps only the smallest set of tokens whose probabilities add up to p. | [01.04](01-foundations/04-using-llms-tokens-context-and-sampling.md) |
 | **TPU** | Google's machine-learning accelerator, structured like a GPU with a larger matrix-multiply unit. | [10.05](10-llm-internals/05-gpus-tpus-and-kernels.md) |
 | **Trace** | The recorded trajectory of one production attempt, with versions, cost and outcome. | [03.07](03-evaluation/07-evals-in-production.md) |
@@ -1486,6 +1493,7 @@ One definition per term, and one term per concept. The name in bold is the one t
 | **Window activation pruning** | Scoring windows by the magnitude of their activations and dropping the low-scoring ones. | [09.12](09-efficient-deep-learning/12-vision-transformers.md) |
 | **Window attention** | Attention restricted to a local window of patches, with linear instead of quadratic cost. | [09.12](09-efficient-deep-learning/12-vision-transformers.md) |
 | **Winograd convolution** | A transformation that computes a 3 × 3 convolution with fewer multiplications. | [09.07](09-efficient-deep-learning/07-tinyml-microcontrollers-and-tinyengine.md) |
+| **WorkArena** | An open-source benchmark of about 600 work-related tasks performed on the ServiceNow product, used in the lecture as a stand-in for knowledge work. | [05.07](05-frameworks-and-multi-agent/07-agents-in-the-enterprise.md) |
 | **Worker** | One of the machines that compute gradients on their share of the data and send them to the parameter server or to one another. | [09.15](09-efficient-deep-learning/15-distributed-training.md) |
 | **Workflow** | A set of LLM calls connected by code that decides their order. | [01.08](01-foundations/08-a-short-history-of-llm-agents.md) |
 | **Workflow (LlamaIndex)** | Event-driven steps that pass messages, where a step can be plain Python or a model call. | [05.03](05-frameworks-and-multi-agent/03-llamaindex-knowledge-assistants.md) |
