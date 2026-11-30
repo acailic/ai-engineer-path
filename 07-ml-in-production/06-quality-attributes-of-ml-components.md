@@ -1,6 +1,6 @@
 # 06. Quality Attributes of ML Components
 
-**Level:** Practitioner · **Reading time:** 25 min · **Exercise:** 60 min
+**Level:** Practitioner · **Reading time:** 20 min · **Exercise:** 60 min
 **Prerequisites:** [Architecture for ML Systems](05-architecture-for-ml-systems.md) and, for measures, [Goals and Requirements](03-goals-and-requirements.md).
 
 > **In one sentence:** After this chapter you can write down the qualities an ML component must have, find the candidate designs that are worth discussing, and lead the trade-off talk between the teams that own the system.

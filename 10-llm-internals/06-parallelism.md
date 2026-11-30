@@ -1,6 +1,6 @@
 # 06. Parallelism
 
-**Level:** Professional · **Reading time:** 21 min · **Exercise:** 45 min
+**Level:** Professional · **Reading time:** 23 min · **Exercise:** 45 min
 **Prerequisites:** [GPUs, TPUs and Kernels](05-gpus-tpus-and-kernels.md), for the single-GPU picture, and [Resource Accounting](02-resource-accounting-flops-memory-and-arithmetic-intensity.md), for the 12 bytes per parameter of mixed-precision Adam.
 
 > **In one sentence:** After this chapter you can name what each parallelism strategy splits and what it costs in communication, and estimate the memory that sharding saves per GPU.

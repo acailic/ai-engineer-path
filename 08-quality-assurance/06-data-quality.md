@@ -1,6 +1,6 @@
 # 06. Data Quality
 
-**Level:** Practitioner · **Reading time:** 30 min · **Exercise:** 60 min
+**Level:** Practitioner · **Reading time:** 18 min · **Exercise:** 60 min
 **Prerequisites:** [Measuring Model Quality](02-measuring-model-quality.md)
 
 > **In one sentence:** After this chapter you can write data tests for the inputs of a model-based feature, tell a hard schema failure from a soft plausibility warning, and set up guards that notice when the data drifts.

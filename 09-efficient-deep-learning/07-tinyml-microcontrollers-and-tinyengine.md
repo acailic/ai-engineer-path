@@ -1,6 +1,6 @@
 # 07. TinyML: Microcontrollers and TinyEngine
 
-**Level:** Practitioner · **Reading time:** 19 min · **Exercise:** 60 min
+**Level:** Practitioner · **Reading time:** 15 min · **Exercise:** 60 min
 **Prerequisites:** [Neural Network Basics for Efficiency](02-neural-network-basics-for-efficiency.md), [Neural Architecture Search](05-neural-architecture-search.md)
 
 > **In one sentence:** After this chapter you can check whether a model fits a microcontroller's flash and RAM before you compile anything, explain how patch-based inference and a small inference engine get it there, and name the code changes that make it run fast.

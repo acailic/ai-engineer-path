@@ -1,6 +1,6 @@
 # 13. Explainability, Fairness and Safety
 
-**Level:** Practitioner · **Reading time:** 26 min · **Exercise:** 75 min
+**Level:** Practitioner · **Reading time:** 21 min · **Exercise:** 75 min
 **Prerequisites:** [Slicing: Finding Where the Model Fails](03-slicing.md)
 
 > **In one sentence:** After this chapter you can pick an explanation tool that fits your question, compute and justify one fairness criterion for your feature, and run a four-step hazard analysis on the system around a model.

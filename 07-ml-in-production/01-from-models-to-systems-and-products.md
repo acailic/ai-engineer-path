@@ -1,6 +1,6 @@
 # 01. From Models to Systems and Products
 
-**Level:** Foundation · **Reading time:** 25 min · **Exercise:** 60 min
+**Level:** Foundation · **Reading time:** 24 min · **Exercise:** 60 min
 **Prerequisites:** none. The three definitions in *The core idea* are all you need; [Machine Learning in a Nutshell](../01-foundations/01-machine-learning-in-a-nutshell.md) goes deeper.
 
 > **In one sentence:** After this chapter you can look at any feature that contains a model and describe the system around it: the goal, the other components, the interfaces, and what happens when the model is wrong.

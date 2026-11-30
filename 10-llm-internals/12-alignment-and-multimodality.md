@@ -1,6 +1,6 @@
 # 12. Alignment and Multimodality
 
-**Level:** Professional · **Reading time:** 19 min · **Exercise:** 45 min
+**Level:** Professional · **Reading time:** 20 min · **Exercise:** 45 min
 **Prerequisites:** [Post-Training: SFT, RLHF and RLVR](11-post-training-sft-rlhf-and-rlvr.md), for SFT, RLHF and GRPO, and [The Language Modeling Pipeline and Tokenization](01-the-language-modeling-pipeline-and-tokenization.md), for what a token is, and [Transformer Architectures and Hyperparameters](03-transformer-architectures-and-hyperparameters.md), for RoPE.
 
 > **In one sentence:** After this chapter you can state what CS336 means by alignment, and explain how an image becomes tokens that a language model can read, and why generating images calls for a different tool.

@@ -1,6 +1,6 @@
 # 10. Planning for Operations
 
-**Level:** Practitioner · **Reading time:** 30 min · **Exercise:** 90 min
+**Level:** Practitioner · **Reading time:** 23 min · **Exercise:** 90 min
 **Prerequisites:** [Planning for Mistakes](04-planning-for-mistakes.md), whose failure modes become incidents here, and [Automating the Pipeline](08-automating-the-pipeline.md).
 
 > **In one sentence:** After this chapter you can prepare an ML feature for launch: objectives that define "healthy", monitoring that watches the model and not only the server, a rehearsed rollback, and an incident plan that says who does what.

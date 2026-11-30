@@ -1,6 +1,6 @@
 # 09. LLM Post-Training and On-Device Training
 
-**Level:** Practitioner · **Reading time:** 16 min · **Exercise:** 45 min
+**Level:** Practitioner · **Reading time:** 15 min · **Exercise:** 45 min
 **Prerequisites:** [Quantization](04-quantization.md); for the fine-tuning vocabulary, [from base model to assistant](../01-foundations/03-from-base-model-to-assistant-post-training.md)
 
 > **In one sentence:** After this chapter you can pick a parameter-efficient fine-tuning method for a model you want to adapt, size its memory, and decide whether the training can happen on the device instead of in the cloud.

@@ -8,15 +8,15 @@ The reader can build an agent (part 02) and evaluate it (part 03). This part tea
 
 | # | Chapter | Level | Read | What you learn to do |
 |---|---------|-------|------|----------------------|
-| 01 | [Threat Modeling LLM Applications and Agents](01-threat-modeling-llm-applications-and-agents.md) | Practitioner | 26 min | Write a threat model: assets, attackers, trust boundaries, the CIA goals, and where LLM systems differ from ordinary software |
-| 02 | [Jailbreaks and Prompt Injection](02-jailbreaks-and-prompt-injection.md) | Practitioner | 25 min | Tell a jailbreak from an injection, explain why instructions and data share one channel, and classify a payload |
-| 03 | [Agent-Specific Attacks](03-agent-specific-attacks.md) | Practitioner | 27 min | Recognize memory poisoning, retrieval and tool poisoning, environment injection, propagation, and excessive agency |
-| 04 | [Defenses: Guardrails, Detection and Secure Design](04-defenses-guardrails-detection-and-secure-design.md) | Practitioner | 30 min | Assemble a defense in depth, from input filters to privilege separation and human approval gates |
-| 05 | [Runtime Monitoring and Detection](05-runtime-monitoring-and-detection.md) | Professional | 20 min | Place runtime protections in an architecture and state their cost, latency, and false-positive trade-offs |
-| 06 | [Red-Teaming and Safety Evaluation](06-red-teaming-and-safety-evaluation.md) | Practitioner | 25 min | Run a red-team exercise, build an adversarial data set, measure the attack success rate, and gate regressions in CI |
-| 07 | [Trustworthiness Beyond Injection](07-trustworthiness-beyond-injection.md) | Practitioner | 26 min | Test for privacy leakage, stereotyping, and unequal decisions, and explain representation engineering |
-| 08 | [AI for Cyber Defense and Vulnerability Detection](08-ai-for-cyber-defense-and-vulnerability-detection.md) | Practitioner | 34 min | Explain how agents find vulnerabilities with interactive tools, and what that changes for defenders |
-| 09 | [Policy, Governance and Standards](09-policy-governance-and-standards.md) | Professional | 20 min | Write a marginal-risk assessment, a rollout policy, and place the standards landscape with dates |
+| 01 | [Threat Modeling LLM Applications and Agents](01-threat-modeling-llm-applications-and-agents.md) | Practitioner | 20 min | Write a threat model: assets, attackers, trust boundaries, the CIA goals, and where LLM systems differ from ordinary software |
+| 02 | [Jailbreaks and Prompt Injection](02-jailbreaks-and-prompt-injection.md) | Practitioner | 17 min | Tell a jailbreak from an injection, explain why instructions and data share one channel, and classify a payload |
+| 03 | [Agent-Specific Attacks](03-agent-specific-attacks.md) | Practitioner | 18 min | Recognize memory poisoning, retrieval and tool poisoning, environment injection, propagation, and excessive agency |
+| 04 | [Defenses: Guardrails, Detection and Secure Design](04-defenses-guardrails-detection-and-secure-design.md) | Practitioner | 21 min | Assemble a defense in depth, from input filters to privilege separation and human approval gates |
+| 05 | [Runtime Monitoring and Detection](05-runtime-monitoring-and-detection.md) | Professional | 19 min | Place runtime protections in an architecture and state their cost, latency, and false-positive trade-offs |
+| 06 | [Red-Teaming and Safety Evaluation](06-red-teaming-and-safety-evaluation.md) | Practitioner | 16 min | Run a red-team exercise, build an adversarial data set, measure the attack success rate, and gate regressions in CI |
+| 07 | [Trustworthiness Beyond Injection](07-trustworthiness-beyond-injection.md) | Practitioner | 23 min | Test for privacy leakage, stereotyping, and unequal decisions, and explain representation engineering |
+| 08 | [AI for Cyber Defense and Vulnerability Detection](08-ai-for-cyber-defense-and-vulnerability-detection.md) | Practitioner | 21 min | Explain how agents find vulnerabilities with interactive tools, and what that changes for defenders |
+| 09 | [Policy, Governance and Standards](09-policy-governance-and-standards.md) | Professional | 16 min | Write a marginal-risk assessment, a rollout policy, and place the standards landscape with dates |
 
 ## Before you start
 

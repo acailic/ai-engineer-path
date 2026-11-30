@@ -1,6 +1,6 @@
 # 14. Security, Privacy, Transparency and Accountability
 
-**Level:** Practitioner · **Reading time:** 19 min · **Exercise:** 90 min
+**Level:** Practitioner · **Reading time:** 17 min · **Exercise:** 90 min
 **Prerequisites:** [System Quality: End-to-End Tests and Guardrails](08-system-quality-end-to-end-tests-and-guardrails.md)
 
 > **In one sentence:** After this chapter you can run a five-stage threat model over an LLM feature, apply the two design principles that limit most damage, and state what you tell users about the model and who answers for its decisions.

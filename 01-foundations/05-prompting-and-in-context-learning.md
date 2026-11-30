@@ -1,6 +1,6 @@
 # 05. Prompting and In-Context Learning
 
-**Level:** Foundation · **Reading time:** 26 min · **Exercise:** 60 min
+**Level:** Foundation · **Reading time:** 21 min · **Exercise:** 60 min
 **Prerequisites:** [How Large Language Models Are Trained](02-how-large-language-models-are-trained.md) (what a base model does)
 
 > **In one sentence:** After this chapter you can write prompts that use instructions, examples and reasoning steps on purpose, and you can version and test them like code.

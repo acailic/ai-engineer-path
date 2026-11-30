@@ -1,6 +1,6 @@
 # 01. Multimodal Agents: Web and Computer Use
 
-**Level:** Practitioner · **Reading time:** 19 min · **Exercise:** 45 min
+**Level:** Practitioner · **Reading time:** 21 min · **Exercise:** 45 min
 **Prerequisites:** [The Anatomy of an Agent](../02-building-agents/01-the-anatomy-of-an-agent.md) (the observe, decide, act loop)
 
 > **In one sentence:** After this chapter you can explain why agents that click through real web pages and desktop apps still fail, name the benchmarks that measure them, and choose an observation format and a scoring method for a computer-use task of your own.

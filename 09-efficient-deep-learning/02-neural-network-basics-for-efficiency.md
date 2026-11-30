@@ -1,6 +1,6 @@
 # 02. Neural Network Basics for Efficiency
 
-**Level:** Foundation · **Reading time:** 21 min · **Exercise:** 45 min
+**Level:** Foundation · **Reading time:** 22 min · **Exercise:** 45 min
 **Prerequisites:** [Why efficiency matters](01-why-efficiency-matters.md)
 
 > **In one sentence:** After this chapter you can take the shape of a layer and compute its parameter count, weight memory and operation count by hand, then say whether running it is limited by arithmetic or by moving data.

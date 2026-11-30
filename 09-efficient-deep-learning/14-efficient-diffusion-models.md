@@ -1,6 +1,6 @@
 # 14. Efficient Diffusion Models
 
-**Level:** Practitioner · **Reading time:** 21 min · **Exercise:** 40 min
+**Level:** Practitioner · **Reading time:** 23 min · **Exercise:** 40 min
 **Prerequisites:** [Neural Network Basics for Efficiency](02-neural-network-basics-for-efficiency.md) for attention and operation counts
 
 > **In one sentence:** After this chapter you can say where a diffusion model spends its time and choose among six levers to cut it: fewer steps, a smaller latent space, linear attention, sparse recomputation, 4-bit arithmetic and several GPUs.

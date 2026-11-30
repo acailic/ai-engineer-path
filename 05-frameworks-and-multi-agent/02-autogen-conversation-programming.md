@@ -1,6 +1,6 @@
 # 02. AutoGen: Conversation Programming
 
-**Level:** Practitioner · **Reading time:** 14 min · **Exercise:** 60 min
+**Level:** Practitioner · **Reading time:** 21 min · **Exercise:** 60 min
 **Prerequisites:** [The Agent Framework Landscape](01-the-agent-framework-landscape.md), [Tool Design and Function Calling](../02-building-agents/02-tool-design-and-function-calling.md)
 
 > **In one sentence:** After this chapter you can describe an agent system as a conversation between peers (agents, a rule for who speaks next, and a stop condition) and build a small one in plain Python.

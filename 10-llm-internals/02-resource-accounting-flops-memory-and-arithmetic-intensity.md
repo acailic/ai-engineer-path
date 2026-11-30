@@ -1,6 +1,6 @@
 # 02. Resource Accounting: FLOPs, Memory and Arithmetic Intensity
 
-**Level:** Practitioner · **Reading time:** 15 min · **Exercise:** 45 min
+**Level:** Practitioner · **Reading time:** 17 min · **Exercise:** 45 min
 
 > **In one sentence:** After this chapter you can estimate with pen and paper how long a training run takes and how large a model fits on your GPUs, and you can tell whether an operation is limited by arithmetic or by memory traffic.
 

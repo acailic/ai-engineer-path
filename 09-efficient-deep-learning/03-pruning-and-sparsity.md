@@ -1,6 +1,6 @@
 # 03. Pruning and Sparsity
 
-**Level:** Practitioner · **Reading time:** 22 min · **Exercise:** 60 min
+**Level:** Practitioner · **Reading time:** 21 min · **Exercise:** 60 min
 **Prerequisites:** [Neural Network Basics for Efficiency](02-neural-network-basics-for-efficiency.md)
 
 > **In one sentence:** After this chapter you can remove a chosen share of a network's weights with a method you can justify, recover the accuracy with [fine-tuning](../GLOSSARY.md), and predict whether the result will run faster on your hardware.

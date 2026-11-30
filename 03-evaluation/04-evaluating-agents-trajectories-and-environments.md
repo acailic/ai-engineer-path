@@ -1,6 +1,6 @@
 # 04. Evaluating Agents: Trajectories and Environments
 
-**Level:** Practitioner · **Reading time:** 31 min · **Exercise:** 90 min
+**Level:** Practitioner · **Reading time:** 23 min · **Exercise:** 90 min
 **Prerequisites:** [A Minimal Evaluation Harness](02-a-minimal-eval-harness.md)
 
 > **In one sentence:** After this chapter you can grade an agent on what it did and on what it left behind, build a small simulated environment with a fake user, and tell whether a benchmark can still separate good agents from bad ones.

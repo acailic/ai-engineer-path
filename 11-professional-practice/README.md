@@ -8,14 +8,14 @@ After it you can ship one LLM feature end to end. You have finished at least one
 
 | # | Chapter | Level | Read | After it you can |
 |---|---|---|---|---|
-| 01 | [How to Ship an LLM Feature End to End](01-how-to-ship-an-llm-feature-end-to-end.md) | Practitioner | 30 min | Take one feature from a one-line idea to a monitored service, as nine decisions |
-| 02 | [Capstone 1: A Task Agent with Evals](02-capstone-task-agent-with-evals.md) | Practitioner | 25 min | Build a task agent and the evaluator that proves what it can do |
-| 03 | [Capstone 2: A Monitoring Agent for Prompt Injection](03-capstone-monitoring-agent-for-prompt-injection.md) | Practitioner | 25 min | Build and measure a monitor that flags instructions planted in data |
-| 04 | [Capstone 3: From Model to Product](04-capstone-model-to-product.md) | Practitioner | 20 min | Take a classical ML feature through goals, mistakes, pipeline, deployment and operations |
-| 05 | [Capstone 4: Efficient Inference](05-capstone-efficient-inference.md) | Practitioner | 20 min | Measure a small open model, quantize it, and report the trade-off |
-| 06 | [Capstone 5: Train a Small Language Model](06-capstone-train-a-small-language-model.md) | Professional | 25 min | Build a tokenizer, a Transformer, an optimizer and a training loop, in stages |
-| 07 | [Checklists for Shipping AI Systems](07-checklists.md) | Practitioner | 20 min | Copy five checklists into a project, one per stage |
-| 08 | [Staying Current](08-staying-current.md) | Foundation | 20 min | Follow four sources and read a paper or a release critically |
+| 01 | [How to Ship an LLM Feature End to End](01-how-to-ship-an-llm-feature-end-to-end.md) | Practitioner | 20 min | Take one feature from a one-line idea to a monitored service, as nine decisions |
+| 02 | [Capstone 1: A Task Agent with Evals](02-capstone-task-agent-with-evals.md) | Practitioner | 21 min | Build a task agent and the evaluator that proves what it can do |
+| 03 | [Capstone 2: A Monitoring Agent for Prompt Injection](03-capstone-monitoring-agent-for-prompt-injection.md) | Practitioner | 21 min | Build and measure a monitor that flags instructions planted in data |
+| 04 | [Capstone 3: From Model to Product](04-capstone-model-to-product.md) | Practitioner | 18 min | Take a classical ML feature through goals, mistakes, pipeline, deployment and operations |
+| 05 | [Capstone 4: Efficient Inference](05-capstone-efficient-inference.md) | Practitioner | 15 min | Measure a small open model, quantize it, and report the trade-off |
+| 06 | [Capstone 5: Train a Small Language Model](06-capstone-train-a-small-language-model.md) | Professional | 16 min | Build a tokenizer, a Transformer, an optimizer and a training loop, in stages |
+| 07 | [Checklists for Shipping AI Systems](07-checklists.md) | Practitioner | 18 min | Copy five checklists into a project, one per stage |
+| 08 | [Staying Current](08-staying-current.md) | Foundation | 18 min | Follow four sources and read a paper or a release critically |
 
 ## How to read this part
 

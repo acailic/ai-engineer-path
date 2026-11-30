@@ -1,6 +1,6 @@
 # 09. Policy, Governance and Standards
 
-**Level:** Professional · **Reading time:** 20 min · **Exercise:** 45 min
+**Level:** Professional · **Reading time:** 16 min · **Exercise:** 45 min
 **Prerequisites:** [Threat Modeling LLM Applications and Agents](01-threat-modeling-llm-applications-and-agents.md)
 
 > **In one sentence:** After this chapter you can write a marginal-risk assessment for a feature you ship, turn it into a rollout policy with evidence gates, and place the main AI standards and laws on a dated map.

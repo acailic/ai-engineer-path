@@ -1,6 +1,6 @@
 # 06. Agent Infrastructure: Sandboxes, Browser Use and Protocols
 
-**Level:** Practitioner · **Reading time:** 16 min · **Exercise:** 60 min
+**Level:** Practitioner · **Reading time:** 20 min · **Exercise:** 60 min
 **Prerequisites:** [Tool Design and Function Calling](../02-building-agents/02-tool-design-and-function-calling.md)
 
 > **In one sentence:** After this chapter you can choose where an agent's actions run, decide between APIs and a browser when you give it access to software, and read a tool protocol such as MCP without guesswork.

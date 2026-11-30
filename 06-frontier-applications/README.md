@@ -10,13 +10,13 @@ You have built and evaluated an agent (parts 02 and 03). You want to know what t
 
 | # | Chapter | Level | Reading | What you learn |
 |---|---|---|---|---|
-| 01 | [Multimodal Agents: Web and Computer Use](01-multimodal-agents-web-and-computer-use.md) | Practitioner | 19 min | Observation formats, execution-based scoring, WebArena, Mind2Web, VisualWebArena and OSWorld, and why agents still fail on long tasks |
-| 02 | [Embodied Agents and Robotics](02-embodied-agents-and-robotics.md) | Practitioner | 18 min | Trial and error, reward design, simulated data, model-written rewards, and what a racing agent teaches about specifications |
-| 03 | [Agents for Scientific Discovery](03-agents-for-scientific-discovery.md) | Practitioner | 18 min | The Virtual Lab, Paper2Agent, Agents4Science 2025, and how your access to a model limits what you can evaluate |
-| 04 | [Agents for Formal Mathematics](04-agents-for-formal-mathematics.md) | Professional | 21 min | Proof assistants as perfect verifiers, the AlphaProof recipe, autoformalization and proof search |
-| 05 | [What Frontier Domains Teach About Agents](05-what-frontier-domains-teach-about-agents.md) | Practitioner | 10 min | The four domains compared on environment, verifier, search, tools and evaluation |
+| 01 | [Multimodal Agents: Web and Computer Use](01-multimodal-agents-web-and-computer-use.md) | Practitioner | 21 min | Observation formats, execution-based scoring, WebArena, Mind2Web, VisualWebArena and OSWorld, and why agents still fail on long tasks |
+| 02 | [Embodied Agents and Robotics](02-embodied-agents-and-robotics.md) | Practitioner | 19 min | Trial and error, reward design, simulated data, model-written rewards, and what a racing agent teaches about specifications |
+| 03 | [Agents for Scientific Discovery](03-agents-for-scientific-discovery.md) | Practitioner | 19 min | The Virtual Lab, Paper2Agent, Agents4Science 2025, and how your access to a model limits what you can evaluate |
+| 04 | [Agents for Formal Mathematics](04-agents-for-formal-mathematics.md) | Professional | 23 min | Proof assistants as perfect verifiers, the AlphaProof recipe, autoformalization and proof search |
+| 05 | [What Frontier Domains Teach About Agents](05-what-frontier-domains-teach-about-agents.md) | Practitioner | 14 min | The four domains compared on environment, verifier, search, tools and evaluation |
 
-Reading time is about 52 minutes; the five exercises add about 3.5 hours.
+Reading time is about 96 minutes; the five exercises add about 3.8 hours.
 
 ## How to read this part
 

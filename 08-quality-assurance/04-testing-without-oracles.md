@@ -1,6 +1,6 @@
 # 04. Testing Without Oracles
 
-**Level:** Practitioner · **Reading time:** 26 min · **Exercise:** 60 min
+**Level:** Practitioner · **Reading time:** 15 min · **Exercise:** 60 min
 **Prerequisites:** [Quality Assurance Basics and the Oracle Problem](01-quality-assurance-basics-and-the-oracle-problem.md)
 
 > **In one sentence:** After this chapter you can write tests for a model-based feature that need no labeled answers, by describing how outputs must relate to each other and how inputs may change without changing the answer.

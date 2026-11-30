@@ -1,6 +1,6 @@
 # 03. LlamaIndex: Building a Knowledge Assistant
 
-**Level:** Practitioner · **Reading time:** 13 min · **Exercise:** 90 min
+**Level:** Practitioner · **Reading time:** 16 min · **Exercise:** 90 min
 **Prerequisites:** [The Agent Framework Landscape](01-the-agent-framework-landscape.md) (constrained and unconstrained flows)
 
 > **In one sentence:** After this chapter you can build the pipeline that turns messy private documents into a knowledge assistant: parse them, index several representations per element, retrieve the source, and add agent reasoning only where plain retrieval fails.

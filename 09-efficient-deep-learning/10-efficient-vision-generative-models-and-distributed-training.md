@@ -1,6 +1,6 @@
 # 10. Efficient Vision, Generative Models and Distributed Training
 
-**Level:** Practitioner · **Reading time:** 12 min · **Exercise:** 30 min
+**Level:** Practitioner · **Reading time:** 13 min · **Exercise:** 30 min
 **Prerequisites:** [Neural Network Basics for Efficiency](02-neural-network-basics-for-efficiency.md), [Efficient LLM Inference and Deployment](08-efficient-llm-inference-and-deployment.md) for the cost of attention
 
 > **In one sentence:** After this chapter you can name, for a vision model, an image generator or a training job on many machines, the cost that grows fastest, the standard moves against it and the chapter that teaches each in detail.

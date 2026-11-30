@@ -1,6 +1,6 @@
 # 06. Red-Teaming and Safety Evaluation
 
-**Level:** Practitioner · **Reading time:** 25 min · **Exercise:** 90 min
+**Level:** Practitioner · **Reading time:** 16 min · **Exercise:** 90 min
 **Prerequisites:** [Jailbreaks and Prompt Injection](02-jailbreaks-and-prompt-injection.md)
 
 > **In one sentence:** After this chapter you can run a red-team exercise on your own agent with a versioned adversarial data set, compute its attack success rate with a number of runs behind it, and put a gate in CI that stops safety regressions.

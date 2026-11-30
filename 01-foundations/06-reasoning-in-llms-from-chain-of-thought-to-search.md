@@ -1,6 +1,6 @@
 # 06. Reasoning in LLMs: From Chain-of-Thought to Search
 
-**Level:** Practitioner · **Reading time:** 32 min · **Exercise:** 90 min
+**Level:** Practitioner · **Reading time:** 23 min · **Exercise:** 90 min
 **Prerequisites:** [Prompting and In-Context Learning](05-prompting-and-in-context-learning.md) (few-shot prompting and chain-of-thought)
 
 > **In one sentence:** After this chapter you can choose between chain-of-thought, self-consistency, search and iterative refinement for a reasoning task, and you know when "review your answer" makes things worse.

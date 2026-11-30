@@ -1,6 +1,6 @@
 # 08. Automating the Pipeline
 
-**Level:** Practitioner · **Reading time:** 25 min · **Exercise:** 60 min
+**Level:** Practitioner · **Reading time:** 19 min · **Exercise:** 60 min
 **Prerequisites:** [Deploying a Model](07-deploying-a-model.md), for where the model that this pipeline produces will run.
 
 > **In one sentence:** After this chapter you can turn a notebook that trained a model once into a pipeline of tested stages that anyone can re-run, that updates the model on a schedule, and that stops a bad model before users see it.

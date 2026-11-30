@@ -1,6 +1,6 @@
 # 04. Capstone 3: From Model to Product
 
-**Level:** Practitioner · **Reading time:** 20 min · **Exercise:** 40 h
+**Level:** Practitioner · **Reading time:** 18 min · **Exercise:** 40 h
 **Prerequisites:** [Goals and Requirements](../07-ml-in-production/03-goals-and-requirements.md), [Planning for Mistakes](../07-ml-in-production/04-planning-for-mistakes.md), [Measuring Model Quality](../08-quality-assurance/02-measuring-model-quality.md). Read the other chapters of parts 07 and 08 as each milestone needs them.
 
 > **In one sentence:** After this project you have taken one feature with a classical machine-learning component, not an LLM, from a vague request to a monitored service, with a document for every decision along the way.

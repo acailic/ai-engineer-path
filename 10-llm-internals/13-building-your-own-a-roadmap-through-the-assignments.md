@@ -1,6 +1,6 @@
 # 13. Building Your Own: A Roadmap Through the Assignments
 
-**Level:** Practitioner · **Reading time:** 14 min · **Exercise:** 10 weeks
+**Level:** Practitioner · **Reading time:** 17 min · **Exercise:** 10 weeks
 
 > **In one sentence:** After this chapter you have an order, a compute budget and a list of known traps for working through CS336's five assignments on your own.
 

@@ -1,6 +1,6 @@
 # 08. Staying Current
 
-**Level:** Foundation · **Reading time:** 20 min · **Exercise:** 30 min
+**Level:** Foundation · **Reading time:** 18 min · **Exercise:** 30 min
 **Prerequisites:** None.
 
 > **In one sentence:** After this chapter you have a short list of primary sources to follow, five questions to ask of any paper or model release, and a test for telling an idea that will last from one that will not.

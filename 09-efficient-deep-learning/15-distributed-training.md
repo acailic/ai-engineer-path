@@ -1,6 +1,6 @@
 # 15. Distributed Training
 
-**Level:** Practitioner · **Reading time:** 21 min · **Exercise:** 45 min
+**Level:** Practitioner · **Reading time:** 23 min · **Exercise:** 45 min
 **Prerequisites:** [Neural Network Basics for Efficiency](02-neural-network-basics-for-efficiency.md) for weights, activations and the batch
 
 > **In one sentence:** By the end you can choose how to split a training job over many GPUs, count the memory a run leaves on one GPU, and reduce what the GPUs send one another.

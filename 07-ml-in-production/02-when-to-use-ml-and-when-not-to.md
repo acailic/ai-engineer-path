@@ -1,6 +1,6 @@
 # 02. When to Use ML, and When Not To
 
-**Level:** Foundation · **Reading time:** 20 min · **Exercise:** 45 min
+**Level:** Foundation · **Reading time:** 22 min · **Exercise:** 45 min
 **Prerequisites:** [From Models to Systems and Products](01-from-models-to-systems-and-products.md), for the words *model*, *ML component* and *good enough*.
 
 > **In one sentence:** After this chapter you can answer "should we use ML here?" with evidence: a baseline you ran, the cost of a wrong output, and an honest cost table.

@@ -1,6 +1,6 @@
 # 16. Quantum Machine Learning
 
-**Level:** Foundation · **Reading time:** 20 min · **Exercise:** 40 min
+**Level:** Foundation · **Reading time:** 22 min · **Exercise:** 40 min
 **Prerequisites:** [Neural Network Basics for Efficiency](02-neural-network-basics-for-efficiency.md) for backpropagation and softmax
 
 > **In one sentence:** After this chapter you can read a quantum machine-learning model as a program, data turned into qubit rotations, gates with learned angles and a final measurement, and say what noise, data loading and the compiler do to it.

@@ -1,6 +1,6 @@
 # 03. LLM-as-a-Judge and Rubrics
 
-**Level:** Practitioner · **Reading time:** 22 min · **Exercise:** 90 min
+**Level:** Practitioner · **Reading time:** 23 min · **Exercise:** 90 min
 **Prerequisites:** [A Minimal Evaluation Harness](02-a-minimal-eval-harness.md)
 
 > **In one sentence:** After this chapter you can write a rubric a model can apply, turn it into a judge prompt, and measure the judge against human labels before you let it score anything.

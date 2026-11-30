@@ -1,6 +1,6 @@
 # 04. Agents for Formal Mathematics
 
-**Level:** Professional · **Reading time:** 21 min · **Exercise:** 60 min
+**Level:** Professional · **Reading time:** 23 min · **Exercise:** 60 min
 
 > **In one sentence:** After this chapter you can explain why a proof assistant gives an agent a perfect verifier, describe the AlphaProof recipe and where it stopped, and decide when a checker you fully trust is worth its cost.
 

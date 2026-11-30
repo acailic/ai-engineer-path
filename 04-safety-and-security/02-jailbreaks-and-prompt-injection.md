@@ -1,6 +1,6 @@
 # 02. Jailbreaks and Prompt Injection
 
-**Level:** Practitioner · **Reading time:** 25 min · **Exercise:** 60 min
+**Level:** Practitioner · **Reading time:** 17 min · **Exercise:** 60 min
 **Prerequisites:** [Threat Modeling LLM Applications and Agents](01-threat-modeling-llm-applications-and-agents.md)
 
 > **In one sentence:** After this chapter you can tell a jailbreak from a prompt injection, explain why no prompt template fully separates instructions from data, classify an attack by technique, and run a harmless injection test on your own agent.

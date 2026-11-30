@@ -1,6 +1,6 @@
 # 01. Threat Modeling LLM Applications and Agents
 
-**Level:** Practitioner · **Reading time:** 26 min · **Exercise:** 90 min
+**Level:** Practitioner · **Reading time:** 20 min · **Exercise:** 90 min
 **Prerequisites:** [The Anatomy of an Agent](../02-building-agents/01-the-anatomy-of-an-agent.md)
 
 > **In one sentence:** After this chapter you can write a one-page threat model of an LLM application or agent, with its assets, attackers, trust boundaries, and one control for each serious path.

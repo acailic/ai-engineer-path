@@ -1,6 +1,6 @@
 # 04. Quantization
 
-**Level:** Practitioner · **Reading time:** 26 min · **Exercise:** 60 min
+**Level:** Practitioner · **Reading time:** 23 min · **Exercise:** 60 min
 **Prerequisites:** [Neural Network Basics for Efficiency](02-neural-network-basics-for-efficiency.md), [Pruning and Sparsity](03-pruning-and-sparsity.md)
 
 > **In one sentence:** After this chapter you can quantize a trained model to 8-bit or 4-bit weights with post-training quantization, judge whether the quality loss needs quantization-aware training, and read a floating-point format from its bit layout.

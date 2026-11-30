@@ -1,6 +1,6 @@
 # 02. A Minimal Evaluation Harness
 
-**Level:** Practitioner · **Reading time:** 25 min · **Exercise:** 60 min
+**Level:** Practitioner · **Reading time:** 16 min · **Exercise:** 60 min
 **Prerequisites:** [Evaluation Is the Product](01-evaluation-is-the-product.md)
 
 > **In one sentence:** After this chapter you can run one Python program, with no API key, that scores a model or an agent on a dataset, reports exact match, pass@k, pass^k, partial credit and cost, and flags regressions between two versions.

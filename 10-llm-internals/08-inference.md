@@ -1,6 +1,6 @@
 # 08. Inference
 
-**Level:** Practitioner · **Reading time:** 15 min · **Exercise:** 45 min
+**Level:** Practitioner · **Reading time:** 19 min · **Exercise:** 45 min
 **Prerequisites:** [Resource Accounting](02-resource-accounting-flops-memory-and-arithmetic-intensity.md), for arithmetic intensity, and [Transformer Architectures and Hyperparameters](03-transformer-architectures-and-hyperparameters.md), for attention.
 
 > **In one sentence:** After this chapter you can explain why generating text is limited by memory rather than arithmetic, estimate how fast one model can generate on one GPU, and choose among the standard ways to make serving cheaper.

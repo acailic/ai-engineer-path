@@ -1,6 +1,6 @@
 # 03. Agents for Scientific Discovery
 
-**Level:** Practitioner · **Reading time:** 18 min · **Exercise:** 45 min
+**Level:** Practitioner · **Reading time:** 19 min · **Exercise:** 45 min
 **Prerequisites:** [The Anatomy of an Agent](../02-building-agents/01-the-anatomy-of-an-agent.md) (tools and the agent loop)
 
 > **In one sentence:** After this chapter you can describe how agent teams are used across the research loop, judge which parts of their output still need a human check, and see how your level of access to a model limits what you can evaluate about it.

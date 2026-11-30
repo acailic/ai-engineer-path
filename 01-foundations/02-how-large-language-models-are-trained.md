@@ -1,6 +1,6 @@
 # 02. How Large Language Models Are Trained
 
-**Level:** Foundation · **Reading time:** 30 min · **Exercise:** 45 min
+**Level:** Foundation · **Reading time:** 23 min · **Exercise:** 45 min
 **Prerequisites:** [Machine Learning in a Nutshell](01-machine-learning-in-a-nutshell.md) (parameters, loss, training versus inference)
 
 > **In one sentence:** After this chapter you can explain what happens between "the model reads your text" and "it writes the next word", and you know what a base model can and cannot do.

@@ -1,6 +1,6 @@
 # 07. Deploying a Model
 
-**Level:** Practitioner · **Reading time:** 30 min · **Exercise:** 60 min
+**Level:** Practitioner · **Reading time:** 20 min · **Exercise:** 60 min
 **Prerequisites:** [Quality Attributes of ML Components](06-quality-attributes-of-ml-components.md), for the latency and cost targets that drive deployment.
 
 > **In one sentence:** After this chapter you can choose how a model is served, where it runs and how it is updated, and you can wrap a model in an inference service whose failures the rest of the system survives.

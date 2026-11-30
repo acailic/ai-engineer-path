@@ -1,6 +1,6 @@
 # 05. Testing Generative and LLM Components
 
-**Level:** Practitioner · **Reading time:** 30 min · **Exercise:** 120 min
+**Level:** Practitioner · **Reading time:** 15 min · **Exercise:** 120 min
 **Prerequisites:** [Testing Without Oracles](04-testing-without-oracles.md)
 
 > **In one sentence:** After this chapter you can turn "the output should be good" into a rubric of yes-or-no questions and run it as an automated test suite, with a calibrated LLM judge, inside CI and on a budget.

@@ -1,6 +1,6 @@
 # 07. Agents in the Enterprise
 
-**Level:** Practitioner · **Reading time:** 19 min · **Exercise:** 60 min
+**Level:** Practitioner · **Reading time:** 21 min · **Exercise:** 60 min
 **Prerequisites:** [LlamaIndex: Building a Knowledge Assistant](03-llamaindex-knowledge-assistants.md) (retrieval over private documents), [Tool Design and Function Calling](../02-building-agents/02-tool-design-and-function-calling.md)
 
 > **In one sentence:** After this chapter you can take an agent from a notebook to a company workflow, with a source on every claim, a human approval point, and the evaluation and model-cost decisions that a company needs.

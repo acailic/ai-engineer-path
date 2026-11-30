@@ -1,6 +1,6 @@
 # 07. Checklists for Shipping AI Systems
 
-**Level:** Practitioner · **Reading time:** 20 min · **Exercise:** 45 min
+**Level:** Practitioner · **Reading time:** 18 min · **Exercise:** 45 min
 **Prerequisites:** None. [Planning for Mistakes](../07-ml-in-production/04-planning-for-mistakes.md) ends with two checklists that two of these extend.
 
 > **In one sentence:** After this chapter you have five checklists you can copy into a project, one for each stage from the first line of code to an incident, and every item links to the chapter that explains it.

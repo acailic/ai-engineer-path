@@ -1,6 +1,6 @@
 # 08. Case Study: Berkeley's Green Agent and White Agent Project
 
-**Level:** Practitioner · **Reading time:** 15 min · **Exercise:** 30 min
+**Level:** Practitioner · **Reading time:** 18 min · **Exercise:** 30 min
 **Prerequisites:** [Evaluating Agents: Trajectories and Environments](04-evaluating-agents-trajectories-and-environments.md)
 
 > **In one sentence:** After this chapter you can describe Berkeley's Fall 2025 course project as its lecturers defined it: a green agent that hosts an evaluation, a white agent that attempts the tasks, and a grading scheme that rewards testing the evaluator itself.

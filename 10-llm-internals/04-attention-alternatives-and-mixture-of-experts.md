@@ -1,6 +1,6 @@
 # 04. Attention Alternatives and Mixture of Experts
 
-**Level:** Professional · **Reading time:** 15 min · **Exercise:** 60 min
+**Level:** Professional · **Reading time:** 20 min · **Exercise:** 60 min
 **Prerequisites:** [Transformer Architectures and Hyperparameters](03-transformer-architectures-and-hyperparameters.md), for the block layout, residual stream and attention.
 
 > **In one sentence:** After this chapter you can explain why attention gets expensive at long context, describe the four main ways to cut that cost, and say how a mixture-of-experts layer adds parameters without adding proportional compute.

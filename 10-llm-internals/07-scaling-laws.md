@@ -1,6 +1,6 @@
 # 07. Scaling Laws
 
-**Level:** Professional · **Reading time:** 16 min · **Exercise:** 60 min
+**Level:** Professional · **Reading time:** 20 min · **Exercise:** 60 min
 **Prerequisites:** [Resource Accounting](02-resource-accounting-flops-memory-and-arithmetic-intensity.md), for the 6·N·D FLOP count, and [Transformer Architectures and Hyperparameters](03-transformer-architectures-and-hyperparameters.md), for aspect ratio.
 
 > **In one sentence:** After this chapter you can fit a scaling law on small training runs, use it to choose model size, token count and batch size for a large run, and name the places where the method is fragile.

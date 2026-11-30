@@ -1,6 +1,6 @@
 # 05. Multi-Agent Systems II: The LLM Era
 
-**Level:** Practitioner · **Reading time:** 20 min · **Exercise:** 90 min
+**Level:** Practitioner · **Reading time:** 22 min · **Exercise:** 90 min
 **Prerequisites:** [Multi-Agent Systems I: Games and Self-Play](04-multi-agent-systems-i-games-and-self-play.md)
 
 > **In one sentence:** After this chapter you can decide, with a measured reason, whether a second LLM agent earns its cost for a given task.

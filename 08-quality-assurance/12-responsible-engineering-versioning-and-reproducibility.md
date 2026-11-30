@@ -1,6 +1,6 @@
 # 12. Responsible Engineering, Versioning and Reproducibility
 
-**Level:** Practitioner · **Reading time:** 26 min · **Exercise:** 60 min
+**Level:** Practitioner · **Reading time:** 16 min · **Exercise:** 60 min
 **Prerequisites:** [Pipeline Quality](07-pipeline-quality.md) and [Data Quality](06-data-quality.md)
 
 > **In one sentence:** After this chapter you can record, for any output your system produced, exactly which code, data, prompt, and model version produced it, and you can say which parts of that result you can reproduce and which you cannot.

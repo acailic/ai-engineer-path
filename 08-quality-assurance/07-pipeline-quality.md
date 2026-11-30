@@ -1,6 +1,6 @@
 # 07. Pipeline Quality
 
-**Level:** Practitioner · **Reading time:** 28 min · **Exercise:** 60 min
+**Level:** Practitioner · **Reading time:** 16 min · **Exercise:** 60 min
 **Prerequisites:** none, though [Quality Assurance Basics and the Oracle Problem](01-quality-assurance-basics-and-the-oracle-problem.md) covers the CI, coverage, and code review used below. [Data Quality](06-data-quality.md) covers the data these pipelines move.
 
 > **In one sentence:** After this chapter you can turn a notebook script into pipeline code that is tested, makes its failures loud, and cannot break for a week without anyone noticing.

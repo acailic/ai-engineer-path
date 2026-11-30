@@ -1,6 +1,6 @@
 # 01. Machine Learning in a Nutshell for Software Engineers
 
-**Level:** Foundation · **Reading time:** 25 min · **Exercise:** 60 min
+**Level:** Foundation · **Reading time:** 23 min · **Exercise:** 60 min
 
 > **In one sentence:** After this chapter you can read a machine-learning component the way you read ordinary code: you know where its behavior comes from, why unit tests cannot verify it, and what to do instead.
 

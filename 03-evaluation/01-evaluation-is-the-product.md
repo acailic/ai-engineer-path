@@ -1,6 +1,6 @@
 # 01. Evaluation Is the Product
 
-**Level:** Practitioner · **Reading time:** 20 min · **Exercise:** 45 min
+**Level:** Practitioner · **Reading time:** 18 min · **Exercise:** 45 min
 **Prerequisites:** [The anatomy of an agent](../02-building-agents/01-the-anatomy-of-an-agent.md), so that "tool" and "prompt" already have a concrete shape for you.
 
 > **In one sentence:** After this chapter you can place any "does it work?" question at one of four levels of evaluation, and you can run a development loop in which every change is kept or rejected on evidence.

@@ -1,6 +1,6 @@
 # 02. Tool Design and Function Calling
 
-**Level:** Practitioner · **Reading time:** 30 min · **Exercise:** 60 min
+**Level:** Practitioner · **Reading time:** 19 min · **Exercise:** 60 min
 **Prerequisites:** [The Anatomy of an Agent](01-the-anatomy-of-an-agent.md) (the loop, observations and the tool registry)
 
 > **In one sentence:** After this chapter you can write a tool whose schema, description and error messages let a model call it correctly, recover from its own mistakes, and stop when it should.

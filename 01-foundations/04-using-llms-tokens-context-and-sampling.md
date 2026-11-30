@@ -1,6 +1,6 @@
 # 04. Using LLMs: Tokens, Context and Sampling
 
-**Level:** Foundation · **Reading time:** 30 min · **Exercise:** 60 min
+**Level:** Foundation · **Reading time:** 23 min · **Exercise:** 60 min
 **Prerequisites:** [How Large Language Models Are Trained](02-how-large-language-models-are-trained.md) (tokens and the generate-one-token loop)
 
 > **In one sentence:** After this chapter you can read a model's API parameters, predict what a call will cost and how long it will take, and get output that your code can parse.

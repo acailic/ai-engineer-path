@@ -1,6 +1,6 @@
 # 02. Measuring Model Quality
 
-**Level:** Practitioner · **Reading time:** 25 min · **Exercise:** 60 min
+**Level:** Practitioner · **Reading time:** 18 min · **Exercise:** 60 min
 **Prerequisites:** [Quality Assurance Basics and the Oracle Problem](01-quality-assurance-basics-and-the-oracle-problem.md)
 
 > **In one sentence:** After this chapter you can report a quality number for a model-based feature with its baseline and its split, and you can audit someone else's number for the six classic ways it gets inflated.

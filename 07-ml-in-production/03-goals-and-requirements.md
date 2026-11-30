@@ -1,6 +1,6 @@
 # 03. Goals and Requirements
 
-**Level:** Practitioner · **Reading time:** 25 min · **Exercise:** 60 min
+**Level:** Practitioner · **Reading time:** 24 min · **Exercise:** 60 min
 **Prerequisites:** [From Models to Systems and Products](01-from-models-to-systems-and-products.md), for the difference between a system goal and model accuracy.
 
 > **In one sentence:** After this chapter you can turn a vague request for an ML feature into layered goals, one precise measure per goal, and a short list of requirements that separates the world from the software.

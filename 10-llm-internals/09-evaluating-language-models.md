@@ -1,6 +1,6 @@
 # 09. Evaluating Language Models
 
-**Level:** Practitioner · **Reading time:** 14 min · **Exercise:** 45 min
+**Level:** Practitioner · **Reading time:** 16 min · **Exercise:** 45 min
 
 > **In one sentence:** After this chapter you can pick the kind of evaluation that answers the question you actually have, and name the failure modes that make a benchmark number misleading.
 

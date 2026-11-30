@@ -1,6 +1,6 @@
 # 05. Runtime Monitoring and Detection
 
-**Level:** Professional · **Reading time:** 20 min · **Exercise:** 60 min
+**Level:** Professional · **Reading time:** 19 min · **Exercise:** 60 min
 **Prerequisites:** [Defenses: Guardrails, Detection and Secure Design](04-defenses-guardrails-detection-and-secure-design.md)
 
 > **In one sentence:** After this chapter you can place runtime monitoring in an agent's architecture, decide for each check whether it sits on the path or beside it, and state its cost, latency, and false-positive trade-offs in numbers.

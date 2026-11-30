@@ -1,6 +1,6 @@
 # 08. Training Models for Agentic Tasks
 
-**Level:** Professional · **Reading time:** 33 min · **Exercise:** 60 min
+**Level:** Professional · **Reading time:** 23 min · **Exercise:** 60 min
 **Prerequisites:** [Coding Agents](07-coding-agents.md) (environments, tests and graders); [From Base Model to Assistant: Post-Training](../01-foundations/03-from-base-model-to-assistant-post-training.md) (supervised fine-tuning and reinforcement learning)
 
 > **In one sentence:** After this chapter you can describe what changes when a model is trained for agent work rather than chat (the examples, the environments, the reward, the training loop and the infrastructure) and separate what is publicly documented from what one practitioner reports.

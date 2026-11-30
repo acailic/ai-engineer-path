@@ -1,6 +1,6 @@
 # 07. Why LLM Outputs Are Noisy, and What To Do About It
 
-**Level:** Practitioner · **Reading time:** 28 min · **Exercise:** 60 min
+**Level:** Practitioner · **Reading time:** 21 min · **Exercise:** 60 min
 **Prerequisites:** [Machine Learning in a Nutshell](01-machine-learning-in-a-nutshell.md) (evaluation on held-out data)
 
 > **In one sentence:** After this chapter you can state how wide the error bar of an evaluation result is, before and after you run it, and you stop making decisions from differences that are noise.

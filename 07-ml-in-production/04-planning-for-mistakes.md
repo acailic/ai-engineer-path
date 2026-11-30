@@ -1,6 +1,6 @@
 # 04. Planning for Mistakes
 
-**Level:** Practitioner · **Reading time:** 30 min · **Exercise:** 90 min
+**Level:** Practitioner · **Reading time:** 24 min · **Exercise:** 90 min
 **Prerequisites:** [Goals and Requirements](03-goals-and-requirements.md), for requirements, assumptions and specifications.
 
 > **In one sentence:** After this chapter you can run a mistake analysis for a feature that contains a model: list how it fails, trace which failures reach a person, and choose design changes that keep one wrong prediction from becoming an incident.

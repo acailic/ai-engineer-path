@@ -1,6 +1,6 @@
 # 01. Quality Assurance Basics and the Oracle Problem
 
-**Level:** Foundation · **Reading time:** 22 min · **Exercise:** 45 min
+**Level:** Foundation · **Reading time:** 17 min · **Exercise:** 45 min
 **Prerequisites:** none. If the word *model* is new to you, read [Machine Learning in a Nutshell](../01-foundations/01-machine-learning-in-a-nutshell.md) first.
 
 > **In one sentence:** After this chapter you can name the oracle behind any test you write, and you know why a learned model needs a different kind of test from the code you are used to.

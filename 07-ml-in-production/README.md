@@ -18,16 +18,16 @@ Read in order the first time. Each chapter builds on the one before.
 
 | # | Chapter | Level | Reading | What you can do afterward |
 |---|---|---|---|---|
-| 01 | [From Models to Systems and Products](01-from-models-to-systems-and-products.md) | Foundation | 25 min | Map the system around a model: goal, components, interfaces, consequences |
-| 02 | [When to Use ML, and When Not To](02-when-to-use-ml-and-when-not-to.md) | Foundation | 20 min | Decide with a measured baseline and a full cost table |
-| 03 | [Goals and Requirements](03-goals-and-requirements.md) | Practitioner | 25 min | Write layered goals, one precise measure each, and requirements that separate world from software |
-| 04 | [Planning for Mistakes](04-planning-for-mistakes.md) | Practitioner | 30 min | Run a mistake analysis with FMEA, fault trees and two checklists |
+| 01 | [From Models to Systems and Products](01-from-models-to-systems-and-products.md) | Foundation | 24 min | Map the system around a model: goal, components, interfaces, consequences |
+| 02 | [When to Use ML, and When Not To](02-when-to-use-ml-and-when-not-to.md) | Foundation | 22 min | Decide with a measured baseline and a full cost table |
+| 03 | [Goals and Requirements](03-goals-and-requirements.md) | Practitioner | 24 min | Write layered goals, one precise measure each, and requirements that separate world from software |
+| 04 | [Planning for Mistakes](04-planning-for-mistakes.md) | Practitioner | 24 min | Run a mistake analysis with FMEA, fault trees and two checklists |
 | 05 | [Architecture for ML Systems](05-architecture-for-ml-systems.md) | Practitioner | 20 min | Draw components, interfaces and decision records |
-| 06 | [Quality Attributes of ML Components](06-quality-attributes-of-ml-components.md) | Practitioner | 25 min | Trade latency, cost and accuracy on evidence, not opinion |
-| 07 | [Deploying a Model](07-deploying-a-model.md) | Practitioner | 30 min | Choose how a model is served, where it runs and how it is updated |
-| 08 | [Automating the Pipeline](08-automating-the-pipeline.md) | Practitioner | 25 min | Turn a notebook into a pipeline of tested stages |
-| 09 | [Scaling the System](09-scaling-the-system.md) | Practitioner | 15 min | Do the capacity arithmetic before buying anything |
-| 10 | [Planning for Operations](10-planning-for-operations.md) | Practitioner | 30 min | Pass a launch review with objectives, monitors, rollback and an incident plan |
+| 06 | [Quality Attributes of ML Components](06-quality-attributes-of-ml-components.md) | Practitioner | 20 min | Trade latency, cost and accuracy on evidence, not opinion |
+| 07 | [Deploying a Model](07-deploying-a-model.md) | Practitioner | 20 min | Choose how a model is served, where it runs and how it is updated |
+| 08 | [Automating the Pipeline](08-automating-the-pipeline.md) | Practitioner | 19 min | Turn a notebook into a pipeline of tested stages |
+| 09 | [Scaling the System](09-scaling-the-system.md) | Practitioner | 18 min | Do the capacity arithmetic before buying anything |
+| 10 | [Planning for Operations](10-planning-for-operations.md) | Practitioner | 23 min | Pass a launch review with objectives, monitors, rollback and an incident plan |
 
 Three shorter routes:
 

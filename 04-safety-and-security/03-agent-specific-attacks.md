@@ -1,6 +1,6 @@
 # 03. Agent-Specific Attacks
 
-**Level:** Practitioner · **Reading time:** 27 min · **Exercise:** 60 min
+**Level:** Practitioner · **Reading time:** 18 min · **Exercise:** 60 min
 **Prerequisites:** [Jailbreaks and Prompt Injection](02-jailbreaks-and-prompt-injection.md)
 
 > **In one sentence:** After this chapter you can name the five attack classes that only exist because a system is an agent, map each one to the part of the agent it corrupts, and rank the exposures of your own agent.

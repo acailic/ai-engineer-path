@@ -1,6 +1,6 @@
 # 03. Capstone 2: A Monitoring Agent for Prompt Injection
 
-**Level:** Practitioner · **Reading time:** 25 min · **Exercise:** 35 h
+**Level:** Practitioner · **Reading time:** 21 min · **Exercise:** 35 h
 **Prerequisites:** [Jailbreaks and Prompt Injection](../04-safety-and-security/02-jailbreaks-and-prompt-injection.md), [Defenses: Guardrails, Detection and Secure Design](../04-safety-and-security/04-defenses-guardrails-detection-and-secure-design.md), [Runtime Monitoring and Detection](../04-safety-and-security/05-runtime-monitoring-and-detection.md). Do [Capstone 1](02-capstone-task-agent-with-evals.md) first. This project watches that agent.
 
 > **In one sentence:** After this project you have a separate program that watches another agent's conversation while it runs and flags instructions planted in the data the agent reads, with numbers for how well it detects them, how fast it answers, and how often it flags something innocent.

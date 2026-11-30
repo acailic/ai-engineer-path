@@ -1,6 +1,6 @@
 # 08. System Quality: End-to-End Tests and Guardrails
 
-**Level:** Practitioner · **Reading time:** 28 min · **Exercise:** 90 min
+**Level:** Practitioner · **Reading time:** 15 min · **Exercise:** 90 min
 **Prerequisites:** [Pipeline Quality](07-pipeline-quality.md)
 
 > **In one sentence:** After this chapter you can test a model-based product as a whole, and you can build and test guardrails that bound the damage when a component misbehaves.

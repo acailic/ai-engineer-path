@@ -1,6 +1,6 @@
 # 09. Testing and Experimenting in Production
 
-**Level:** Practitioner · **Reading time:** 28 min · **Exercise:** 90 min
+**Level:** Practitioner · **Reading time:** 18 min · **Exercise:** 90 min
 **Prerequisites:** [System Quality: End-to-End Tests and Guardrails](08-system-quality-end-to-end-tests-and-guardrails.md)
 
 > **In one sentence:** After this chapter you can design telemetry that shows whether a model-based feature works for real users, release a change to a small share of traffic, read the result with basic statistics, and get back to safety in one step.

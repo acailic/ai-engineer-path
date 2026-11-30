@@ -1,6 +1,6 @@
 # 03. Transformer Architectures and Hyperparameters
 
-**Level:** Practitioner · **Reading time:** 21 min · **Exercise:** 45 min
+**Level:** Practitioner · **Reading time:** 23 min · **Exercise:** 45 min
 **Prerequisites:** [Resource Accounting](02-resource-accounting-flops-memory-and-arithmetic-intensity.md), for arithmetic intensity and why memory traffic decides speed.
 
 > **In one sentence:** After this chapter you can read a modern Transformer's configuration file, recognize which choices almost every model agrees on, which ones vary, and which numbers to set by rule of thumb.

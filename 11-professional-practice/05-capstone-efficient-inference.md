@@ -1,6 +1,6 @@
 # 05. Capstone 4: Efficient Inference
 
-**Level:** Practitioner · **Reading time:** 20 min · **Exercise:** 25 h
+**Level:** Practitioner · **Reading time:** 15 min · **Exercise:** 25 h
 **Prerequisites:** [Quantization](../09-efficient-deep-learning/04-quantization.md), [A Minimal Evaluation Harness](../03-evaluation/02-a-minimal-eval-harness.md)
 
 > **In one sentence:** After this project you have taken one small open model, measured its latency, memory and quality, made it smaller with quantization, and reported the trade-off in a table that says what was measured on which machine.

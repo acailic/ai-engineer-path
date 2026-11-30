@@ -1,6 +1,6 @@
 # 04. Defenses: Guardrails, Detection and Secure Design
 
-**Level:** Practitioner · **Reading time:** 30 min · **Exercise:** 90 min
+**Level:** Practitioner · **Reading time:** 21 min · **Exercise:** 90 min
 **Prerequisites:** [Agent-Specific Attacks](03-agent-specific-attacks.md)
 
 > **In one sentence:** After this chapter you can assemble a defense in depth for an agent, filters at the edges, a policy gate on actions, separated privileges, and a person where it matters, and you can say what each layer does not stop.

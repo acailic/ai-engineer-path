@@ -1,6 +1,6 @@
 # 07. Trustworthiness Beyond Injection
 
-**Level:** Practitioner · **Reading time:** 26 min · **Exercise:** 60 min
+**Level:** Practitioner · **Reading time:** 23 min · **Exercise:** 60 min
 **Prerequisites:** [Jailbreaks and Prompt Injection](02-jailbreaks-and-prompt-injection.md)
 
 > **In one sentence:** After this chapter you can test an LLM application for four risks that need no attacker (leaked training data, demographic stereotyping, unequal decisions, hidden limits), and you can explain what it means to steer a model from the inside.

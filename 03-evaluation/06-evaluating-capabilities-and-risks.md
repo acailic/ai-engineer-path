@@ -1,6 +1,6 @@
 # 06. Evaluating Capabilities and Risks
 
-**Level:** Professional · **Reading time:** 15 min · **Exercise:** 45 min
+**Level:** Professional · **Reading time:** 17 min · **Exercise:** 45 min
 **Prerequisites:** [Evaluation Is the Product](01-evaluation-is-the-product.md)
 
 > **In one sentence:** After this chapter you can explain what a dangerous-capability evaluation and a responsible scaling policy are, as an Anthropic co-founder described them in late 2024, and you can write capability tiers that decide what your own agent may be trusted with.

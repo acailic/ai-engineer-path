@@ -1,6 +1,6 @@
 # 09. Scaling the System
 
-**Level:** Practitioner · **Reading time:** 15 min · **Exercise:** 45 min
+**Level:** Practitioner · **Reading time:** 18 min · **Exercise:** 45 min
 **Prerequisites:** [Deploying a Model](07-deploying-a-model.md), where inference appears as a function without state.
 
 > **In one sentence:** After this chapter you can tell which parts of an ML feature need to scale, do the arithmetic that shows by how much, and name the standard building blocks for each part.

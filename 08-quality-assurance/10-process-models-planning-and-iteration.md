@@ -1,6 +1,6 @@
 # 10. Process Models: Planning and Iteration
 
-**Level:** Practitioner · **Reading time:** 22 min · **Exercise:** 45 min
+**Level:** Practitioner · **Reading time:** 15 min · **Exercise:** 45 min
 **Prerequisites:** none. [Measuring Model Quality](02-measuring-model-quality.md) helps for the baseline step.
 
 > **In one sentence:** After this chapter you can plan a model-based feature so that the uncertain model work and the predictable engineering work are scheduled separately, with decision points agreed in advance.

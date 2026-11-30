@@ -1,6 +1,6 @@
 # 01. How to Ship an LLM Feature End to End
 
-**Level:** Practitioner · **Reading time:** 30 min · **Exercise:** 240 min
+**Level:** Practitioner · **Reading time:** 20 min · **Exercise:** 240 min
 **Prerequisites:** [The Anatomy of an Agent](../02-building-agents/01-the-anatomy-of-an-agent.md), [A Minimal Evaluation Harness](../03-evaluation/02-a-minimal-eval-harness.md)
 
 > **In one sentence:** After this chapter you can take one LLM feature from a one-line idea to a monitored production service, as a fixed sequence of nine decisions, and you know which chapter teaches each one.

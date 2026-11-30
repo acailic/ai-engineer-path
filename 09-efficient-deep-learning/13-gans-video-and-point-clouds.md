@@ -1,6 +1,6 @@
 # 13. Efficient GANs, Video and Point-Cloud Models
 
-**Level:** Practitioner · **Reading time:** 21 min · **Exercise:** 60 min
+**Level:** Practitioner · **Reading time:** 23 min · **Exercise:** 60 min
 **Prerequisites:** [Neural Architecture Search](05-neural-architecture-search.md) for once-for-all training
 
 > **In one sentence:** After this chapter you can find the wasted work in an image generator, a video model and a LiDAR model, and name the technique that removes it.

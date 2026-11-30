@@ -1,6 +1,6 @@
 # 02. Embodied Agents and Robotics
 
-**Level:** Practitioner · **Reading time:** 18 min · **Exercise:** 45 min
+**Level:** Practitioner · **Reading time:** 19 min · **Exercise:** 45 min
 
 > **In one sentence:** After this chapter you can name the three ingredients behind robot agents that reached expert level, explain where language models fit into that recipe, and apply the same reward-design discipline to a software agent.
 

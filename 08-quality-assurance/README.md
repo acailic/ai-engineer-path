@@ -10,20 +10,20 @@ All examples run on one product: a support system that routes tickets to queues,
 
 | # | Chapter | Level | Reading |
 |---|---|---|---|
-| 01 | [Quality Assurance Basics and the Oracle Problem](01-quality-assurance-basics-and-the-oracle-problem.md) | Foundation | 22 min |
-| 02 | [Measuring Model Quality](02-measuring-model-quality.md) | Practitioner | 25 min |
-| 03 | [Slicing: Finding Where the Model Fails](03-slicing.md) | Practitioner | 28 min |
-| 04 | [Testing Without Oracles](04-testing-without-oracles.md) | Practitioner | 26 min |
-| 05 | [Testing Generative and LLM Components](05-testing-generative-and-llm-components.md) | Practitioner | 30 min |
-| 06 | [Data Quality](06-data-quality.md) | Practitioner | 30 min |
-| 07 | [Pipeline Quality](07-pipeline-quality.md) | Practitioner | 28 min |
-| 08 | [System Quality: End-to-End Tests and Guardrails](08-system-quality-end-to-end-tests-and-guardrails.md) | Practitioner | 28 min |
-| 09 | [Testing and Experimenting in Production](09-testing-and-experimenting-in-production.md) | Practitioner | 28 min |
-| 10 | [Process Models: Planning and Iteration](10-process-models-planning-and-iteration.md) | Practitioner | 22 min |
-| 11 | [Teams and Technical Debt](11-teams-and-technical-debt.md) | Practitioner | 25 min |
-| 12 | [Responsible Engineering, Versioning and Reproducibility](12-responsible-engineering-versioning-and-reproducibility.md) | Practitioner | 26 min |
-| 13 | [Explainability, Fairness and Safety](13-explainability-fairness-and-safety.md) | Practitioner | 26 min |
-| 14 | [Security, Privacy, Transparency and Accountability](14-security-privacy-transparency-and-accountability.md) | Practitioner | 19 min |
+| 01 | [Quality Assurance Basics and the Oracle Problem](01-quality-assurance-basics-and-the-oracle-problem.md) | Foundation | 17 min |
+| 02 | [Measuring Model Quality](02-measuring-model-quality.md) | Practitioner | 18 min |
+| 03 | [Slicing: Finding Where the Model Fails](03-slicing.md) | Practitioner | 18 min |
+| 04 | [Testing Without Oracles](04-testing-without-oracles.md) | Practitioner | 15 min |
+| 05 | [Testing Generative and LLM Components](05-testing-generative-and-llm-components.md) | Practitioner | 15 min |
+| 06 | [Data Quality](06-data-quality.md) | Practitioner | 18 min |
+| 07 | [Pipeline Quality](07-pipeline-quality.md) | Practitioner | 16 min |
+| 08 | [System Quality: End-to-End Tests and Guardrails](08-system-quality-end-to-end-tests-and-guardrails.md) | Practitioner | 15 min |
+| 09 | [Testing and Experimenting in Production](09-testing-and-experimenting-in-production.md) | Practitioner | 18 min |
+| 10 | [Process Models: Planning and Iteration](10-process-models-planning-and-iteration.md) | Practitioner | 15 min |
+| 11 | [Teams and Technical Debt](11-teams-and-technical-debt.md) | Practitioner | 17 min |
+| 12 | [Responsible Engineering, Versioning and Reproducibility](12-responsible-engineering-versioning-and-reproducibility.md) | Practitioner | 16 min |
+| 13 | [Explainability, Fairness and Safety](13-explainability-fairness-and-safety.md) | Practitioner | 21 min |
+| 14 | [Security, Privacy, Transparency and Accountability](14-security-privacy-transparency-and-accountability.md) | Practitioner | 17 min |
 
 About six hours of reading, and roughly sixteen hours of exercises.
 

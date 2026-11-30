@@ -1,6 +1,6 @@
 # 06. Capstone 5: Train a Small Language Model
 
-**Level:** Professional · **Reading time:** 25 min · **Exercise:** 200 h
+**Level:** Professional · **Reading time:** 16 min · **Exercise:** 200 h
 **Prerequisites:** [How Large Language Models Are Trained](../01-foundations/02-how-large-language-models-are-trained.md), [The Language Modeling Pipeline and Tokenization](../10-llm-internals/01-the-language-modeling-pipeline-and-tokenization.md), [Building Your Own: A Roadmap Through the Assignments](../10-llm-internals/13-building-your-own-a-roadmap-through-the-assignments.md)
 
 > **In one sentence:** After this project you have built the parts of a language model with your own hands, a tokenizer, a Transformer, an optimizer and a training loop, trained them on a small corpus, and you can read the rest of part 10 as a map of work you have done.

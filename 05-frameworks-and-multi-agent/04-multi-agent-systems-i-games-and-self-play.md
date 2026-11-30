@@ -1,6 +1,6 @@
 # 04. Multi-Agent Systems I: Games and Self-Play
 
-**Level:** Practitioner · **Reading time:** 19 min · **Exercise:** 45 min
+**Level:** Practitioner · **Reading time:** 21 min · **Exercise:** 45 min
 **Prerequisites:** [From Base Model to Assistant: Post-Training](../01-foundations/03-from-base-model-to-assistant-post-training.md) (the words pre-training, post-training and chain of thought)
 
 > **In one sentence:** After this chapter you can say when a population of agents finds an unbeatable strategy on its own, when it cannot, and why human data is unavoidable when the goal is cooperation with people.

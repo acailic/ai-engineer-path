@@ -1,6 +1,6 @@
 # 12. Vision Transformers
 
-**Level:** Practitioner · **Reading time:** 21 min · **Exercise:** 45 min
+**Level:** Practitioner · **Reading time:** 23 min · **Exercise:** 45 min
 **Prerequisites:** [Neural Network Basics for Efficiency](02-neural-network-basics-for-efficiency.md) (attention), [Efficient LLM Inference and Deployment](08-efficient-llm-inference-and-deployment.md) (memory-bound decoding)
 
 > **In one sentence:** After this chapter you can turn an image into tokens on paper, predict how a vision transformer's cost grows with resolution, and pick a way to make it affordable.

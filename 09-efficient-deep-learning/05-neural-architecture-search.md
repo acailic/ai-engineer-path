@@ -1,6 +1,6 @@
 # 05. Neural Architecture Search
 
-**Level:** Practitioner · **Reading time:** 17 min · **Exercise:** 45 min
+**Level:** Practitioner · **Reading time:** 19 min · **Exercise:** 45 min
 **Prerequisites:** [Neural Network Basics for Efficiency](02-neural-network-basics-for-efficiency.md), [Pruning and Sparsity](03-pruning-and-sparsity.md)
 
 > **In one sentence:** After this chapter you can define a search space and a cost model for a target device, run a small search over it, and decide when a once-for-all network saves you retraining a model per device.

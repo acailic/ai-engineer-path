@@ -1,6 +1,6 @@
 # 03. Slicing: Finding Where the Model Fails
 
-**Level:** Practitioner · **Reading time:** 28 min · **Exercise:** 75 min
+**Level:** Practitioner · **Reading time:** 18 min · **Exercise:** 75 min
 **Prerequisites:** [Measuring Model Quality](02-measuring-model-quality.md)
 
 > **In one sentence:** After this chapter you can take a green dashboard, find the subgroups of inputs where the model fails, search for those subgroups automatically, and turn each one into an action.

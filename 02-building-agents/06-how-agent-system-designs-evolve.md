@@ -1,6 +1,6 @@
 # 06. How Agent System Designs Evolve
 
-**Level:** Practitioner · **Reading time:** 15 min · **Exercise:** 30 min
+**Level:** Practitioner · **Reading time:** 16 min · **Exercise:** 30 min
 **Prerequisites:** [The Anatomy of an Agent](01-the-anatomy-of-an-agent.md) (the five parts of an agent)
 
 > **In one sentence:** After this chapter you can place any LLM application on a short timeline of system designs, name the failure that pushed designers to the next step, and reuse the infrastructure lessons that keep repeating.

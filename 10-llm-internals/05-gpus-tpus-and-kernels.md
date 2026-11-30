@@ -1,6 +1,6 @@
 # 05. GPUs, TPUs and Kernels
 
-**Level:** Professional · **Reading time:** 21 min · **Exercise:** 60 min
+**Level:** Professional · **Reading time:** 23 min · **Exercise:** 60 min
 **Prerequisites:** [Resource Accounting](02-resource-accounting-flops-memory-and-arithmetic-intensity.md), for arithmetic intensity and the memory-bound versus compute-bound distinction.
 
 > **In one sentence:** After this chapter you can describe a GPU's memory hierarchy, say what a kernel is and why speed is mostly about moving fewer bytes, and read a simple Triton kernel.

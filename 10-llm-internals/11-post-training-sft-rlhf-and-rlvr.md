@@ -1,6 +1,6 @@
 # 11. Post-Training: SFT, RLHF and RLVR
 
-**Level:** Professional · **Reading time:** 17 min · **Exercise:** 60 min
+**Level:** Professional · **Reading time:** 18 min · **Exercise:** 60 min
 **Prerequisites:** [from base model to assistant](../01-foundations/03-from-base-model-to-assistant-post-training.md), for the big picture, and [Training Data](10-training-data.md), for where post-training data comes from.
 
 > **In one sentence:** After this chapter you can say what supervised fine-tuning and reinforcement learning from human feedback each add to a base model, write the GRPO update in a few lines, and explain why checkable rewards changed what reinforcement learning could do.

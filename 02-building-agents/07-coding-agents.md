@@ -1,6 +1,6 @@
 # 07. Coding Agents
 
-**Level:** Practitioner · **Reading time:** 34 min · **Exercise:** 90 min
+**Level:** Practitioner · **Reading time:** 23 min · **Exercise:** 90 min
 **Prerequisites:** [Tool Design and Function Calling](02-tool-design-and-function-calling.md) (observations, errors, the agent-computer interface)
 
 > **In one sentence:** After this chapter you can describe how a coding agent is put together, choose its action space and safety setup, read a coding benchmark with its limits in mind, and carry the lessons to agents in other domains.

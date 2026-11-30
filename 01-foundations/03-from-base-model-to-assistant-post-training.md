@@ -1,6 +1,6 @@
 # 03. From Base Model to Assistant: Post-Training
 
-**Level:** Practitioner · **Reading time:** 31 min · **Exercise:** 60 min
+**Level:** Practitioner · **Reading time:** 23 min · **Exercise:** 60 min
 **Prerequisites:** [How Large Language Models Are Trained](02-how-large-language-models-are-trained.md) (the training loop and what a base model is)
 
 > **In one sentence:** After this chapter you can explain what each post-training stage adds to a base model, and choose between prompting, fine-tuning, preference tuning and reinforcement learning for a product.

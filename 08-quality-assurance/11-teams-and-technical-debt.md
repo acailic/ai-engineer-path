@@ -1,6 +1,6 @@
 # 11. Teams and Technical Debt
 
-**Level:** Practitioner · **Reading time:** 25 min · **Exercise:** 60 min
+**Level:** Practitioner · **Reading time:** 17 min · **Exercise:** 60 min
 **Prerequisites:** [Process Models: Planning and Iteration](10-process-models-planning-and-iteration.md)
 
 > **In one sentence:** After this chapter you can map who owns what across a model-based feature, and you can keep a register of technical debt that says what each shortcut costs and who repays it.

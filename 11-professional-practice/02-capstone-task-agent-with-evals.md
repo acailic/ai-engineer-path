@@ -1,6 +1,6 @@
 # 02. Capstone 1: A Task Agent with Evals
 
-**Level:** Practitioner · **Reading time:** 25 min · **Exercise:** 35 h
+**Level:** Practitioner · **Reading time:** 21 min · **Exercise:** 35 h
 **Prerequisites:** [The Anatomy of an Agent](../02-building-agents/01-the-anatomy-of-an-agent.md), [Tool Design and Function Calling](../02-building-agents/02-tool-design-and-function-calling.md), [A Minimal Evaluation Harness](../03-evaluation/02-a-minimal-eval-harness.md). Read [Statistics for Evals](../03-evaluation/05-statistics-for-evals.md) before milestone 4.
 
 > **In one sentence:** After this project you have a task agent that completes small office tasks in a simulated workspace, and an evaluator that states how often it succeeds, how reliably, at what cost, and where it fails.

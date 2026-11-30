@@ -1,6 +1,6 @@
 # 05. Statistics for Evals: Error Bars and Significance
 
-**Level:** Practitioner · **Reading time:** 25 min · **Exercise:** 60 min
+**Level:** Practitioner · **Reading time:** 18 min · **Exercise:** 60 min
 **Prerequisites:** [A Minimal Evaluation Harness](02-a-minimal-eval-harness.md)
 
 > **In one sentence:** After this chapter you can compute a standard error and a paired comparison by hand and in code, and you can recognize when a difference between two scores is not evidence of anything.

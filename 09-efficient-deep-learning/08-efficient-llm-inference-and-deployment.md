@@ -1,6 +1,6 @@
 # 08. Efficient LLM Inference and Deployment
 
-**Level:** Practitioner · **Reading time:** 26 min · **Exercise:** 60 min
+**Level:** Practitioner · **Reading time:** 22 min · **Exercise:** 60 min
 **Prerequisites:** [Neural Network Basics for Efficiency](02-neural-network-basics-for-efficiency.md) (latency versus throughput), [Quantization](04-quantization.md)
 
 > **In one sentence:** After this chapter you can estimate a language model's memory and speed on paper, and choose among quantization, attention, KV cache, batching and decoding optimizations for your serving situation.
