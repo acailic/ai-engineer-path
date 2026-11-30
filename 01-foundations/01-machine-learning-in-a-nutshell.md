@@ -82,8 +82,6 @@ flowchart TD
     M -->|"real inputs change"| D
 ```
 
-A bad validation score sends you back to the data or the hyperparameters, and the test set is opened only when the validation score is good enough.
-
 **Overfitting** is when the model memorizes the training examples instead of learning the rule behind them. The programmer's version is hard-coding the answers to your unit tests. The analogy breaks on intent. Nobody decides to overfit. The training loop minimizes the training loss and nothing else, so a model with enough free parameters drifts into memorization on its own.
 
 The symptom is a widening gap: the training loss keeps falling while the validation loss stops improving or rises. The fixes are more data, a simpler model, or stopping the training earlier.
@@ -128,7 +126,7 @@ For you, the shift means less time training and more time writing prompts and su
 
 ## Worked example
 
-The script below trains a model in plain Python, with no ML library. It fits apartment prices from the apartment's size. Step 5 computes the **gradient**, the direction that raises the loss fastest, and steps the opposite way; the **learning rate** is the size of that step.
+The script below trains a model in plain Python, with no ML library. It fits apartment prices from its size. Step 5 computes the **gradient**, the direction that raises the loss fastest, and steps the opposite way; the **learning rate** is the size of that step.
 
 ```python
 import random
@@ -187,9 +185,11 @@ Kästner's chapter draws three distinctions that prevent confusion later:
 
 He also warns that ML terminology is not used consistently: different authors use different words for the same concept, and the same word for different concepts. "Model" is one of the words with several meanings, hence his term "machine-learned model".
 
-Yann Dubois shows the same loop at the scale of LLMs, in his Fall 2025 lecture *Introduction to training LLMs for AI agents*. The stages are the same: data, a training objective, then evaluation. The numbers are different. As he reports them, pre-training, the first stage that teaches the model to predict the next word, reads more than 10 trillion [tokens](04-using-llms-tokens-context-and-sampling.md) (the short pieces of text a model reads), takes months and costs more than $10 million per run. Classic post-training, the stage after it, uses on the order of 100,000 problems and takes days ([0:00](https://www.youtube.com/watch?v=r1qZpYAmqmg&t=0), [2:00](https://www.youtube.com/watch?v=r1qZpYAmqmg&t=120)).
+In a Fall 2024 lecture, Burak Gokturk shows two charts of how fast the field moved ([5:23](https://www.youtube.com/watch?v=Sy1psHS3w3I&t=323)). Image classification on ImageNet, a standard benchmark of labeled images, went from 50.9 percent accuracy in 2011 to 90.88 percent by 2022. On LibriSpeech, a data set for speech recognition, the error rate went from 13.25 percent in 2016 down to 2.5 percent. He and his classmates had expected this level in about a hundred years; it took about fifteen. He also reverses the direction: a classical model takes an input and returns a label, such as what an image shows; a **generative model** takes text and produces an image, speech or text.
 
-His closing point on evaluation is the one to carry into any ML project: "evaluation is really important to know whether your model is ready to be put in production" ([84:00](https://www.youtube.com/watch?v=r1qZpYAmqmg&t=5040)). Dawn Song's course introduction makes the same point for the whole field: "AI's evolution is upper-bounded by eval," because "you can only improve what you can measure" ([slides](https://rdi.berkeley.edu/agentic-ai/slides/introduction_25.pdf), slide 18). A model can be the best available and still not be good enough for your application. He separates two kinds of evaluation there. **Closed-ended** tasks have few possible answers, so a program can check them. **Open-ended** tasks, such as answering a chat message, have no single correct answer, so they need human or model judgments ([86:00](https://www.youtube.com/watch?v=r1qZpYAmqmg&t=5160)). He names two problems with the easy kind: the score changes with the wording of the prompt, and the test questions may already be in the training data.
+Yann Dubois shows the same loop at the scale of LLMs in his Fall 2025 lecture *Introduction to training LLMs for AI agents*: data, a training objective, then evaluation. The numbers are different. As he reports them, pre-training, the first stage that teaches the model to predict the next word, reads more than 10 trillion [tokens](04-using-llms-tokens-context-and-sampling.md) (the short pieces of text a model reads), takes months and costs more than $10 million per run. Classic post-training, the stage after it, uses on the order of 100,000 problems and takes days ([0:00](https://www.youtube.com/watch?v=r1qZpYAmqmg&t=0), [2:00](https://www.youtube.com/watch?v=r1qZpYAmqmg&t=120)).
+
+His closing point on evaluation is the one to carry into any ML project: "evaluation is really important to know whether your model is ready to be put in production" ([84:00](https://www.youtube.com/watch?v=r1qZpYAmqmg&t=5040)). Dawn Song's course introduction makes the same point for the whole field: "AI's evolution is upper-bounded by eval," because "you can only improve what you can measure" ([slides](https://rdi.berkeley.edu/agentic-ai/slides/introduction_25.pdf), slide 18). A model can be the best available and still not be good enough for your application. Dubois separates two kinds of evaluation. **Closed-ended** tasks have few possible answers, so a program can check them. **Open-ended** tasks, such as answering a chat message, have no single correct answer, so they need human or model judgments ([86:00](https://www.youtube.com/watch?v=r1qZpYAmqmg&t=5160)). He names two problems with the easy kind: the score changes with the wording of the prompt, and the test questions may already be in the training data.
 
 His slides give evaluation the same weight: it quantifies progress toward the task, so that you can identify improvements, select models and decide whether one is ready for production. Evaluation is not the paperwork at the end. It is the goalpost.
 
@@ -258,6 +258,12 @@ Run the worked example, then turn it into a small project with a check that CI c
    - C. Measure accuracy on a frozen held-out set and fail below it.
    - D. Run the whole training set through the model after each commit.
 
+6. What kind of model takes text and returns an image?
+   - A. A classical model
+   - B. A generative model
+   - C. Either
+   - D. Neither
+
 <details><summary>Show answers</summary>
 
 1. C. The training loss is low and the validation loss is high, which is the signature of overfitting. Fixes are more data, a simpler model or earlier stopping.
@@ -265,12 +271,14 @@ Run the worked example, then turn it into a small project with a check that CI c
 3. B. The model only changes when its training data, hyperparameters or prompt change. A test file is invisible to it.
 4. C. The training loss keeps falling on an overfitting model, and the test set must stay untouched until the end.
 5. C. Quality is a statistic over a distribution, so it needs a held-out set, a metric and a threshold. A handful of unit tests cannot express it.
+6. B. A model that produces content is generative.
 
 </details>
 
 ## Sources
 
 - **Lecture:** Yann Dubois, "Introduction to training LLMs for AI agents", LLM Agents MOOC (Fall 2025): [video](https://www.youtube.com/watch?v=r1qZpYAmqmg) · [guide](../lectures/f25-01-llm-agents-overview.md), used at [the training pipeline](https://www.youtube.com/watch?v=r1qZpYAmqmg&t=0), [classic post-training](https://www.youtube.com/watch?v=r1qZpYAmqmg&t=120), [evaluation](https://www.youtube.com/watch?v=r1qZpYAmqmg&t=5040), [open-ended evaluation](https://www.youtube.com/watch?v=r1qZpYAmqmg&t=5160)
+- **Lecture:** Burak Gokturk, "Enterprise trends for generative AI, and key components of building successful agents/applications", UC Berkeley LLM Agents MOOC (Fall 2024): [video](https://www.youtube.com/watch?v=Sy1psHS3w3I) · [guide](../lectures/f24-04-enterprise-trends-for-generative-ai-and-key.md), used at [measured progress](https://www.youtube.com/watch?v=Sy1psHS3w3I&t=323)
 - **Slides:** Dawn Song, "Introduction", Agentic AI MOOC (Fall 2025): [slides](https://rdi.berkeley.edu/agentic-ai/slides/introduction_25.pdf), slide 18
 - **Book:** Christian Kästner, *Machine Learning in Production: From Models to Products* (MIT Press, 2025), chapter 3: [link](https://mlip-cmu.github.io/book/03-machine-learning-for-software-engineers-in-a-nutshell.html)
 

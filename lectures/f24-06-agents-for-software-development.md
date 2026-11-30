@@ -50,7 +50,7 @@ CodeAct replaces one tool call per step with programs: to compare phone prices i
 ### [30:18–37:08](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=1818) Training code models
 
 Nearly all serious language models now train on code, partly because code also improves general reasoning; The Stack 2 is an open pre-training data set with careful license checks, dominated by a few popular languages. Infilling suits editing: a coherent span is masked and moved to the end of a document, and the model generates it. Because code is long, models also need context extension: pre-trained on roughly 4,000-token chunks, they generalize badly beyond that, since the angles of RoPE, the usual positional encoding, exceed the trained range. Scaling the angles back, uniformly or only at low frequencies, restores long inputs.
-**In this book:** nothing beyond this guide; nearest: [Pre-training data](../01-foundations/02-how-large-language-models-are-trained.md#pre-training-data).
+**In this book:** [Coding Agents › How it works, step by step › The agent-computer interface](../02-building-agents/07-coding-agents.md#the-agent-computer-interface).
 
 ### [37:08–44:53](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=2228) Context and file localization
 
@@ -60,7 +60,7 @@ A published account of Copilot's prompt shows how much context a completion mode
 ### [44:53–46:03](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=2693) Retrieval-augmented code generation
 
 The last strategy retrieves similar code with an embedding model and generates from what it found. Documentation can be retrieved as well and sometimes serves better than code, because a request in English and its solution in Python may look unrelated to a retriever. No agent system uses retrieval well yet, in his view: deciding when to retrieve during a task remains an unsolved problem.
-**In this book:** nothing beyond this guide; nearest: [C. Retrieval: the standard pipeline](../02-building-agents/04-memory-and-knowledge-for-agents.md#c-retrieval-the-standard-pipeline).
+**In this book:** [Coding Agents › How it works, step by step › 3. Context](../02-building-agents/07-coding-agents.md#3-context).
 
 ### [46:03–51:51](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=2763) Planning and error recovery
 

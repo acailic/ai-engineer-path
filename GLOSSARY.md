@@ -199,6 +199,7 @@ One definition per term, and one term per concept. The name in bold is the one t
 | **Chunk** | One piece of a document, a few hundred tokens, stored for retrieval. | [02.04](02-building-agents/04-memory-and-knowledge-for-agents.md) |
 | **CIA triad** | The three classic security goals: confidentiality, integrity, and availability. | [04.01](04-safety-and-security/01-threat-modeling-llm-applications-and-agents.md) |
 | **Cityscapes** | A dataset of street-scene photos with a class label per pixel, used to score segmentation models. | [09.12](09-efficient-deep-learning/12-vision-transformers.md) |
+| **Classical model** | The kind that came before generative models, in Gokturk's framing: it takes an input, such as an image, and returns a label. | [01.01](01-foundations/01-machine-learning-in-a-nutshell.md) |
 | **Classification model** | A model that predicts one label from a fixed set. | [08.02](08-quality-assurance/02-measuring-model-quality.md) |
 | **Classifier** | A small model that labels an input, for example harmful or harmless. | [04.04](04-safety-and-security/04-defenses-guardrails-detection-and-secure-design.md) |
 | **Classifier guidance** | Steering each sampling step of a diffusion model with the gradient of a separately trained classifier, multiplied by a strength | [09.14](09-efficient-deep-learning/14-efficient-diffusion-models.md) |
@@ -409,6 +410,7 @@ One definition per term, and one term per concept. The name in bold is the one t
 | **Equal-size grouping** | Putting the same number of non-empty tokens into every group, so that parallel work is balanced. | [09.12](09-efficient-deep-learning/12-vision-transformers.md) |
 | **Equalized odds** | A fairness criterion requiring similar error rates across groups. | [08.13](08-quality-assurance/13-explainability-fairness-and-safety.md) |
 | **Error accumulation** | Keeping a rounding error as a residual and adding it to the next gradient. | [09.15](09-efficient-deep-learning/15-distributed-training.md) |
+| **Error rate** | The percentage of a model's answers on a data set that are wrong: the counterpart of accuracy, so lower is better. | [01.01](01-foundations/01-machine-learning-in-a-nutshell.md) |
 | **Escalation rate** | The share of attempts handed off to a person. | [03.07](03-evaluation/07-evals-in-production.md) |
 | **Ethics washing** | The criticism that principles and funded research announced by companies serve chiefly to hold off regulation. | [08.12](08-quality-assurance/12-responsible-engineering-versioning-and-reproducibility.md) |
 | **ETL** | Extract, transform, load: the batch process that cleans data into one shape and fills a data warehouse. | [07.09](07-ml-in-production/09-scaling-the-system.md) |
@@ -627,6 +629,7 @@ One definition per term, and one term per concept. The name in bold is the one t
 | **Inference latency** | The time one prediction takes, usually reported as a percentile. | [07.06](07-ml-in-production/06-quality-attributes-of-ml-components.md) |
 | **Inference throughput** | The number of predictions a component can make per unit of time. | [07.06](07-ml-in-production/06-quality-attributes-of-ml-components.md) |
 | **Inference-time scaling** | Spending more computation per problem at inference time to raise accuracy. | [01.06](01-foundations/06-reasoning-in-llms-from-chain-of-thought-to-search.md) |
+| **Infilling** | Training a code model to fill in a missing span of a document, the skill that editing needs. | [02.07](02-building-agents/07-coding-agents.md) |
 | **InfiniBand** | A network link for data centers; Han cites 400 gigabits a second for it, against up to 1 gigabit for Ethernet. | [09.15](09-efficient-deep-learning/15-distributed-training.md) |
 | **Influential instances** | Training examples that shape a model's decision boundaries far more than the others; often mislabeled outliers where training data is sparse. | [08.13](08-quality-assurance/13-explainability-fairness-and-safety.md) |
 | **Informal mathematics** | Mathematics written as prose, LaTeX or papers, which carries no guarantee. | [06.04](06-frontier-applications/04-agents-for-formal-mathematics.md) |
@@ -715,6 +718,7 @@ One definition per term, and one term per concept. The name in bold is the one t
 | **Least-to-most prompting** | Splitting a problem into subquestions and answering them easiest first. | [01.05](01-foundations/05-prompting-and-in-context-learning.md) |
 | **Lemma** | A smaller theorem, already proved, that a later proof can apply as one step. | [06.04](06-frontier-applications/04-agents-for-formal-mathematics.md) |
 | **Levels of evaluation** | The four places a "does it work" question can sit: component, trajectory, outcome and online. | [03.01](03-evaluation/01-evaluation-is-the-product.md) |
+| **LibriSpeech** | A data set for speech recognition on which, in Gokturk's chart, the error rate went from 13.25 percent in 2016 to 2.5 percent. | [01.01](01-foundations/01-machine-learning-in-a-nutshell.md) |
 | **LiDAR** | A sensor that measures distance with laser pulses. | [09.13](09-efficient-deep-learning/13-gans-video-and-point-clouds.md) |
 | **Lineage** | How data flows between files and processes inside a system, as opposed to edits made to individual rows. | [08.12](08-quality-assurance/12-responsible-engineering-versioning-and-reproducibility.md) |
 | **Linear attention** | Attention without the softmax, computed through a fixed-size state so cost is linear in sequence length. | [10.04](10-llm-internals/04-attention-alternatives-and-mixture-of-experts.md) |
@@ -1124,6 +1128,7 @@ One definition per term, and one term per concept. The name in bold is the one t
 | **Retrieval** | A search that puts matching documents into the prompt. | [01.04](01-foundations/04-using-llms-tokens-context-and-sampling.md) |
 | **Retrieval hit rate** | How often the retrieval step fetches a chunk that contains the answer. | [02.04](02-building-agents/04-memory-and-knowledge-for-agents.md) |
 | **Retrieval poisoning** | Planting documents in a knowledge base so that they are retrieved and followed. | [04.03](04-safety-and-security/03-agent-specific-attacks.md) |
+| **Retrieval-augmented code generation** | A way to give a code model its context: an embedding model first retrieves similar code or documentation, and the model generates from what was found. | [02.07](02-building-agents/07-coding-agents.md) |
 | **Retriever** | A model that ranks the premises of a library by how likely each is to help with the current proof state. | [06.04](06-frontier-applications/04-agents-for-formal-mathematics.md) |
 | **Reverse process** | The half of a diffusion model that runs from noise to an image and needs a network. | [09.14](09-efficient-deep-learning/14-efficient-diffusion-models.md) |
 | **Reversible action** | An action that can be undone, so that a wrong prediction behind it usually does minor or temporary harm. | [07.04](07-ml-in-production/04-planning-for-mistakes.md) |

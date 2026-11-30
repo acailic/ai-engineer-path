@@ -2,7 +2,7 @@
 
 **Lecturer:** Burak Gokturk (Google) · **Course:** UC Berkeley LLM Agents MOOC, Fall 2024 (CS 294-137), lecture 4 · **Length:** 1:04:00
 **Video:** [watch on YouTube](https://www.youtube.com/watch?v=Sy1psHS3w3I) · **Slides:** [slides](https://rdi.berkeley.edu/llm-agents-mooc/slides/Burak_slides.pdf)
-**Chapters that cite this lecture:** [04. Using LLMs: Tokens, Context and Sampling](../01-foundations/04-using-llms-tokens-context-and-sampling.md) · [07. Agents in the Enterprise](../05-frameworks-and-multi-agent/07-agents-in-the-enterprise.md)
+**Chapters that cite this lecture:** [01. Machine Learning in a Nutshell for Software Engineers](../01-foundations/01-machine-learning-in-a-nutshell.md) · [04. Using LLMs: Tokens, Context and Sampling](../01-foundations/04-using-llms-tokens-context-and-sampling.md) · [07. Agents in the Enterprise](../05-frameworks-and-multi-agent/07-agents-in-the-enterprise.md)
 
 > **In one sentence:** Burak Gokturk describes what changed in the enterprise market for generative AI, and explains four techniques that turn a base model into a working application: tuning, distillation, grounding and function calling.
 
@@ -20,7 +20,7 @@ As a doctoral student the lecturer saw neural networks lose to support vector ma
 ### [5:23–9:15](https://www.youtube.com/watch?v=Sy1psHS3w3I&t=323) A decade of measured progress
 
 Classical AI maps an input to a label; generative models run the other way, producing an image or speech from text. Two charts show the progress: image classification on ImageNet rose from 50.9 percent in 2011 to 90.88 percent, and the error rate for speech recognition on LibriSpeech fell from 13.25 percent in 2016 to 2.5 percent. The lecturer had expected this level after a hundred years, not fifteen.
-**In this book:** nothing beyond this guide.
+**In this book:** [Machine Learning in a Nutshell for Software Engineers › What the practitioners say](../01-foundations/01-machine-learning-in-a-nutshell.md#what-the-practitioners-say).
 
 ### [9:15–11:15](https://www.youtube.com/watch?v=Sy1psHS3w3I&t=555) From base model to assistant
 

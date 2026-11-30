@@ -93,7 +93,7 @@ One guide per lecture of the five video courses, in [`lectures/`](lectures/READM
 | MIT 6.5940 TinyML and Efficient Deep Learning Computing (Fall 2024) | 23 | 23 |
 | Stanford CS336 Language Modeling from Scratch (Spring 2026) | 18 | 18 |
 
-In the guides: 1,207 parts of lectures, of which 52 (4%) are taught by no chapter and are explained only in the guide.
+In the guides: 1,207 parts of lectures, of which 49 (4%) are taught by no chapter and are explained only in the guide.
 
 What is checked: each guide passes an automatic check before it is published (the parts cover the lecture end to end, every part links to its moment in the video, every link to a chapter section resolves, no passage is copied from the lecture). What is not checked: no person has read a guide against its lecture. An AI reviewer read every guide a second time against the whole lecture on 2026-11-26 and corrected it. If a guide and the lecture disagree, the lecture wins.
 
@@ -289,7 +289,7 @@ The chapters were checked in two ways, described in [VERIFICATION.md](VERIFICATI
 
 **Lecture guides, 2026-11-25 and 2026-11-26.** All 77 lectures now have a guide: 1,207 parts. Before a guide is published, an automatic check confirms that its parts cover the lecture end to end without a gap or an overlap, that every part links to the second of the video that its heading names, that every link to a chapter section resolves, and that no run of eight or more words is copied from the lecture outside quotation marks.
 
-**Glossary, 2026-11-25.** Every row of the glossary was checked against the chapter it links to: 12 definitions corrected, 7 links moved to a better chapter, 13 duplicates merged, 16 rows removed and 24 added. The glossary has 1,401 terms.
+**Glossary, 2026-11-25.** Every row of the glossary was checked against the chapter it links to: 12 definitions corrected, 7 links moved to a better chapter, 13 duplicates merged, 16 rows removed and 24 added. The glossary has 1,406 terms.
 
 **Not verified:**
 
@@ -302,7 +302,7 @@ The chapters were checked in two ways, described in [VERIFICATION.md](VERIFICATI
 - The lecture guides: they were read a second time only by AI, never by a person.
 - The chapters in parts 07 and 08 were checked statement by statement against the book *Machine Learning in Production*, and their coverage was reviewed from 2026-11-26. A word-overlap count had flagged 82 of its 399 sections as possibly reflected only in part; these sections were read against the chapters, in 10 groups. All ten groups are finished, and the sections a reader needs were added to the chapters. The last two texts had not fit under the 3,500-word limit; on 2026-11-30 their chapters were tightened and the missing statements followed: systems thinking and emergent behavior in the chapter on models-to-systems, and what makes requirements hard to gather in the chapter on goals. The review also found 35 sentences in 19 chapters that repeated the book's wording without quotation marks; all were rephrased, and the longest passage a chapter now shares with the book outside quotation marks is a paper title.
 - **The chapters enlarged from the lectures.** On 2026-11-26, 42 chapters in every part written from lectures received passages with the lecturers' own statements. Each passage was written by AI from the lecture text and then read a second time against the lecture by another AI, never by a person; that second reading corrected about one added statement in six. After that pass, 69 parts of lectures (of 1,207) were taught by no chapter.
-- **The five new chapters of part 09.** On 2026-11-27, chapters 09.12 to 09.16 were written by AI from the lectures of the MIT course, and the two chapters that had squeezed those lectures became an overview and a course summary. Each new chapter was read a second time against its lectures by another AI, never by a person; that second reading corrected 97 of the 1,022 statements it checked. The 52 parts of lectures (of 1,207) that no chapter teaches are explained only in the guides.
+- **The five new chapters of part 09.** On 2026-11-27, chapters 09.12 to 09.16 were written by AI from the lectures of the MIT course, and the two chapters that had squeezed those lectures became an overview and a course summary. Each new chapter was read a second time against its lectures by another AI, never by a person; that second reading corrected 97 of the 1,022 statements it checked. The 49 parts of lectures (of 1,207) that no chapter teaches are explained only in the guides.
 
 ## Status and gaps
 

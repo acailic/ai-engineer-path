@@ -3,11 +3,11 @@
 **Level:** Practitioner · **Reading time:** 34 min · **Exercise:** 90 min
 **Prerequisites:** [Tool Design and Function Calling](02-tool-design-and-function-calling.md) (observations, errors, the agent-computer interface)
 
-> **In one sentence:** After this chapter you can describe how a coding agent is put together, choose its action space and safety setup, read a coding benchmark with its limits in mind, and carry the lessons over to agents in other domains.
+> **In one sentence:** After this chapter you can describe how a coding agent is put together, choose its action space and safety setup, read a coding benchmark with its limits in mind, and carry the lessons to agents in other domains.
 
 ## Why this matters
 
-You paste a stack trace into a chat model and get a working fix. Then you want the whole job done: open the repository, find the function, change it, run the tests, and hand you a diff. Chat cannot do that. It cannot see your repository and it cannot run anything.
+You paste a stack trace into a chat model and get a working fix. Then you want the whole job done: open the repository, find the function, change it, run the tests, and hand you a diff. Chat cannot do that. It cannot see your repository or run anything.
 
 A **coding agent** can. It is the agent loop from [Chapter 01](01-the-anatomy-of-an-agent.md) pointed at a code base. Coding is where agent engineering is most developed, because coding gives an agent three things other domains lack.
 
@@ -15,17 +15,17 @@ A **coding agent** can. It is the agent loop from [Chapter 01](01-the-anatomy-of
 
 | What coding gives an agent | Why it matters | What to look for in your own domain |
 |---|---|---|
-| Actions are exact text | A command or an edit can be checked before it runs | A format you can validate |
+| Actions are exact text | A command or edit can be checked before it runs | A format you can validate |
 | An automatic checker | Tests and compilers report success with no human in the loop | Any cheap, automatic test of the result |
 | State is visible as files | The agent can re-read anything it forgot | A place to look things up instead of remembering them |
 
-Because tests exist, a coding agent can try, fail, read the error, and try again. In practice, that feedback loop is what lets a long task finish.
+Because tests exist, a coding agent can try, fail, read the error, and try again. In practice, that feedback loop lets a long task finish.
 
 ## How it works, step by step
 
 ### 1. Environment
 
-A coding agent runs in a **sandbox**, an isolated environment that cannot touch the rest of the machine. Inside it: a checkout of the repository with its dependencies installed, and a shell. OpenHands executes every action in a Docker container, an isolated package for running software, as Neubig describes ([54:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=3240)).
+A coding agent runs in a **sandbox**, an isolated environment that cannot touch the rest of the machine. Inside it: a checkout of the repository with its dependencies installed, and a shell. OpenHands, Neubig says, executes every action in a Docker container, an isolated package for running software ([54:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=3240)).
 
 ### 2. Action space
 
@@ -37,40 +37,41 @@ The **action space** is the set of moves the agent can make. Coding agents use t
 | Code actions | Writing code or shell commands that do several things at once | Fast, flexible | Each step is harder to check |
 | Specialized tools | Purpose-built commands to view, search and edit | Matches what editing needs | You must design them |
 
-Neubig presents the second style through CodeAct, which acts by writing code and, in his account, resolves tasks faster and with higher success than direct tool use ([24:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=1440)). The third style is the subject of the next subsection.
+CodeAct, Neubig's example of the second style, acts by writing code and, in his account, resolves tasks faster and with higher success than direct tool use ([24:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=1440)). The third style has its own subsection below.
 
 ### 3. Context
 
-The agent starts with the issue text and a repository it has never seen. Getting the right code into the context is the hard part. Neubig calls this **file localization**: finding the files that a request is about. In his words, it "might even be the biggest problem in coding agents nowadays" ([38:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=2280)). Four designs from his lecture:
+The agent starts with the issue text and a repository it has never seen. Getting the right code into the context is the hard part. Neubig calls this **file localization**: finding the files that a request is about. In his words, it "might even be the biggest problem in coding agents nowadays" ([38:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=2280)). Five designs from his lecture:
 
-1. Let the user name the files. Accurate, but it only works for people who know the project.
+1. Let the user name the files. Accurate, but only for people who know the project.
 2. Give the agent a search tool and let it explore.
-3. Build a map of the repository up front. Aider produces a tree-shaped map; the user can mark files as important.
+3. Map the repository up front. Aider produces a tree-shaped map; the user can mark files as important.
 4. Search in stages. Agentless narrows from the whole repository to files, then to functions ([42:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=2520)).
+5. Use retrieval. In **retrieval-augmented code generation**, an [embedding model](04-memory-and-knowledge-for-agents.md) finds similar code and the model generates from what was found. Documentation can be retrieved too; Neubig says it sometimes works better, because a request in English and code in Python can be disconnected ([44:53](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=2693)). In his impression, few agent systems had used retrieval well; using it well was an unsolved problem.
 
 ### 4. The loop and its guardrails
 
-The loop needs a step limit, a cost limit, and a way to notice that the agent is stuck repeating itself. It also needs to keep the context small as the session grows, by dropping text that is no longer useful.
+The loop needs a step limit, a cost limit, and a way to notice that the agent is stuck repeating itself. It also needs to keep the context small as the session grows, by dropping what is no longer useful.
 
 ### 5. A checker
 
-Tests, a linter (a tool that flags suspicious code), and a compiler tell the agent whether its change worked. With a checker you can also afford to try several candidates and keep the best. That is how Agentless works: it generates several patches, checks them, and applies one that passes ([46:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=2760)).
+Tests, a linter (a tool that flags suspicious code), and a compiler tell the agent whether its change worked. A checker also lets you try several candidates and keep the best, as Agentless does: it generates several patches, checks them, and applies one that passes ([46:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=2760)).
 
 ### 6. Safety
 
-Neubig lists three mitigations, each borrowed from ordinary software security: the sandbox, credentials that follow the **principle of least privilege** (the agent gets only the permissions its task needs), and an audit of each action after it is generated and before it runs ([54:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=3240), [56:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=3360)). In the audit, the action is checked by a language model or by static analysis tools, programs that inspect code without running it; if it is judged harmful it is not executed, and the agent gets a message saying so. His examples of harm are plain: an agent pushes to the main branch by accident, or, told that the tests need to pass, deletes the tests ([52:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=3120)). He also warns of the opposite failure: an agent sandboxed with no access to anything can do nothing but work as a calculator ([56:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=3360)). The details belong to [Part 04](../04-safety-and-security/04-defenses-guardrails-detection-and-secure-design.md).
+Neubig lists three mitigations, each borrowed from ordinary software security: the sandbox, credentials that follow the **principle of least privilege** (the agent gets only the permissions its task needs), and an audit of each action after it is generated and before it runs ([54:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=3240), [56:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=3360)). In the audit, a language model or static analysis tools, programs that inspect code without running it, check the action; if it is judged harmful it is not executed, and the agent gets a message saying so. His examples of harm are plain: an agent pushes to the main branch by accident, or, told that the tests need to pass, deletes the tests ([52:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=3120)). He also warns of the opposite failure: an agent sandboxed with no access to anything can do nothing but work as a calculator ([56:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=3360)). The details belong to [Part 04](../04-safety-and-security/04-defenses-guardrails-detection-and-secure-design.md).
 
 ### The agent-computer interface
 
-The SWE-agent project, from a team at Princeton, made the third style a design principle: the **agent-computer interface (ACI)**, the set of commands an agent uses to work with a computer. Its 2024 paper argues that these commands matter as much as the model. Neubig makes the same point about SWE-agent: it defines specialized tools that make it efficient to explore repositories and edit code, giving the model commands designed to be friendly to it and feedback in the same style ([26:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=1560)). In his walkthrough, a command that shows a file around a given line returns a window of lines, so a file of thousands of lines can be read without spending the whole context; the model then writes a thought and calls an edit command on a range of lines ([28:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=1680)).
+The SWE-agent project, from a team at Princeton, made the third style a design principle: the **agent-computer interface (ACI)**, the set of commands an agent uses to work with a computer. Its 2024 paper argues that these commands matter as much as the model. Neubig makes the same point about SWE-agent: it defines specialized tools for exploring repositories and editing code efficiently, with commands designed to be friendly to the model and feedback in the same style ([26:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=1560)). In his walkthrough, a command returns a window of lines around a given line, so a file of thousands of lines can be read without spending the whole context; the model then writes a thought and calls an edit command on a range of lines ([28:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=1680)). Neubig says every code model is trained for **infilling**, filling in a missing span of a document, which suits editing ([34:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=2040)).
 
-The interface treats the model as what it is: a program that reads a limited amount of text, cannot count reliably, and learns nothing between calls. So every command is built to keep its output small and to stop a mistake before it happens.
+The interface treats the model as what it is: a program that reads a limited amount of text, cannot count reliably, and learns nothing between calls. So every command is built to keep its output small and stop a mistake before it happens.
 
 - The file viewer shows line numbers and at most 100 lines per call. Edits then quote lines the model has actually seen.
 - Search returns a capped number of results.
 - The edit command refuses a file the agent has not viewed, and runs a syntax check after each edit. If the check fails, the edit is undone.
 - A guard interrupts the agent when it repeats the same action.
-- Old file views are dropped from the history to keep it short.
+- Old file views are dropped to keep the history short.
 
 **Figure 1.** The two guards of the edit command: every refusal comes back as a message the model can act on.
 
@@ -91,15 +92,15 @@ The paper reports 12.5% of SWE-bench solved with GPT-4 Turbo, and large drops wh
 
 ### OpenHands
 
-OpenHands is the open-source coding agent Neubig maintains; it was first released under the name OpenDevin. In his account it combines CodeAct with SWE-agent's editing and observation commands: every action is executed as code, so one loop can apply an edit at ten places that a search found ([28:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=1680)). His slide adds the rest of the design (slide 27):
+OpenHands is the open-source coding agent Neubig maintains; it was first released under the name OpenDevin. In his account it combines CodeAct with SWE-agent's editing and observation commands: every action runs as code, so one loop can apply an edit at ten places a search found ([28:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=1680)). His slide adds the rest of the design (slide 27):
 
-- An **event stream**: a single, ordered log in which every action and every observation is an event, covering coding, command execution and browsing. The agent, the sandbox and the user interface all read and write this one log.
-- SWE-agent-style commands are available as **agent skills**: named bundles of instructions and tools the agent can call.
+- An **event stream**: a single, ordered log in which every action and observation is an event, covering coding, command execution and browsing. The agent, the sandbox and the user interface all read and write it.
+- SWE-agent-style commands come as **agent skills**: named bundles of instructions and tools the agent can call.
 - All execution happens in a Docker sandbox.
 
 ## Worked example
 
-Three tools in the ACI style, each with one guardrail. The repository is a dictionary, so the file runs without a model or a disk. The file is also in the repository as [`examples/agent_computer_interface.py`](../examples/agent_computer_interface.py).
+Three tools in the ACI style, each with one guardrail. The repository is a dictionary, so the file runs without a model or a disk. The file is also at [`examples/agent_computer_interface.py`](../examples/agent_computer_interface.py).
 
 ```python
 """Three tools in the style of an agent-computer interface, each with a guardrail.
@@ -157,7 +158,7 @@ if __name__ == "__main__":
     print(view("app.py"))
 ```
 
-Observe three things. The first edit is refused with a message that says what to do first. The second is refused and the repository is unchanged, because the new line does not compile. The third passes both checks. No guard needs the model to be careful.
+The first edit is refused with a message that says what to do first; the second is refused and leaves the repository unchanged, because the new line does not compile. The third passes both checks. No guard needs the model to be careful.
 
 ## How coding agents are evaluated
 
@@ -174,8 +175,8 @@ Neubig walks through a ladder of test sets. Each step adds realism ([12:00](http
 Three cautions from the lecture:
 
 - **Bias.** SWE-bench keeps only high-quality repositories and only issues whose fix came with new tests, which skews it toward bug fixes ([16:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=960)).
-- **Leakage.** Models train on public code, so some test problems were seen during training. He cites ARCADE, where new notebooks were harder than published ones, and LiveCodeBench, which exists to measure this gap ([19:16](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=1156)).
-- **The metric.** The common measure is **pass@k**: the probability that one or more of *k* generated samples passes the tests. To estimate it without noise, the HumanEval authors generate *n* larger than *k* samples, count the *c* that pass, and compute 1 − C(n−c, k) / C(n, k), where C(a, b) is the number of ways to choose b items out of a. Text-overlap scores such as BLEU, which measures shared word sequences between two texts, exist but ignore whether the code runs.
+- **Leakage.** Models train on public code, so some test problems were seen during training. He cites ARCADE, where new notebooks were harder than published ones, and LiveCodeBench, built to measure this gap ([19:16](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=1156)).
+- **The metric.** The common measure is **pass@k**: the probability that one or more of *k* generated samples passes the tests. To estimate it without noise, the HumanEval authors generate *n* larger than *k* samples, count the *c* that pass, and compute 1 − C(n−c, k) / C(n, k), where C(a, b) counts the ways to choose b items out of a. Text-overlap scores such as BLEU, which measures shared word sequences between texts, exist but ignore whether the code runs.
 
 General evaluation methods are in [Part 03](../03-evaluation/06-evaluating-capabilities-and-risks.md).
 
@@ -184,21 +185,20 @@ General evaluation methods are in [Part 03](../03-evaluation/06-evaluating-capab
 Graham Neubig is a professor at CMU and the maintainer of OpenHands. His Fall 2024 lecture makes seven further points.
 
 - **Copilots already pay off.** He cites GitHub's study of 95 developers: those with Copilot finished the task 56% faster ([8:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=480)).
-- **Recovery from errors is weak.** GPT-4o, he says, would try a fix, fail, and repeat the same fix in a loop until the turns ran out, while Claude was better at trying different approaches. He calls training models to recover from errors a big research topic ([50:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=3000)).
-- **Better training comes next.** His first future direction is agentic training: training on agent-style data so that models follow agent formats, plan better and recover from errors better ([58:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=3480)).
-
-- **Coding is a small part of the job.** He cites a 2019 study where developers spent 15% of their time coding, 36% communicating and 17% on other things ([2:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=120)). Real development also touches issue trackers, documents and chat tools, while test sets cover only code ([10:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=600)).
-- **Fixed processes compete.** Many top systems on the SWE-bench leaderboard, he says, hard-code their process. Agentless is cheap and effective, and cannot decide to read documentation online ([46:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=2760)).
-- **The interface is still under-designed.** GitHub Copilot's completion prompt gathers the 20 most recently used files in the same language, imported files and more. In his view, agents had not invested as much in assembling their context ([38:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=2280)).
-- **A human helps.** He reports that he is far more effective when he watches the agent work and redirects it when it goes wrong, and that there were no good benchmarks for that interaction ([58:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=3480)). His summary at the time: copilots are very useful and code agents "are getting there". He expected agents to handle mundane tasks within one or two years. That is a forecast from October 2024, not a measurement.
+- **Recovery from errors is weak.** GPT-4o, he says, would try a fix, fail, and repeat it in a loop until the turns ran out, while Claude was better at trying different approaches. He calls training models for error recovery a big research topic ([50:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=3000)).
+- **Better training comes next.** His first future direction, agentic training, trains on agent-style data so that models follow agent formats, plan better and recover from errors better ([58:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=3480)).
+- **Coding is a small part of the job.** He cites a 2019 study: developers spent 15% of their time coding, 36% communicating and 17% on other things ([2:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=120)). Real development also touches issue trackers, documents and chat tools, while test sets cover only code ([10:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=600)).
+- **Fixed processes compete.** Many top SWE-bench leaderboard systems, he says, hard-code their process. Agentless is cheap and effective, and cannot decide to read documentation online ([46:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=2760)).
+- **The interface is still under-designed.** GitHub Copilot's completion prompt gathers the 20 most recently used files in the same language, imported files and more. In his view, agents had not invested as much in assembling context ([38:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=2280)).
+- **A human helps.** He reports that he is far more effective when he watches the agent and redirects it when it goes wrong, and that no good benchmarks existed for that interaction ([58:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=3480)). His summary at the time: copilots are very useful and code agents "are getting there". He expected agents to handle mundane tasks within one or two years. That is a forecast from October 2024, not a measurement.
 
 The lecture is from October 2024. Product names and benchmark scores have moved since; treat the tools as examples and the design lessons as the durable part.
 
-**Charles Sutton (Google DeepMind, Spring 2025)** frames the choice as how to spend compute at test time ([40:00](https://www.youtube.com/watch?v=JCk6qJtaCSU&t=2400), [41:50](https://www.youtube.com/watch?v=JCk6qJtaCSU&t=2510)). A dynamic agent such as SWE-agent lets the model pick its strategy: after a failed test it may search the code further, adjust the patch or start over. A procedural system such as Agentless suits a task that a simple workflow solves, and it works by generate-and-test: its tools run around the model, not inside it, which means fewer tool errors and makes it rarer that an early mistake derails the run. His guess is that small patches suit generate-and-test better and that flexibility pays off on long, complex changes. A bare shell, SWE-agent and Agentless lie on a continuum whose best point moves with model capability and task complexity.
+**Charles Sutton (Google DeepMind, Spring 2025)** frames the choice as how to spend compute at test time ([40:00](https://www.youtube.com/watch?v=JCk6qJtaCSU&t=2400), [41:50](https://www.youtube.com/watch?v=JCk6qJtaCSU&t=2510)). A dynamic agent such as SWE-agent lets the model pick its strategy: after a failed test it may search further, adjust the patch or start over. A procedural system such as Agentless suits a task a simple workflow solves, and works by generate-and-test: its tools run around the model, not inside it, so tool errors are fewer and an early mistake less often derails the run. His guess: small patches suit generate-and-test better; flexibility pays off on long, complex changes. A bare shell, SWE-agent and Agentless lie on a continuum whose best point moves with model capability and task complexity.
 
-He gives two more examples ([43:34](https://www.youtube.com/watch?v=JCk6qJtaCSU&t=2614)). AutoCodeRover searches with tools that index classes and methods as an IDE does, so the agent can ask for a class or a method by name. It runs two dynamic agents one after the other: the first gathers context, the second writes the patch. Each has its own system instruction and tools, and only the first result passes to the second. RepairAgent makes the design a state machine: every state carries its own system instruction, and the tool call the model makes next decides the transition. A code search leaves it in the information-gathering state; calling the tool that writes the fix moves it on ([46:30](https://www.youtube.com/watch?v=JCk6qJtaCSU&t=2790)).
+He gives two more examples ([43:34](https://www.youtube.com/watch?v=JCk6qJtaCSU&t=2614)). AutoCodeRover searches with IDE-style tools that index classes and methods, so the agent can ask for a class or method by name. It runs two dynamic agents in turn, with separate system instructions and tools: the first gathers context, the second writes the patch, and only the first result passes to the second. RepairAgent makes the design a state machine: every state carries its own system instruction, and the tool call the model makes next decides the transition. A code search leaves it in the information-gathering state; calling the tool that writes the fix moves it on ([46:30](https://www.youtube.com/watch?v=JCk6qJtaCSU&t=2790)).
 
-He also describes an industrial agent built by colleagues at Google, a research agent for internal issues in a monorepo too large for a laptop. Its evaluation was built like SWE-bench's, on internal bugs and fixes that heuristics filter, such as a change in the tests and the size of a patch; the patches people wrote for it are larger and touch more files than SWE-bench's ([48:00](https://www.youtube.com/watch?v=JCk6qJtaCSU&t=2880)). His list of the design space they share: which tools; how the control flow is written (dynamic, a state machine, recursive sub-agents, or plain code); the wording of instructions, tool descriptions and summaries of tool outputs; a sandbox for model-written code; reaching external services; and when a human should be asked.
+He also describes an industrial research agent that colleagues at Google built for internal issues in a monorepo too large for a laptop. Its evaluation, built like SWE-bench's, uses internal bugs and fixes that heuristics filter, such as a change in the tests and the size of a patch; the patches people wrote are larger and touch more files than SWE-bench's ([48:00](https://www.youtube.com/watch?v=JCk6qJtaCSU&t=2880)). His list of the design space they share: which tools; how the control flow is written (dynamic, a state machine, recursive sub-agents, or plain code); the wording of instructions, tool descriptions and summaries of tool outputs; a sandbox for model-written code; reaching external services; and when a human should be asked.
 
 ## What coding agents teach about any agent
 
@@ -206,7 +206,7 @@ He also describes an industrial agent built by colleagues at Google, a research 
 2. **Design the interface for the model.** Small outputs, line numbers, guardrails that return errors.
 3. **Finding where to act is half the task.** Give the agent a way to locate things before it acts.
 4. **Run the simple baseline.** A fixed pipeline is often good enough and always easier to debug.
-5. **Isolate first.** The sandbox is not the last step of the design. It is the first.
+5. **Isolate first.** The sandbox is the first step of the design, not the last.
 
 ## Pitfalls
 
@@ -236,7 +236,7 @@ Take a small open-source project with a failing test. Run an open-source coding 
 - A coding agent is the standard agent loop in a sandbox, with a shell and a checker.
 - Coding works well because tests give automatic feedback. Find your domain's checker.
 - The agent-computer interface matters as much as the model: small outputs, guardrails, errors that say what to do.
-- Finding the right files is the bottleneck. Search, a repository map and staged narrowing are the known designs.
+- Finding the right files is the bottleneck. Search, a repository map, staged narrowing and retrieval are the known designs.
 - Read coding benchmarks with their biases and leakage in mind, and always run a fixed-pipeline baseline.
 
 ## Self-check
@@ -253,7 +253,7 @@ Take a small open-source project with a failing test. Run an open-source coding 
 
 1. Actions are exact text, an automatic checker exists in tests and compilers, and state is visible as files. A counterpart in another domain could be a schema that validates an output, a dry run, or a search index the agent can query instead of remembering.
 2. So that the edit quotes line numbers the model has actually seen. Without the rule the model invents line numbers and the edit lands in the wrong place.
-3. Finding the files that a request is about. Any two of: let the user name them; give the agent a search tool; build a map of the repository up front; narrow in stages from repository to files to functions.
+3. Finding the files that a request is about. Any two of: let the user name them; give the agent a search tool; map the repository up front; narrow in stages from repository to files to functions; use retrieval.
 4. It keeps only issues whose fix arrived with new tests, because it needs tests to score the fix. Such fixes are mostly bug fixes.
 5. Generate n samples, more than k. Count the c that pass. Compute one minus the number of ways to choose k samples out of the n−c failing ones, divided by the number of ways to choose k out of n.
 6. Sandboxing the execution environment, giving the agent least-privilege credentials, and auditing each action after it is generated and before it runs.
@@ -263,7 +263,7 @@ Take a small open-source project with a failing test. Run an open-source coding 
 
 ## Sources
 
-- **Lecture:** Graham Neubig, "Agents for Software Development", UC Berkeley LLM Agents MOOC (Fall 2024): [video](https://www.youtube.com/watch?v=f9L9Fkq-8K4) · [guide](../lectures/f24-06-agents-for-software-development.md), used at [how developers spend time](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=120), [the Copilot study](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=480), [environments](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=600), [benchmarks](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=720), [SWE-bench and its limits](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=960), [leakage](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=1156), [CodeAct](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=1440), [SWE-agent's commands](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=1560), [OpenHands](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=1680), [localization](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=2280), [error recovery](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=3000), [safety](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=3240), [conclusion](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=3480)
+- **Lecture:** Graham Neubig, "Agents for Software Development", UC Berkeley LLM Agents MOOC (Fall 2024): [video](https://www.youtube.com/watch?v=f9L9Fkq-8K4) · [guide](../lectures/f24-06-agents-for-software-development.md), used at [how developers spend time](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=120), [the Copilot study](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=480), [environments](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=600), [benchmarks](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=720), [SWE-bench and its limits](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=960), [leakage](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=1156), [CodeAct](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=1440), [SWE-agent's commands](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=1560), [OpenHands](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=1680), [infilling](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=2040), [localization](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=2280), [retrieval-augmented code generation](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=2693), [error recovery](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=3000), [safety](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=3240), [conclusion](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=3480)
 - **Lecture:** Charles Sutton, "Coding Agents and AI for Vulnerability Detection", UC Berkeley Advanced LLM Agents MOOC (Spring 2025): [video](https://www.youtube.com/watch?v=JCk6qJtaCSU) · [guide](../lectures/sp25-05-coding-agents-and-ai-for-vulnerability-detection.md), used at [two designs compared](https://www.youtube.com/watch?v=JCk6qJtaCSU&t=2400), [AutoCodeRover and RepairAgent](https://www.youtube.com/watch?v=JCk6qJtaCSU&t=2614), [an industrial agent and the design space](https://www.youtube.com/watch?v=JCk6qJtaCSU&t=2880)
 - **Reading:** John Yang, Carlos E. Jimenez, et al., "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering" (2024): [link](https://arxiv.org/abs/2405.15793)
 - **Reading:** Xingyao Wang, Boxuan Li, et al., "OpenHands: An Open Platform for AI Software Developers as Generalist Agents" (2024): [link](https://arxiv.org/abs/2407.16741)

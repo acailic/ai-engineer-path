@@ -11,9 +11,9 @@ Every part heading links to the moment in the video where the part begins.
 | 1 | LLM Reasoning | Denny Zhou (Google DeepMind) | 1:04:00 | 18 | 3 | [open](f24-01-llm-reasoning.md) |
 | 2 | LLM agents: brief history and overview | Shunyu Yao (OpenAI) | 1:10:00 | 11 | 1 | [open](f24-02-llm-agents-brief-history-and-overview.md) |
 | 3 | Agentic AI Frameworks & AutoGen + Building a Multimodal Knowledge Assistant | Chi Wang (AutoGen-AI); Jerry Liu (LlamaIndex) | 1:06:00 | 17 | 0 | [open](f24-03-agentic-ai-frameworks-and-autogen-building-a.md) |
-| 4 | Enterprise trends for generative AI, and key components of building successful agents/applications | Burak Gokturk (Google) | 1:04:00 | 17 | 2 | [open](f24-04-enterprise-trends-for-generative-ai-and-key.md) |
+| 4 | Enterprise trends for generative AI, and key components of building successful agents/applications | Burak Gokturk (Google) | 1:04:00 | 17 | 1 | [open](f24-04-enterprise-trends-for-generative-ai-and-key.md) |
 | 5 | Compound AI Systems & the DSPy Framework | Omar Khattab (Databricks) | 1:06:00 | 16 | 1 | [open](f24-05-compound-ai-systems-and-the-dspy-framework.md) |
-| 6 | Agents for Software Development | Graham Neubig (CMU) | 1:02:00 | 13 | 4 | [open](f24-06-agents-for-software-development.md) |
+| 6 | Agents for Software Development | Graham Neubig (CMU) | 1:02:00 | 13 | 2 | [open](f24-06-agents-for-software-development.md) |
 | 7 | AI Agents for Enterprise Workflows | Nicolas Chapados (ServiceNow) | 1:12:00 | 14 | 0 | [open](f24-07-ai-agents-for-enterprise-workflows.md) |
 | 8 | Towards a unified framework of Neural and Symbolic Decision Making | Yuandong Tian (Meta AI, FAIR) | 1:10:00 | 16 | 0 | [open](f24-08-towards-a-unified-framework-of-neural-and.md) |
 | 9 | Project GR00T: A Blueprint for Generalist Robotics | Jim Fan (NVIDIA) | 58:00 | 11 | 0 | [open](f24-09-project-gr00t-a-blueprint-for-generalist.md) |
@@ -106,4 +106,4 @@ Every part heading links to the moment in the video where the part begins.
 | 17 | Alignment: multimodality |  | 1:18:00 | 13 | 0 | [open](cs336-17-alignment-multimodality.md) |
 | 18 | Guest lecture: Dan Fu |  | 1:12:00 | 13 | 0 | [open](cs336-18-guest-lecture-dan-fu.md) |
 
-In all: 1207 parts, of which 52 (4%) teach something no chapter teaches; 202,011 words.
+In all: 1207 parts, of which 49 (4%) teach something no chapter teaches; 202,039 words.
