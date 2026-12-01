@@ -1,6 +1,6 @@
 # 12. Responsible Engineering, Versioning and Reproducibility
 
-**Level:** Practitioner · **Reading time:** 16 min · **Exercise:** 60 min
+**Level:** Practitioner · **Reading time:** 17 min · **Exercise:** 60 min
 **Prerequisites:** [Pipeline Quality](07-pipeline-quality.md) and [Data Quality](06-data-quality.md)
 
 > **In one sentence:** After this chapter you can record, for any output your system produced, exactly which code, data, prompt, and model version produced it, and you can say which parts of that result you can reproduce and which you cannot.
@@ -55,7 +55,9 @@ Kästner's summary of the chapter is to version everything and then link them: w
 
 ### 1. Code, including prompts
 
-Keep prompt templates in the repository, reviewed like code. A prompt edited in a dashboard has no history. Kästner notes that data scientists version their work less rigorously than software engineers, because exploratory work has no obvious milestones, and that versioning matters most when a model moves toward production and notebook code becomes pipeline code. Pin library versions, and build in CI so that undeclared dependencies surface (chapter 24).
+Keep prompt templates in the repository, reviewed like code. A prompt edited in a dashboard has no history. Burak Gokturk lists a prompt management system, one that stores prompts and keeps a revision history, among the tools a team needs to build agents ([58:00](https://www.youtube.com/watch?v=Sy1psHS3w3I&t=3480)). Kästner notes that data scientists version their work less rigorously than software engineers, because exploratory work has no obvious milestones, and that versioning matters most when a model moves toward production and notebook code becomes pipeline code. Pin library versions, and build in CI so that undeclared dependencies surface (chapter 24).
+
+The agent as a whole is versioned the same way. Clay Bavor of Sierra puts version control and release management of the agent among the problems that sit below the surface, under the visible choice of a model, a search engine and a few tools ([8:00](https://www.youtube.com/watch?v=sfJM4LaiYsM&t=480)). On Sierra's platform, he says, an engineering team can keep the development, the release and the version control of its agent inside its software development lifecycle, in code held in a GitHub repository ([16:00](https://www.youtube.com/watch?v=sfJM4LaiYsM&t=960)).
 
 ### 2. Data and evaluation sets
 
@@ -165,6 +167,8 @@ You are done when one record is complete, when every missing field has a named c
 - **Book:** Christian Kästner, *Machine Learning in Production: From Models to Products* (MIT Press, 2025), chapter 23: [link](https://mlip-cmu.github.io/book/23-responsible-engineering.html)
 - **Book:** Christian Kästner, *Machine Learning in Production: From Models to Products* (MIT Press, 2025), chapter 24: [link](https://mlip-cmu.github.io/book/24-versioning-provenance-and-reproducibility.html)
 - **Book:** Christian Kästner, *Machine Learning in Production: From Models to Products* (MIT Press, 2025), chapter 16, for the definition of provenance: [link](https://mlip-cmu.github.io/book/16-data-quality.html)
+- **Lecture:** Burak Gokturk, "Enterprise trends for generative AI, and key components of building successful agents/applications", UC Berkeley LLM Agents MOOC (Fall 2024): [video](https://www.youtube.com/watch?v=Sy1psHS3w3I) · [guide](../lectures/f24-04-enterprise-trends-for-generative-ai-and-key.md), used at [a prompt management system](https://www.youtube.com/watch?v=Sy1psHS3w3I&t=3480)
+- **Lecture:** Clay Bavor, "Practical Lessons from Deploying Real-World AI Agents", UC Berkeley Agentic AI MOOC (Fall 2025): [video](https://www.youtube.com/watch?v=sfJM4LaiYsM) · [guide](../lectures/f25-09-practical-lessons-from-deploying-real-world-ai.md), used at [what sits below the surface](https://www.youtube.com/watch?v=sfJM4LaiYsM&t=480), [version control in the development lifecycle](https://www.youtube.com/watch?v=sfJM4LaiYsM&t=960)
 
 ## Next
 

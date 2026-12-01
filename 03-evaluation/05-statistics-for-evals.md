@@ -13,7 +13,7 @@ Was the first result evidence? This chapter gives you the arithmetic to answer b
 
 ## The core idea
 
-Your tasks are a sample. The **population** is every task your users could ever bring. Evan Miller, of Anthropic, calls it the *super-population*: the infinite set of questions your evaluation questions were drawn from. The score on your dataset is an **estimate** of the population value. The **standard error (SE)** is the typical distance between that estimate and the true value.
+Your tasks are a sample, as Sida Wang teaches ([16:00](https://www.youtube.com/watch?v=HV8pugcFVO0&t=960)). The **population** is every task your users could ever bring. Evan Miller, of Anthropic, calls it the *super-population*: the infinite set of questions your evaluation questions were drawn from. The score on your dataset is an **estimate** of the population value. The **standard error (SE)** is the typical distance between that estimate and the true value.
 
 **The analogy, and where it breaks.** An exit poll asks 100 voters and reports a margin of error. Ask 400 and the margin halves. That is the whole idea. It breaks in one place. An exit poll picks voters at random. Your dataset is whatever you could collect. If all 100 tasks are about refunds, the standard error describes refund tasks, and no formula tells you how far the rest of the population is.
 
@@ -264,7 +264,7 @@ His example uses two fictional models. On MATH, with 5,000 questions, they score
 
 ## Sources
 
-- **Lecture:** Sida Wang, "Predictable Noise in LLM Benchmarks", UC Berkeley Agentic AI MOOC, Fall 2025: [video](https://www.youtube.com/watch?v=HV8pugcFVO0) · [guide](../lectures/f25-07-predictable-noise-in-llm.md), used at [inconsistency between models and questions](https://www.youtube.com/watch?v=HV8pugcFVO0&t=600), [simple estimators](https://www.youtube.com/watch?v=HV8pugcFVO0&t=1680), [reporting advice](https://www.youtube.com/watch?v=HV8pugcFVO0&t=2280).
+- **Lecture:** Sida Wang, "Predictable Noise in LLM Benchmarks", UC Berkeley Agentic AI MOOC, Fall 2025: [video](https://www.youtube.com/watch?v=HV8pugcFVO0) · [guide](../lectures/f25-07-predictable-noise-in-llm.md), used at [inconsistency between models and questions](https://www.youtube.com/watch?v=HV8pugcFVO0&t=600), [sampling](https://www.youtube.com/watch?v=HV8pugcFVO0&t=960), [simple estimators](https://www.youtube.com/watch?v=HV8pugcFVO0&t=1680), [reporting advice](https://www.youtube.com/watch?v=HV8pugcFVO0&t=2280).
 - **Lecture:** Berkeley course staff, "LLM Agent Evaluations & Project Overview", UC Berkeley Agentic AI MOOC, Fall 2025: [video](https://www.youtube.com/watch?v=VfOA2a0dj4w) · [guide](../lectures/f25-04-agent-evaluation-and-project-overview.md), used at [repeat and average](https://www.youtube.com/watch?v=VfOA2a0dj4w&t=1080).
 - **Reading:** Evan Miller, "Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations" (2024): [link](https://arxiv.org/abs/2411.00640).
 

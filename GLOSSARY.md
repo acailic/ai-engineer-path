@@ -65,6 +65,7 @@ One definition per term, and one term per concept. The name in bold is the one t
 | **All-to-all** | Every rank sending a different slice to every other rank. | [10.06](10-llm-internals/06-parallelism.md) |
 | **Allow-list** | A list of the only destinations or actions that are permitted. | [05.06](05-frameworks-and-multi-agent/06-agent-infrastructure-sandboxes-browser-use-and-protocols.md) |
 | **Alpa** | A compiler that searches the parallelism choices in two levels: stages first, by dynamic programming, then each operator's split. | [09.15](09-efficient-deep-learning/15-distributed-training.md) |
+| **AlpacaEval** | A benchmark from 2023 that scores a model by the share of its answers a model judge prefers over the baseline model's answers. | [03.03](03-evaluation/03-llm-as-a-judge-and-rubrics.md) |
 | **AlphaProof** | DeepMind's system that combines autoformalization, imitation, reinforcement learning and test-time RL on Lean proofs. | [06.04](06-frontier-applications/04-agents-for-formal-mathematics.md) |
 | **AlphaQubit** | Google's transformer that decodes quantum error-correcting codes, released a day before Lecture 22. | [09.16](09-efficient-deep-learning/16-quantum-machine-learning.md) |
 | **Amplitude** | One of the complex weights of a superposition; for one qubit, the squared magnitudes of its two amplitudes add up to 1. | [09.16](09-efficient-deep-learning/16-quantum-machine-learning.md) |
@@ -349,6 +350,7 @@ One definition per term, and one term per concept. The name in bold is the one t
 | **Distillation loss** | A penalty on the difference between the teacher's and the student's output distributions. | [09.06](09-efficient-deep-learning/06-knowledge-distillation.md) |
 | **Distributed data parallel (DDP)** | Data parallelism in which every GPU holds a full copy of the model, each one takes its own slice of the batch, and the gradients are averaged after the backward pass. | [10.06](10-llm-internals/06-parallelism.md) |
 | **Distribution (of inputs)** | The full range of real inputs and how often each occurs. | [01.01](01-foundations/01-machine-learning-in-a-nutshell.md) |
+| **Docker** | A tool that runs each program in a container, an isolated package with its own file system and process tree, whose access to files and the network can be limited. | [05.06](05-frameworks-and-multi-agent/06-agent-infrastructure-sandboxes-browser-use-and-protocols.md) |
 | **Doer-checker pattern** | A design in which a second component watches the effects of the component that acts and intervenes when they are wrong. | [07.04](07-ml-in-production/04-planning-for-mistakes.md) |
 | **DOM tree** | The page's source code represented as text, exact but often long and without layout. | [06.01](06-frontier-applications/01-multimodal-agents-web-and-computer-use.md) |
 | **Domain knowledge** | Expertise about the field the data comes from, such as how a shipment is really recorded, which the people who collect the data hold and the data scientists who use it often lack. Used in my addition to step 5, not defined as a term. | [08.06](08-quality-assurance/06-data-quality.md) |
@@ -704,6 +706,7 @@ One definition per term, and one term per concept. The name in bold is the one t
 | **Latent variables** | Hidden properties, such as an agent's skill or a customer's shopping habits, that a data generator varies so that synthetic tasks follow realistic causal patterns. | [03.04](03-evaluation/04-evaluating-agents-trajectories-and-environments.md) |
 | **layer normalization** | A normalization layer whose set is every channel and position of one input, so that each token is normalized before attention | [09.02](09-efficient-deep-learning/02-neural-network-basics-for-efficiency.md) |
 | **LayerNorm** | Normalization that subtracts the mean and divides by the standard deviation, then scales and shifts. | [10.03](10-llm-internals/03-transformer-architectures-and-hyperparameters.md) |
+| **Leaderboard gaming** | Raising a model's place on a public ranking by playing to a flaw in the ranking's metric instead of by answering better. | [03.03](03-evaluation/03-llm-as-a-judge-and-rubrics.md) |
 | **Leading indicator** | A measure that is easy to observe now and is expected to move with later success. | [07.03](07-ml-in-production/03-goals-and-requirements.md) |
 | **League** | A training population of main agents and exploiters that play each other. | [05.05](05-frameworks-and-multi-agent/05-multi-agent-systems-ii-the-llm-era.md) |
 | **Leaky ReLU** | A ReLU with a small slope on the negative side, so gradients flow there at the price of the sparsity | [09.02](09-efficient-deep-learning/02-neural-network-basics-for-efficiency.md) |
@@ -899,6 +902,7 @@ One definition per term, and one term per concept. The name in bold is the one t
 | **Open-weight access** | Having the trained model itself, which allows fine-tuning, distillation and inspection. | [06.03](06-frontier-applications/03-agents-for-scientific-discovery.md) |
 | **Open-weight model** | A model whose parameters are published. | [01.03](01-foundations/03-from-base-model-to-assistant-post-training.md) |
 | **open-weight models** | Models whose weights anyone can download, named in a United States executive order as dual-use foundation models with widely available weights; "widely" because licences still restrict use | [02.08](02-building-agents/08-training-models-for-agentic-tasks.md) |
+| **OpenHands** | An open-source coding agent that Graham Neubig maintains, which in his 2024 account runs every action in a Docker sandbox. | [02.07](02-building-agents/07-coding-agents.md) |
 | **Operationalization** | The rule that computes a measure's number from raw observations. | [07.03](07-ml-in-production/03-goals-and-requirements.md) |
 | **Operations** | All tasks, infrastructure and processes for deploying, running and updating a system in production. | [07.10](07-ml-in-production/10-planning-for-operations.md) |
 | **Optical flow** | For each pixel, its direction of motion into the next frame. | [09.13](09-efficient-deep-learning/13-gans-video-and-point-clouds.md) |
@@ -1093,6 +1097,7 @@ One definition per term, and one term per concept. The name in bold is the one t
 | **Reflection** (also called: Reflexion) | Having the model critique a finished run and write a lesson for the next attempt. | [02.03](02-building-agents/03-planning-search-and-decision-making.md) |
 | **Reflection step** | A second prompt that checks an earlier draft and validates it. | [05.01](05-frameworks-and-multi-agent/01-the-agent-framework-landscape.md) |
 | **Regression** | A metric that got worse in a new version compared with the previous one. | [03.02](03-evaluation/02-a-minimal-eval-harness.md) |
+| **Regression (statistical)** | A method that fits a simple line to data, which the lecture says a later version of AlpacaEval used to take the length bias out of its score; not the glossary's "Regression", a metric that got worse. | [03.03](03-evaluation/03-llm-as-a-judge-and-rubrics.md) |
 | **Regression gate** | A CI check that fails when the attack success rate rises above a baseline by more than a fixed allowance. | [04.06](04-safety-and-security/06-red-teaming-and-safety-evaluation.md) |
 | **Regression test** | A test that fails if a previously fixed problem returns. | [08.03](08-quality-assurance/03-slicing.md) |
 | **Regression-based mixing** | Trying data mixtures on small models, fitting mixture to loss, and choosing the best. | [10.10](10-llm-internals/10-training-data.md) |
@@ -1492,6 +1497,8 @@ One definition per term, and one term per concept. The name in bold is the one t
 | **White agent** | In Berkeley's course project, a participant agent: the one being tested. | [03.08](03-evaluation/08-case-study-the-green-agent-and-white-agent-project.md) |
 | **White-box attack** | An attack that uses access to the model's internals, for example to follow gradients. | [04.02](04-safety-and-security/02-jailbreaks-and-prompt-injection.md) |
 | **whole-body control** | Coordinating the motors of arms and legs so that a humanoid stays balanced, walks and manipulates | [06.02](06-frontier-applications/02-embodied-agents-and-robotics.md) |
+| **WildBench** | A benchmark built from real human-chat prompts in which a model judge works through a checklist written for each prompt. | [03.03](03-evaluation/03-llm-as-a-judge-and-rubrics.md) |
+| **Win rate** | The share of a model's answers that a judge or a person prefers over the answers of a fixed baseline model. | [03.03](03-evaluation/03-llm-as-a-judge-and-rubrics.md) |
 | **Window activation pruning** | Scoring windows by the magnitude of their activations and dropping the low-scoring ones. | [09.12](09-efficient-deep-learning/12-vision-transformers.md) |
 | **Window attention** | Attention restricted to a local window of patches, with linear instead of quadratic cost. | [09.12](09-efficient-deep-learning/12-vision-transformers.md) |
 | **Winograd convolution** | A transformation that computes a 3 × 3 convolution with fewer multiplications. | [09.07](09-efficient-deep-learning/07-tinyml-microcontrollers-and-tinyengine.md) |

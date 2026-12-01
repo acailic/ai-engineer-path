@@ -1,6 +1,6 @@
 # 05. Runtime Monitoring and Detection
 
-**Level:** Professional · **Reading time:** 19 min · **Exercise:** 60 min
+**Level:** Professional · **Reading time:** 21 min · **Exercise:** 60 min
 **Prerequisites:** [Defenses: Guardrails, Detection and Secure Design](04-defenses-guardrails-detection-and-secure-design.md)
 
 > **In one sentence:** After this chapter you can place runtime monitoring in an agent's architecture, decide for each check whether it sits on the path or beside it, and state its cost, latency, and false-positive trade-offs in numbers.
@@ -125,7 +125,9 @@ Long runs make false positives worse than they look. With a per-step false-posit
 
 ### A second model as a monitor
 
-The lectures do not present a monitoring agent. This paragraph is this repository's own suggestion. Where a rule cannot express the constraint, a second language model can read the user's request and the proposed action and judge whether the action serves the request. Keep it inline, keep its output to allow, block, or escalate, and give it structured events rather than raw pages. Evaluate it as you would any judge (see [LLM as a Judge and Rubrics](../03-evaluation/03-llm-as-a-judge-and-rubrics.md)), and never as the only control. The capstone of this course builds a monitoring agent for prompt injection: [capstone](../11-professional-practice/03-capstone-monitoring-agent-for-prompt-injection.md).
+Clay Bavor describes one in production, at Sierra. His company, he says, believes that most problems with AI are fixed with more AI. A model used as a judge is one example he gives. Another is Sierra's core agent, which has a set of **micro-agents** around it. One of them is a **supervisor agent**. It checks that the agent stays on task and gives only facts grounded in the knowledge base. It also makes sure, among other things, that the agent gives no medical advice and never disparages a competitor. The other micro-agents are task-specific. They watch the primary agent over its shoulder and check that it does things right ([40:00](https://www.youtube.com/watch?v=sfJM4LaiYsM&t=2400)). Against attacks such as prompt injection he layers the defense ([44:00](https://www.youtube.com/watch?v=sfJM4LaiYsM&t=2640)). Around the inputs sit deterministic checks and, in sensitive cases, LLM-based supervisors, separate from the main agent, that watch it for signs of a prompt injection attack. Inside the agent sit rules, policies and secondary supervisors. The output is checked for the agent giving away any of its prompts. Only for that last check does he say what happens next: the session is ended.
+
+The suggestion that follows is this repository's own. Where a rule cannot express the constraint, a second language model can read the user's request and the proposed action and judge whether the action serves the request. Keep it inline, keep its output to allow, block, or escalate, and give it structured events rather than raw pages. Evaluate it as you would any judge (see [LLM as a Judge and Rubrics](../03-evaluation/03-llm-as-a-judge-and-rubrics.md)), and never as the only control. The capstone of this course builds a monitoring agent for prompt injection: [capstone](../11-professional-practice/03-capstone-monitoring-agent-for-prompt-injection.md).
 
 ## Worked example
 
@@ -184,7 +186,7 @@ Dawn Song treats monitoring as one mechanism among several, in both lectures.
 - **Spring 2025: a mechanism with open questions.** She lists eight defense mechanism families, monitoring and detection among them, and says they can be used in conjunction as layers ([106:00](https://www.youtube.com/watch?v=ti6yPE2VPZc&t=6360)). Monitoring, in her description, observes system behavior including outputs and applies anomaly detection. Her open questions: how to audit systems that read and write enormous amounts of text, how to "balance full auditability and storage costs" (her slide), and how to make anomaly detection work in many different settings ([106:00](https://www.youtube.com/watch?v=ti6yPE2VPZc&t=6360)). She closes with information flow tracking across tool boundaries, and with the difficulty of writing formal specifications for a model ([108:00](https://www.youtube.com/watch?v=ti6yPE2VPZc&t=6480)).
 - **Fall 2025: part of runtime protection.** She groups monitoring with input guards, output guards, and the human in the loop as runtime protections ([84:00](https://www.youtube.com/watch?v=CvZDJxd4LKM&t=5040)). A runtime monitoring system, she says, watches the agent's behavior and the execution of the whole system, for anomaly detection and for unsafe actions ([92:00](https://www.youtube.com/watch?v=CvZDJxd4LKM&t=5520)).
 
-Neither lecture describes a monitor built on a second agent. The positions, the signals, and the trade-offs in this chapter are this repository's own engineering judgment, built on the mechanisms she names.
+Neither of Song's lectures describes a monitor built on a second agent. Bavor's lecture does; see "A second model as a monitor" above. The positions, the signals, and the trade-offs in this chapter are this repository's own engineering judgment, built on the mechanisms she names and on his example.
 
 ## Pitfalls
 
@@ -237,6 +239,7 @@ You are done when you have those three numbers in writing, each rule has a docum
 
 - **Lecture:** Dawn Song, "Agentic AI Safety & Security", UC Berkeley Agentic AI MOOC (Fall 2025): [video](https://www.youtube.com/watch?v=CvZDJxd4LKM) · [guide](../lectures/f25-12-agentic-ai-safety-and-security.md), used at [runtime protections](https://www.youtube.com/watch?v=CvZDJxd4LKM&t=5040), [policy enforcement on actions](https://www.youtube.com/watch?v=CvZDJxd4LKM&t=5280), [runtime monitoring and taint tracking](https://www.youtube.com/watch?v=CvZDJxd4LKM&t=5520), [human in the loop](https://www.youtube.com/watch?v=CvZDJxd4LKM&t=5640), [model-based guards](https://www.youtube.com/watch?v=CvZDJxd4LKM&t=5160)
 - **Lecture:** Dawn Song, "Towards building safe and secure agentic AI", UC Berkeley Advanced LLM Agents MOOC (Spring 2025): [video](https://www.youtube.com/watch?v=ti6yPE2VPZc) · [guide](../lectures/sp25-12-towards-building-safe-and-secure-agentic-ai.md), used at [order of the layers](https://www.youtube.com/watch?v=ti6yPE2VPZc&t=4680), [banking example](https://www.youtube.com/watch?v=ti6yPE2VPZc&t=5280), [enforcement properties](https://www.youtube.com/watch?v=ti6yPE2VPZc&t=5640), [the enforcement loop](https://www.youtube.com/watch?v=ti6yPE2VPZc&t=5760), [monitoring as one layer and its open questions](https://www.youtube.com/watch?v=ti6yPE2VPZc&t=6360), [information flow tracking](https://www.youtube.com/watch?v=ti6yPE2VPZc&t=6480)
+- **Lecture:** Clay Bavor, "Practical Lessons from Deploying Real-World AI Agents", UC Berkeley Agentic AI MOOC (Fall 2025): [video](https://www.youtube.com/watch?v=sfJM4LaiYsM) · [guide](../lectures/f25-09-practical-lessons-from-deploying-real-world-ai.md), used at [supervisor agent and micro-agents](https://www.youtube.com/watch?v=sfJM4LaiYsM&t=2400), [layered defense against prompt injection](https://www.youtube.com/watch?v=sfJM4LaiYsM&t=2640)
 
 ## Next
 

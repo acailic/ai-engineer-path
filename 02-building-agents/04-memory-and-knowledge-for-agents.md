@@ -1,6 +1,6 @@
 # 04. Memory and Knowledge for Agents
 
-**Level:** Practitioner · **Reading time:** 19 min · **Exercise:** 60 min
+**Level:** Practitioner · **Reading time:** 21 min · **Exercise:** 60 min
 **Prerequisites:** [The Anatomy of an Agent](01-the-anatomy-of-an-agent.md) (the loop and its `messages` list)
 
 > **In one sentence:** After this chapter you can decide what an agent keeps in its context and what it stores outside, compact a long run without losing the thread, and build retrieval that answers questions spread over several documents.
@@ -26,6 +26,8 @@ Memory for an agent is three decisions: what to **write down**, where to **store
 | Typical failure | Overflow, or old facts pushed out | Wrong or missing item retrieved |
 
 This is like the difference between RAM and a database. The analogy breaks twice. A program follows a pointer to exactly the item it wants; a model sees only what your code put in front of it. And a model does not weight every line of a long context evenly: it tends to use what sits at the start and the end better than what sits in the middle.
+
+Shunyu Yao (Fall 2024) gives the working memory in the table above a second name, the agent's **short-term memory**, and lists four limits on it ([26:30](https://www.youtube.com/watch?v=RM6ZArd2nVc&t=1590)). It is **append-only**: the loop can add thoughts, actions and observations, and change nothing else. (Compaction, in the next section, is your code rewriting what the loop only appends.) Its size stays limited however fast it grows: by his estimate, a thousand tokens two years before his lecture, a million at the time, ten million the next year. Even a ten-million-token window, he adds, might get limited attention, so a long task leaves a lot of distraction in it. And it does not carry over: the memory is gone with time and gone when a new task starts. His example is an agent that solves a famous unsolved problem in mathematics today: unless the model is fine-tuned it does not change, and the next time the agent has to solve from scratch, with no guarantee that it will ([28:00](https://www.youtube.com/watch?v=RM6ZArd2nVc&t=1680)). What must outlive the task belongs in long-term memory, the right-hand column.
 
 To store knowledge outside the context you need three terms. A **chunk** is one piece of a document, a few hundred tokens. An **embedding** is a list of numbers that stands for a piece of text, placed so that similar meanings get similar numbers. **Vector search** finds the stored chunks whose embeddings are closest to the embedding of the question.
 
@@ -153,7 +155,7 @@ The three scores slim the stream as the agent goes. **Reflection** here is not t
 3. **Compacting too late.** Fix: compact at a threshold well below the window's limit, because the next tool result still has to fit.
 4. **Trusting retrieved text.** Fix: keep sources on every chunk, and treat text as data, never as instructions.
 5. **Forgetting access rules.** A shared index can surface a document the current user may not see. Fix: filter by permission before retrieval, not after.
-6. **Assuming long context solves it.** A big window still costs more at every step and is read unevenly. Fix: retrieve what is needed and leave the rest outside.
+6. **Assuming long context solves it.** A big window still costs more at every step and is read unevenly, and, Yao adds, might get limited attention even at ten million tokens ([27:30](https://www.youtube.com/watch?v=RM6ZArd2nVc&t=1650)). Fix: retrieve what is needed and leave the rest outside.
 
 ## Try it
 
@@ -187,6 +189,7 @@ Add memory to the agent from [Chapter 01](01-the-anatomy-of-an-agent.md).
 5. What did Su's study find about models and outside evidence, and what are the two consequences?
 6. Why measure chunk retrieval and answer correctness separately?
 7. An agent in Liang's Smallville remembers everything it observes. Why does that not overflow its context, and what does reflection add?
+8. What four limits does Yao list for the context window, and where does what must outlive the task belong?
 
 <details><summary>Show answers</summary>
 
@@ -197,6 +200,7 @@ Add memory to the agent from [Chapter 01](01-the-anatomy-of-an-agent.md).
 5. Models follow coherent outside evidence even when it conflicts with what they learned. Correct evidence fixes wrong answers, and false evidence overwrites right ones.
 6. Because they fail for different reasons. A missed chunk calls for a better index or query. A wrong answer despite the right chunk calls for a better prompt or model.
 7. The stream stays outside the prompt. Each turn, retrieval scores every memory on recency, importance and relevance and passes only a small subset. Reflection then abstracts many low-level memories into a few higher-level ones, so the agent follows a direction instead of reacting to single observations.
+8. It is append-only, its size stays limited however fast it grows, attention over it may be limited even in a huge window, and it does not carry over to a later time or a new task. What must outlive the task belongs in long-term memory, outside the context.
 
 </details>
 
@@ -205,6 +209,7 @@ Add memory to the agent from [Chapter 01](01-the-anatomy-of-an-agent.md).
 - **Lecture:** Yu Su, "Reasoning, Memory and Planning of Language Agents", UC Berkeley Advanced LLM Agents MOOC (Spring 2025): [video](https://www.youtube.com/watch?v=zvI4UN2_i-w) · [guide](../lectures/sp25-03-on-reasoning-memory-and-planning-of-language.md), used at [non-parametric memory](https://www.youtube.com/watch?v=zvI4UN2_i-w&t=1320), [receptivity to evidence](https://www.youtube.com/watch?v=zvI4UN2_i-w&t=1440), [limits of embedding retrieval](https://www.youtube.com/watch?v=zvI4UN2_i-w&t=1560), [hippocampal indexing](https://www.youtube.com/watch?v=zvI4UN2_i-w&t=1680), [pattern completion](https://www.youtube.com/watch?v=zvI4UN2_i-w&t=1800), [how HippoRAG is built and searched](https://www.youtube.com/watch?v=zvI4UN2_i-w&t=1920), [HippoRAG's results](https://www.youtube.com/watch?v=zvI4UN2_i-w&t=2160), [HippoRAG 2 and takeaways](https://www.youtube.com/watch?v=zvI4UN2_i-w&t=2400)
 - **Lecture:** Yangqing Jia, "Evolution of System Designs from an AI Engineer Perspective", UC Berkeley Agentic AI MOOC (Fall 2025): [video](https://www.youtube.com/watch?v=xqRAS6rAouo) · [guide](../lectures/f25-02-evolution-of-system-designs-from-an-ai-engineer.md), used at [retrieval pipelines](https://www.youtube.com/watch?v=xqRAS6rAouo&t=4080), [data locality](https://www.youtube.com/watch?v=xqRAS6rAouo&t=4200)
 - **Lecture:** Percy Liang, "Open-Source and Science in the Era of Foundation Models", UC Berkeley LLM Agents MOOC (Fall 2024): [video](https://www.youtube.com/watch?v=f3KKx9LWntQ) · [guide](../lectures/f24-10-open-source-and-science-in-the-era-of-foundation.md), used at [a memory stream with retrieval and reflection](https://www.youtube.com/watch?v=f3KKx9LWntQ&t=885), [retrieval by three scores](https://www.youtube.com/watch?v=f3KKx9LWntQ&t=960), [reflection](https://www.youtube.com/watch?v=f3KKx9LWntQ&t=1040), [news that spreads between agents](https://www.youtube.com/watch?v=f3KKx9LWntQ&t=1095)
+- **Lecture:** Shunyu Yao, "LLM agents: brief history and overview", UC Berkeley LLM Agents MOOC (Fall 2024): [video](https://www.youtube.com/watch?v=RM6ZArd2nVc) · [guide](../lectures/f24-02-llm-agents-brief-history-and-overview.md), used at [the four limits of the context window](https://www.youtube.com/watch?v=RM6ZArd2nVc&t=1590), [limited attention in a large window](https://www.youtube.com/watch?v=RM6ZArd2nVc&t=1650), [a solution that does not carry over](https://www.youtube.com/watch?v=RM6ZArd2nVc&t=1680)
 - **Reading:** Bernal Jiménez Gutiérrez, Yiheng Shu, et al., "HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models" (2024): [link](https://arxiv.org/abs/2405.14831)
 - **Reading:** Jian Xie, Kai Zhang, et al., "Adaptive Chameleon or Stubborn Sloth: Revealing the Behavior of Large Language Models in Knowledge Conflicts" (2023): [link](https://arxiv.org/abs/2305.13300)
 - **Reading:** Nelson F. Liu, Kevin Lin, et al., "Lost in the Middle: How Language Models Use Long Contexts" (2023): [link](https://arxiv.org/abs/2307.03172)

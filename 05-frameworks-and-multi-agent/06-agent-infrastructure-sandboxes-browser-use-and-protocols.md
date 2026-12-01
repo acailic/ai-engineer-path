@@ -1,6 +1,6 @@
 # 06. Agent Infrastructure: Sandboxes, Browser Use and Protocols
 
-**Level:** Practitioner · **Reading time:** 20 min · **Exercise:** 60 min
+**Level:** Practitioner · **Reading time:** 21 min · **Exercise:** 60 min
 **Prerequisites:** [Tool Design and Function Calling](../02-building-agents/02-tool-design-and-function-calling.md)
 
 > **In one sentence:** After this chapter you can choose where an agent's actions run, decide between APIs and a browser when you give it access to software, and read a tool protocol such as MCP without guesswork.
@@ -39,6 +39,10 @@ A **sandbox** is an isolated environment with its own file system, processes, ne
 | MicroVM | A minimal virtual machine with its own kernel (Firecracker is the common one) | High | About a second | Hosted sandboxes that run strangers' code |
 
 The start times are orders of magnitude. Measure on your platform. Two ways to buy the same isolation: run it yourself (containers on your machines), or rent it (hosted sandbox services and the code-execution tools that model vendors offer). Individual products were not re-checked for this edition, so they are not named.
+
+Graham Neubig of CMU calls sandboxing the first safety measure for a coding agent, and describes it as "absolutely essential" for everyday use ([54:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=3240)). Safety improves, he says, by limiting the environment the agent can reach. His example is OpenHands, the coding agent he maintains. In his account, every action runs in a Docker sandbox isolated from the main system, so the agent reaches only the files put into that sandbox, and Docker can also limit its access to the internet. His general theme: software security without agents has already produced tools known to be useful, and they can be reused for agent safety. Docker is one of them.
+
+A limit can go too far. It is very easy, he warns, to create a useless agent: put it in a sandbox with access to nothing, and it can do little more than work as a calculator. His aim is an agent that helps without causing undue harm ([56:00](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=3360)). His lecture then turns to credentials that give an agent no more privileges than it needs and still the ones it does need, and to auditing each action; [Coding Agents](../02-building-agents/07-coding-agents.md) covers both. The six questions below find that balance.
 
 Six questions select a sandbox:
 
@@ -271,6 +275,7 @@ Stretch goal: rewrite the server with the official MCP SDK for your language and
 
 - **Web:** Model Context Protocol documentation: "What is the Model Context Protocol (MCP?)" ([intro](https://modelcontextprotocol.io/docs/getting-started/intro)) and "Architecture overview" ([architecture](https://modelcontextprotocol.io/docs/learn/architecture)), opened November 24, 2026; both pages document protocol version 2026-07-28
 - **Lecture:** Nicolas Chapados, "AI Agents for Enterprise Workflows" (second half, web agents), UC Berkeley LLM Agents MOOC (Fall 2024): [video](https://www.youtube.com/watch?v=-yf-e-9FvOc) · [guide](../lectures/f24-07-ai-agents-for-enterprise-workflows.md), used at [basic web agent](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=2040), [evaluation](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=2400), [WorkArena](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=2520), [AgentLab](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=3240), [challenges](https://www.youtube.com/watch?v=-yf-e-9FvOc&t=3360)
+- **Lecture:** Graham Neubig, "Agents for Software Development", UC Berkeley LLM Agents MOOC (Fall 2024): [video](https://www.youtube.com/watch?v=f9L9Fkq-8K4) · [guide](../lectures/f24-06-agents-for-software-development.md), used at [sandboxing](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=3240), [least privilege and a useless agent](https://www.youtube.com/watch?v=f9L9Fkq-8K4&t=3360)
 - **Lecture:** Oriol Vinyals, "Multi-Agent Systems in the Era of LLMs", UC Berkeley Agentic AI MOOC (Fall 2025): [video](https://www.youtube.com/watch?v=ntjOxjZMaac) · [guide](../lectures/f25-10-multi-agent-systems-in-the-era-of-llms.md), used at [actions as API calls](https://www.youtube.com/watch?v=ntjOxjZMaac&t=960)
 
 ## Next

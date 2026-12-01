@@ -76,7 +76,7 @@ At each step the model has a probability for every token in its vocabulary, and 
 - **Temperature** rescales the probabilities before the pick. Lower values make the most likely tokens more dominant, so the output becomes more predictable. At zero the model almost always takes the most likely token. Higher values spread the probability out and produce more varied, and more risky, text.
 - **Top-p** (also called nucleus sampling) removes the long tail first. It keeps the smallest set of tokens whose probabilities add up to p, and discards the rest. With p = 0.9 the model can only choose among the tokens that carry 90% of the probability.
 
-For classification, extraction and JSON, use a low temperature. For brainstorming, or for the multiple samples that self-consistency needs ([Chapter 06](06-reasoning-in-llms-from-chain-of-thought-to-search.md)), use a higher one. Change one of the two parameters and leave the other at its default.
+For classification, extraction and JSON, use a low temperature. For brainstorming, or for the multiple samples that self-consistency needs ([Chapter 06](06-reasoning-in-llms-from-chain-of-thought-to-search.md)), use a higher one. Xinyun Chen names two settings for self-consistency: a high temperature, or nucleus sampling with its parameter set to enforce diversity ([50:00](https://www.youtube.com/watch?v=g0Dwtf3BH-0&t=3000)). Change one of the two parameters and leave the other at its default.
 
 ### 4. Cap the output with max tokens
 
@@ -152,7 +152,7 @@ The shape of the request, in illustrative pseudocode. Field names follow one pro
 
 ## What the practitioners say
 
-The Berkeley lectures leave this ground to the API documentation. Dubois closes his with a list of topics he did not cover, and "decoding & inference" and "context size" are both on it (his outlook slide). What his lecture does supply is the mechanism behind the settings:
+The Berkeley lectures otherwise leave this ground to the API documentation. Dubois closes his with a list of topics he did not cover, and "decoding & inference" and "context size" are both on it (his outlook slide). What his lecture does supply is the mechanism behind the settings:
 
 - **Generation is a loop.** His slides list the steps of inference: tokenize, forward, predict the probability of the next token, sample, detokenize. Temperature and top-p act in the "sample" step, and the max-tokens parameter decides when the loop is stopped from outside.
 - **Sampling is a feature.** Denny Zhou shows in his Fall 2024 lecture that always taking the most likely token can start an answer on the wrong foot, and that exploring alternatives finds correct reasoning paths ([38:00](https://www.youtube.com/watch?v=QL-FS_Zcmyo&t=2280)). His example is an apple-counting question that a model answers wrongly when its first token is a bare number. A low temperature is a tool for reproducibility, not a setting for every task.
@@ -265,6 +265,7 @@ This makes about 25 paid calls, more with the stretch goal. At the example price
 - **Lecture:** Burak Gokturk, "Enterprise trends for generative AI, and key components of building successful agents/applications", LLM Agents MOOC (Fall 2024): [video](https://www.youtube.com/watch?v=Sy1psHS3w3I) · [guide](../lectures/f24-04-enterprise-trends-for-generative-ai-and-key.md), used at [the needle-in-a-haystack test](https://www.youtube.com/watch?v=Sy1psHS3w3I&t=675)
 - **Lecture:** Shunyu Yao, "LLM agents: brief history and overview", LLM Agents MOOC (Fall 2024): [video](https://www.youtube.com/watch?v=RM6ZArd2nVc) · [guide](../lectures/f24-02-llm-agents-brief-history-and-overview.md), used at [long-term memory](https://www.youtube.com/watch?v=RM6ZArd2nVc&t=1477)
 - **Lecture:** Denny Zhou, "LLM Reasoning: Key Ideas and Limitations", LLM Agents MOOC (Fall 2024): [video](https://www.youtube.com/watch?v=QL-FS_Zcmyo) · [guide](../lectures/f24-01-llm-reasoning.md), used at [greedy decoding versus alternatives](https://www.youtube.com/watch?v=QL-FS_Zcmyo&t=2280), [the comparison](https://www.youtube.com/watch?v=QL-FS_Zcmyo&t=2520)
+- **Lecture:** Xinyun Chen, "Inference-Time Techniques for LLM Reasoning", Advanced LLM Agents MOOC (Spring 2025): [video](https://www.youtube.com/watch?v=g0Dwtf3BH-0) · [guide](../lectures/sp25-01-inference-time-techniques-for-llm-reasoning.md), used at [sampling settings for self-consistency](https://www.youtube.com/watch?v=g0Dwtf3BH-0&t=3000)
 - **Lecture:** Clay Bavor, "Practical Lessons from Deploying Real-World AI Agents", Agentic AI MOOC (Fall 2025): [video](https://www.youtube.com/watch?v=sfJM4LaiYsM) · [guide](../lectures/f25-09-practical-lessons-from-deploying-real-world-ai.md), used at [voice latency](https://www.youtube.com/watch?v=sfJM4LaiYsM&t=1035)
 
 ## Next

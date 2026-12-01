@@ -1,6 +1,6 @@
 # 06. Knowledge Distillation
 
-**Level:** Practitioner · **Reading time:** 19 min · **Exercise:** 60 min
+**Level:** Practitioner · **Reading time:** 20 min · **Exercise:** 60 min
 **Prerequisites:** [Neural Network Basics for Efficiency](02-neural-network-basics-for-efficiency.md)
 
 > **In one sentence:** After this chapter you can set up a teacher-student training run with a distillation loss, choose what the student should match, and say when distillation beats pruning, quantization or architecture search for your goal.
@@ -42,7 +42,7 @@ The analogy is a senior engineer reviewing a junior's work and saying not only "
 
 ### 1. The loss
 
-A classifier outputs **logits**: one raw score per class, before any normalization. The **softmax** turns logits into probabilities. Distillation divides the logits by a **temperature** `T` first:
+A classifier outputs **logits**: one raw score per class, before any normalization. The **softmax** turns logits into probabilities. Distillation divides the logits by a **temperature** `T` first (Lecture 9, [6:00](https://www.youtube.com/watch?v=Ubj3QXv4rjw&t=360)):
 
 ```
 p_i = exp(z_i / T) / Σ_j exp(z_j / T)
@@ -59,6 +59,8 @@ Worked numbers for logits `[2.0, 1.0, 0.1]`:
 | 2 | 0.502, 0.304, 0.194 |
 
 At `T = 2` the smallest class almost doubles its share. The signal in it is no longer drowned out.
+
+Han's example shows why the student needs the extra loss term, and what the temperature changes. For a picture of a cat, his teacher gives a logit of 5 for cat and 1 for dog, which the softmax turns into 98% and 1.7%. His student gives 3 and 2, which become 73% and 27%. Both answer cat, so, he says, the cross-entropy loss is zero: the prediction is correct. Yet the teacher is far more sure of it, and matching the two sets of probabilities is the part the cross-entropy loss leaves out (Lecture 9, [4:00](https://www.youtube.com/watch?v=Ubj3QXv4rjw&t=240)). The goal is to raise the student's probability for cat and lower its probability for dog until they match the teacher's. A temperature of 1 leaves the softmax as it was; a larger one makes the output distribution smoother. With a temperature of 10, the teacher's 98% and 1.7% become about 60% and 40% (Lecture 9, [6:00](https://www.youtube.com/watch?v=Ubj3QXv4rjw&t=360)).
 
 The distillation loss is the **KL divergence** between the two softened distributions: a number that is zero when they are identical and grows as they diverge. The full objective:
 
@@ -256,7 +258,7 @@ Distill a small image classifier.
 
 ## Sources
 
-- **Lecture:** Song Han, "Lecture 9: Knowledge Distillation", MIT 6.5940 TinyML and Efficient Deep Learning Computing (Fall 2024): [video](https://www.youtube.com/watch?v=Ubj3QXv4rjw) · [guide](../lectures/mit-09-knowledge-distillation.md), used at [motivation](https://www.youtube.com/watch?v=Ubj3QXv4rjw&t=0), [distillation loss](https://www.youtube.com/watch?v=Ubj3QXv4rjw&t=120), [matching distributions](https://www.youtube.com/watch?v=Ubj3QXv4rjw&t=480), [self-distillation](https://www.youtube.com/watch?v=Ubj3QXv4rjw&t=1560), [regularization for tiny models](https://www.youtube.com/watch?v=Ubj3QXv4rjw&t=3000), [network augmentation](https://www.youtube.com/watch?v=Ubj3QXv4rjw&t=3240), [summary](https://www.youtube.com/watch?v=Ubj3QXv4rjw&t=3360)
+- **Lecture:** Song Han, "Lecture 9: Knowledge Distillation", MIT 6.5940 TinyML and Efficient Deep Learning Computing (Fall 2024): [video](https://www.youtube.com/watch?v=Ubj3QXv4rjw) · [guide](../lectures/mit-09-knowledge-distillation.md), used at [motivation](https://www.youtube.com/watch?v=Ubj3QXv4rjw&t=0), [distillation loss](https://www.youtube.com/watch?v=Ubj3QXv4rjw&t=120), [what cross-entropy misses](https://www.youtube.com/watch?v=Ubj3QXv4rjw&t=240), [temperature](https://www.youtube.com/watch?v=Ubj3QXv4rjw&t=360), [matching distributions](https://www.youtube.com/watch?v=Ubj3QXv4rjw&t=480), [self-distillation](https://www.youtube.com/watch?v=Ubj3QXv4rjw&t=1560), [regularization for tiny models](https://www.youtube.com/watch?v=Ubj3QXv4rjw&t=3000), [network augmentation](https://www.youtube.com/watch?v=Ubj3QXv4rjw&t=3240), [summary](https://www.youtube.com/watch?v=Ubj3QXv4rjw&t=3360)
 - **Reading:** Geoffrey Hinton, Oriol Vinyals, Jeff Dean, "Distilling the Knowledge in a Neural Network" (2015): [arXiv](https://arxiv.org/abs/1503.02531)
 - **Reading:** Jianping Gou, Baosheng Yu, Stephen J. Maybank, Dacheng Tao, "Knowledge Distillation: A Survey" (IJCV 2021): [arXiv](https://arxiv.org/abs/2006.05525)
 - **Reading:** Tommaso Furlanello, Zachary Lipton, Michael Tannenbaum, et al., "Born-Again Neural Networks" (ICML 2018): [arXiv](https://arxiv.org/abs/1805.04770)
