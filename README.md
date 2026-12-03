@@ -1,6 +1,6 @@
 # AI Engineer Path
 
-> **You need:** Python, Git and the terminal. **You do not need:** any ML, advanced math or a GPU to start. [Details](#what-you-need-before-you-start)
+> **You need:** Python, Git and the terminal. **You do not need:** any ML, advanced math, a GPU or an API key to start. [Details](#what-you-need-before-you-start)
 
 A free, self-contained course distilled from six open university courses:
 
@@ -13,7 +13,7 @@ A free, self-contained course distilled from six open university courses:
 
 It turns them into one path that takes a software engineer **with no machine-learning background to a professional level** in building with large language models: how the models work, how to build agents, how to evaluate them, how to secure them, how to ship them, and how to run them cheaply. Nothing is copied: every explanation is rewritten, and every chapter links back to the lectures and readings it draws on ([sources](SOURCES.md)).
 
-It has 106 chapters in eleven parts, five capstone projects, five checklists, four runnable example programs and 77 lecture guides.
+It has 106 chapters in eleven parts, five capstone projects, five checklists, four runnable example programs and 77 lecture guides. The examples run offline: no API key, no packages, no network.
 
 ## Who it is for
 
@@ -75,7 +75,7 @@ It does not mean training a frontier model. It does not replace experience with 
 | A paper or a model release claims a large gain | [Staying Current](11-professional-practice/08-staying-current.md), [Statistics for Evals](03-evaluation/05-statistics-for-evals.md) |
 | I want to know how the model is built | [How Large Language Models Are Trained](01-foundations/02-how-large-language-models-are-trained.md), [The Language Modeling Pipeline and Tokenization](10-llm-internals/01-the-language-modeling-pipeline-and-tokenization.md), [Capstone 5](11-professional-practice/06-capstone-train-a-small-language-model.md) |
 
-**Run the examples.** The [`examples/`](examples/README.md) folder holds four complete listings from the chapters, saved as runnable files: [a minimal agent](examples/minimal_agent.py), [three tools in the agent-computer-interface style](examples/agent_computer_interface.py), [an evaluation harness](examples/eval_harness.py) and [the arithmetic of error bars](examples/eval_stats.py). Each needs Python 3.10 or newer and nothing else: no packages, no API key, no network. From that folder, run `python3 minimal_agent.py`.
+**Run the examples.** The [`examples/`](examples/README.md) folder holds four complete listings from the chapters, saved as runnable files: [a minimal agent](examples/minimal_agent.py), [three tools in the agent-computer-interface style](examples/agent_computer_interface.py), [an evaluation harness](examples/eval_harness.py) and [the arithmetic of error bars](examples/eval_stats.py). Each needs Python 3.10 or newer and nothing else: no packages, no API key, no network. Where a model would answer, the examples use a deterministic stub, so every run gives the same output and costs nothing. From that folder, run `python3 minimal_agent.py`.
 
 **Do a capstone.** Part 11 holds five projects whose acceptance criteria you can test without a teacher: a task agent with evals (30 to 40 hours), a monitoring agent for prompt injection (30 to 40), a classical ML feature taken to product (35 to 45), an efficient-inference report (8 to 25), and a small language model trained from scratch (about 200, over 20 weeks).
 
